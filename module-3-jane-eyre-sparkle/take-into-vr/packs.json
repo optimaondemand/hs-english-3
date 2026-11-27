@@ -2643,6 +2643,97 @@
    ]
   },
   {
+   "page": "w7-lesson4-triumph-or-compromise.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Triumph or Compromise?",
+   "activities": [
+    {
+     "name": "The Case",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "triumph of conscience"
+      },
+      {
+       "type": "sign",
+       "label": "quiet compromise"
+      },
+      {
+       "type": "moment",
+       "text": "I hold myself supremely blest",
+       "short": "I hold myself"
+      },
+      {
+       "type": "moment",
+       "text": "I was then his vision, as I am still his right hand",
+       "short": "I was then"
+      },
+      {
+       "type": "moment",
+       "text": "he never will marry now",
+       "short": "he never will"
+      },
+      {
+       "type": "moment",
+       "text": "Amen; even so come, Lord Jesus!",
+       "short": "Amen even so"
+      }
+     ]
+    },
+    {
+     "name": "A Life in Five Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Gateshead"
+      },
+      {
+       "type": "sign",
+       "label": "Lowood"
+      },
+      {
+       "type": "sign",
+       "label": "Thornfield"
+      },
+      {
+       "type": "sign",
+       "label": "Moor House"
+      },
+      {
+       "type": "sign",
+       "label": "Ferndean"
+      },
+      {
+       "type": "moment",
+       "text": "I am not deceitful: if I were, I should say I loved you",
+       "short": "I am not"
+      },
+      {
+       "type": "moment",
+       "text": "grant me at least a new servitude!",
+       "short": "grant me at"
+      },
+      {
+       "type": "moment",
+       "text": "I am no bird; and no net ensnares me; I am a free human being with an independent will",
+       "short": "I am no"
+      },
+      {
+       "type": "moment",
+       "text": "I scorn your idea of love",
+       "short": "I scorn your"
+      },
+      {
+       "type": "moment",
+       "text": "I am my own mistress",
+       "short": "I am my"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "page": "w8-lesson1-the-workshop.html",
    "week": 8,
    "lesson": 1,
@@ -2713,6 +2804,47 @@
        "type": "moment",
        "text": "Every winter, someone in Marlow Green climbs a ladder with a pot of red paint, though nobody has made a call from the box in years.",
        "short": "Every winter someone"
+      }
+     ]
+    },
+    {
+     "name": "Four Rooms at Thornfield",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Jane’s room"
+      },
+      {
+       "type": "sign",
+       "label": "The room on the third storey"
+      },
+      {
+       "type": "sign",
+       "label": "The drawing-room fire"
+      },
+      {
+       "type": "sign",
+       "label": "The library fire"
+      },
+      {
+       "type": "moment",
+       "text": "I thought that a fairer era of life was beginning for me, one that was to have its flowers and pleasures, as well as its thorns and toils.",
+       "short": "I thought that"
+      },
+      {
+       "type": "moment",
+       "text": "Here then I was in the third storey, fastened into one of its mystic cells; night around me",
+       "short": "Here then I"
+      },
+      {
+       "type": "moment",
+       "text": "I noticed her; I am a judge of physiognomy, and in hers I see all the faults of her class.",
+       "short": "I noticed her"
+      },
+      {
+       "type": "moment",
+       "text": "he learned from him that he could and would give the latter a fortune of thirty thousand pounds: that sufficed.",
+       "short": "he learned from"
       }
      ]
     }
@@ -2839,6 +2971,47 @@
        "type": "moment",
        "text": "A modern illustrated cover of the novel looks perfect for your page.",
        "short": "A modern illustrated"
+      }
+     ]
+    },
+    {
+     "name": "Jane’s Pictures",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mr. Rochester’s sofa"
+      },
+      {
+       "type": "sign",
+       "label": "The second picture"
+      },
+      {
+       "type": "sign",
+       "label": "The looking-glass"
+      },
+      {
+       "type": "sign",
+       "label": "Jane’s drawing-table"
+      },
+      {
+       "type": "moment",
+       "text": "I perceive those pictures were done by one hand: was that hand yours?",
+       "short": "I perceive those"
+      },
+      {
+       "type": "moment",
+       "text": "rising into the sky was a woman’s shape to the bust, portrayed in tints as dusk and soft as I could combine.",
+       "short": "rising into the"
+      },
+      {
+       "type": "moment",
+       "text": "write under it, ‘Portrait of a Governess, disconnected, poor, and plain.’",
+       "short": "write under it"
+      },
+      {
+       "type": "moment",
+       "text": "call it ‘Blanche, an accomplished lady of rank.’",
+       "short": "call it ‘Blanche"
       }
      ]
     }
