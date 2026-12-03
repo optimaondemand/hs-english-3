@@ -669,8 +669,18 @@ body.r-focus{overflow:hidden}
 .td-time{font:600 44px/1 var(--ui);font-variant-numeric:tabular-nums;letter-spacing:.02em}
 .td-state{font:600 15px/1.35 var(--ui);color:#E7E3DE}
 .td-ctl{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.td-ctl{grid-column:3;grid-row:1}
 .td-ctl .btn[hidden]{display:none}
+.td-clock .btn:not(.ghost){background:#fff;color:var(--slate);border-color:#fff;min-height:40px}
+.td-clock .btn:not(.ghost):hover{background:#E7E3DE}
 .td-clock .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.td-allow{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.td-allow[hidden]{display:none}
+.td-allow-l{font:600 13px/1.3 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:#E7E3DE;margin-right:4px}
+.td-opt{font:600 14px/1.2 var(--ui);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 14px;min-height:36px;cursor:pointer}
+.td-opt small{font-weight:500;opacity:.85;margin-left:4px}
+.td-opt[aria-pressed="true"]{background:#fff;color:var(--slate);border-color:#fff}
+.td-opt:focus-visible{outline:2px solid var(--scarlet-b);outline-offset:2px}
 .td-bar{grid-column:1/-1;height:6px;background:rgba(255,255,255,.18);border-radius:3px;overflow:hidden}
 .td-fill{height:100%;width:0;background:var(--scarlet-b);transition:width .5s linear}
 .td-clock[data-state="low"] .td-time{color:var(--scarlet-hl)}
@@ -682,7 +692,7 @@ body.r-focus{overflow:hidden}
 .td-rec:empty{display:none}
 @media (max-width:720px){
   .td-clock{grid-template-columns:1fr auto;top:44px}
-  .td-ctl{grid-column:1/-1;justify-content:flex-start}
+  .td-ctl{grid-column:1/-1;grid-row:3;justify-content:flex-start}
   .td-time{font-size:36px}
 }
 @media print{.td-clock{position:static}}
@@ -742,6 +752,7 @@ body.r-focus{overflow:hidden}
     <ul class="td-list">
       <li>Have the year&rsquo;s texts in mind (<i>Hamlet</i>; the Federalist, Emerson, and Douglass; <i>Jane Eyre</i>; <i>Fahrenheit 451</i>) and one moment from your own year when governing yourself was not a theory.</li>
       <li>The timer starts when you press <b>Start the timer</b> on the next tab. It cannot be paused, and it keeps running if you leave the page.</li>
+      <li>Extended time is for students whose teacher has approved it: time and a half (37&frac12; minutes) or double time (50 minutes). Choose it on the next tab before you start. Your choice prints in your PDF.</li>
     </ul>
   </div>
   <div class="sec">
@@ -771,6 +782,12 @@ body.r-focus{overflow:hidden}
   <div class="td-clock" id="td-clock" data-state="ready">
     <div class="td-time" id="td-time" role="timer" aria-live="off">25:00</div>
     <div class="td-state" id="td-state" aria-live="polite">Not started</div>
+    <div class="td-allow" id="td-allow" role="group" aria-label="Time allowed">
+      <span class="td-allow-l">Time allowed</span>
+      <button type="button" class="td-opt" data-min="25" aria-pressed="true">25 min</button>
+      <button type="button" class="td-opt" data-min="37.5" aria-pressed="false">37&frac12; min <small>time and a half</small></button>
+      <button type="button" class="td-opt" data-min="50" aria-pressed="false">50 min <small>double time</small></button>
+    </div>
     <div class="td-ctl">
       <button class="btn" type="button" id="td-start">Start the timer</button>
       <button class="btn ghost" type="button" id="td-done" hidden>I&rsquo;m finished</button>
@@ -1829,7 +1846,7 @@ $$('.sheet').forEach(function(s){
 })();
 
 </script>
-<script type="application/json" id="ask-notes">{"scope": "Timed Draft", "intro": "Ask about the timer, the question, or how to turn in your draft.", "placeholder": {"default": "When does the timer start?", "before": "What should I have in mind?", "write": "What happens when time runs out?", "turnin": "How do I turn it in?"}, "notes": [{"k": ["hello", "hi", "hey", "thanks", "thank you"], "w": 1, "a": "Hello. Ask me about the timer, the question, or how to turn in your draft."}, {"k": ["start", "timer", "begin", "clock", "pause"], "a": "The timer starts when you press Start the timer on the Write tab. It runs for 25 minutes and cannot be paused. It keeps running if you leave the page.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["time up", "runs out", "lock", "locked", "over"], "a": "When time runs out, the box locks and your draft is kept as written. The timer record prints in your PDF.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["finished", "early", "done"], "a": "If you finish early, press I'm finished, then press it again. The box locks and the timer record notes your finish time.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["long", "words", "length", "how many"], "a": "Write 250 to 400 words in the first person. Name at least one of the year's texts by title and one real moment from your own year.", "where": "Before You Begin", "tab": "before", "go": "before"}, {"k": ["quote", "cite", "fahrenheit", "copy"], "a": "If you quote Fahrenheit 451, use only a line you can cite by Part from your own copy. A paraphrase is fine and safer under the clock.", "where": "Before You Begin", "tab": "before", "go": "before"}, {"k": ["turn in", "submit", "pdf", "save"], "a": "On the Turn In tab, fill in your name and press Save this lesson as PDF. Turn in that PDF. Your draft and the timer record are in it.", "where": "Turn In", "tab": "turnin", "go": "turnin"}]}</script>
+<script type="application/json" id="ask-notes">{"scope": "Timed Draft", "intro": "Ask about the timer, the question, or how to turn in your draft.", "placeholder": {"default": "When does the timer start?", "before": "What should I have in mind?", "write": "What happens when time runs out?", "turnin": "How do I turn it in?"}, "notes": [{"k": ["hello", "hi", "hey", "thanks", "thank you"], "w": 1, "a": "Hello. Ask me about the timer, the question, or how to turn in your draft."}, {"k": ["start", "timer", "begin", "clock", "pause"], "a": "The timer starts when you press Start the timer on the Write tab. It runs for 25 minutes and cannot be paused. It keeps running if you leave the page.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["extended", "extra time", "more time", "accommodation", "time and a half", "double"], "a": "Extended time is for students whose teacher has approved it. On the Write tab, before you press Start the timer, choose 37½ min (time and a half) or 50 min (double time). The choice cannot be changed once the timer starts, and it prints in your PDF.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["time up", "runs out", "lock", "locked", "over"], "a": "When time runs out, the box locks and your draft is kept as written. The timer record prints in your PDF.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["finished", "early", "done"], "a": "If you finish early, press I'm finished, then press it again. The box locks and the timer record notes your finish time.", "where": "Write", "tab": "write", "go": "write"}, {"k": ["long", "words", "length", "how many"], "a": "Write 250 to 400 words in the first person. Name at least one of the year's texts by title and one real moment from your own year.", "where": "Before You Begin", "tab": "before", "go": "before"}, {"k": ["quote", "cite", "fahrenheit", "copy"], "a": "If you quote Fahrenheit 451, use only a line you can cite by Part from your own copy. A paraphrase is fine and safer under the clock.", "where": "Before You Begin", "tab": "before", "go": "before"}, {"k": ["turn in", "submit", "pdf", "save"], "a": "On the Turn In tab, fill in your name and press Save this lesson as PDF. Turn in that PDF. Your draft and the timer record are in it.", "where": "Turn In", "tab": "turnin", "go": "turnin"}]}</script>
 <script>
 /* Ask Dr. Mento · margin-note letters on every tab (shared by the 9-12 kits; runs after core.js).
    Replies come from prepared notes in the JSON block #ask-notes (no AI service; nothing leaves the page).
@@ -2184,14 +2201,19 @@ $$('.sheet').forEach(function(s){
    A timer record (start, end, words) goes into one hidden answer box so it prints in the lesson PDF.
    Uses the kit's STORE. No dialogs, no sound, no network. */
 (function(){
-  var DUR = 25 * 60 * 1000;
+  var STD = 25 * 60 * 1000, DUR = STD;
   var essay = document.getElementById('td-essay'), rec = document.getElementById('td-record'); if (!essay || !rec) return;
   var clock = document.getElementById('td-clock'), tm = document.getElementById('td-time'), st = document.getElementById('td-state');
   var fill = document.getElementById('td-fill'), bStart = document.getElementById('td-start'), bDone = document.getElementById('td-done');
-  var recOut = document.getElementById('td-rec');
+  var recOut = document.getElementById('td-rec'), allow = document.getElementById('td-allow');
+  var opts = allow ? allow.querySelectorAll('.td-opt') : [];
   var T = {}, iv = null, said = {}, armT = null;
   try { T = JSON.parse(STORE.get('td-timer') || '{}') || {}; } catch(e){ T = {}; }
   function save(){ try { STORE.set('td-timer', JSON.stringify(T)); } catch(e){} }
+  if (T.dur) DUR = T.dur;
+  function allowName(d){ return d === STD ? '25 min' : (d === STD * 1.5 ? '37 min 30 s (time and a half)' : (d === STD * 2 ? '50 min (double time)' : span(d))); }
+  function pick(d){ DUR = d; for (var i = 0; i < opts.length; i++) opts[i].setAttribute('aria-pressed', String(+opts[i].dataset.min * 60000 === d)); tm.textContent = mmss(d); }
+  for (var i = 0; i < opts.length; i++) opts[i].addEventListener('click', function(){ if (!T.start) pick(+this.dataset.min * 60000); });
   function words(s){ return (String(s).trim().match(/\S+/g) || []).length; }
   function mmss(ms){ var s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
   function when(t){ var d = new Date(t); return d.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
@@ -2202,14 +2224,14 @@ $$('.sheet').forEach(function(s){
   }
   function lock(){
     if (iv) { clearInterval(iv); iv = null; }
-    essay.readOnly = true; bStart.hidden = true; bDone.hidden = true;
+    essay.readOnly = true; bStart.hidden = true; bDone.hidden = true; if (allow) allow.hidden = true;
     clock.dataset.state = 'over'; fill.style.width = '100%';
     var used = T.end - T.start;
     tm.textContent = mmss(DUR - used);
     st.textContent = T.why === 'time' ? 'Time is up. Your draft is kept as written.' : 'Finished. Your draft is kept as written.';
     if (typeof T.words !== 'number') { T.words = words(essay.value); save(); }
     setRec('Timer started ' + when(T.start) + '. ' + (T.why === 'time' ? 'Time ran out' : 'Finished') + ' ' + when(T.end) +
-      ', after ' + span(used) + ' of 25 min. Words in the draft: ' + T.words + '.');
+      ', after ' + span(used) + '. Time allowed: ' + allowName(DUR) + '. Words in the draft: ' + T.words + '.');
   }
   function finish(why, at){ T.end = at; T.why = why; T.words = words(essay.value); save(); lock(); }
   function tick(){
@@ -2224,13 +2246,13 @@ $$('.sheet').forEach(function(s){
     else if (!said[5]) st.textContent = 'Writing. The timer is running.';
   }
   function run(){
-    essay.readOnly = false; bStart.hidden = true; bDone.hidden = false;
-    recOut.textContent = 'Timer started ' + when(T.start) + '. The timer is still running.';
+    essay.readOnly = false; bStart.hidden = true; bDone.hidden = false; if (allow) allow.hidden = true;
+    recOut.textContent = 'Timer started ' + when(T.start) + '. Time allowed: ' + allowName(DUR) + '. The timer is still running.';
     tick(); iv = setInterval(tick, 500);
   }
   bStart.addEventListener('click', function(){
     if (T.start) return;
-    T = { start: Date.now() }; save(); run(); essay.focus();
+    T = { start: Date.now(), dur: DUR }; save(); run(); essay.focus();
   });
   bDone.addEventListener('click', function(){
     if (!bDone.classList.contains('armed')) {
@@ -2254,6 +2276,6 @@ $$('.sheet').forEach(function(s){
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001370","tagged":"2026-12-03","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"tx","state":"TX","label":"TEKS"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"}],"item":[{"fw":"tx","code":"110.38(c)(9)(B)","role":"assess"},{"fw":"mde","code":"W.11.4","role":"assess"},{"fw":"mde2","code":"W.11-12.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.PDW.1","role":"assess"},{"fw":"ar","code":"11.W.4.P","role":"assess"},{"fw":"mo","code":"11-12.W.2.A","role":"assess"},{"fw":"al","code":"11","role":"assess"},{"fw":"tn","code":"11-12.W.PDW.4","role":"assess"},{"fw":"tx","code":"110.38(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.11.10","role":"assess"},{"fw":"mde2","code":"W.11-12.10","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.RW.1","role":"assess"},{"fw":"tn","code":"11-12.W.RW.10","role":"assess"},{"fw":"ar","code":"11.W.9.P","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(A)","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.6.1","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(H)","role":"assess"}],"blocks":{"before-you-begin":{"hash":"fafdeed384d4","tags":[{"fw":"tx","code":"110.38(c)(9)(B)","role":"assess"},{"fw":"mde","code":"W.11.4","role":"assess"},{"fw":"mde2","code":"W.11-12.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.PDW.1","role":"assess"},{"fw":"ar","code":"11.W.4.P","role":"assess"},{"fw":"mo","code":"11-12.W.2.A","role":"assess"},{"fw":"al","code":"11","role":"assess"},{"fw":"tn","code":"11-12.W.PDW.4","role":"assess"},{"fw":"tx","code":"110.38(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.11.10","role":"assess"},{"fw":"mde2","code":"W.11-12.10","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.RW.1","role":"assess"},{"fw":"tn","code":"11-12.W.RW.10","role":"assess"},{"fw":"ar","code":"11.W.9.P","role":"assess"}]},"while-you-write":{"hash":"dfa5ba8eebd5","tags":[{"fw":"tx","code":"110.38(c)(5)(A)","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.6.1","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(H)","role":"assess"}]}}}</script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001370","tagged":"2026-12-03","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"tx","state":"TX","label":"TEKS"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"}],"item":[{"fw":"tx","code":"110.38(c)(9)(B)","role":"assess"},{"fw":"mde","code":"W.11.4","role":"assess"},{"fw":"mde2","code":"W.11-12.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.PDW.1","role":"assess"},{"fw":"ar","code":"11.W.4.P","role":"assess"},{"fw":"mo","code":"11-12.W.2.A","role":"assess"},{"fw":"al","code":"11","role":"assess"},{"fw":"tn","code":"11-12.W.PDW.4","role":"assess"},{"fw":"tx","code":"110.38(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.11.10","role":"assess"},{"fw":"mde2","code":"W.11-12.10","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.RW.1","role":"assess"},{"fw":"tn","code":"11-12.W.RW.10","role":"assess"},{"fw":"ar","code":"11.W.9.P","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(A)","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.6.1","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(H)","role":"assess"}],"blocks":{"before-you-begin":{"hash":"ee64115ac2bd","tags":[{"fw":"tx","code":"110.38(c)(9)(B)","role":"assess"},{"fw":"mde","code":"W.11.4","role":"assess"},{"fw":"mde2","code":"W.11-12.4","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.PDW.1","role":"assess"},{"fw":"ar","code":"11.W.4.P","role":"assess"},{"fw":"mo","code":"11-12.W.2.A","role":"assess"},{"fw":"al","code":"11","role":"assess"},{"fw":"tn","code":"11-12.W.PDW.4","role":"assess"},{"fw":"tx","code":"110.38(c)(10)(B)","role":"assess"},{"fw":"mde","code":"W.11.10","role":"assess"},{"fw":"mde2","code":"W.11-12.10","role":"assess"},{"fw":"dj","code":"DJ.ELA.11.WRIT.RW.1","role":"assess"},{"fw":"tn","code":"11-12.W.RW.10","role":"assess"},{"fw":"ar","code":"11.W.9.P","role":"assess"}]},"while-you-write":{"hash":"dfa5ba8eebd5","tags":[{"fw":"tx","code":"110.38(c)(5)(A)","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.6.1","role":"assess"},{"fw":"tx","code":"110.38(c)(5)(H)","role":"assess"}]}}}</script>
 </body>
 </html>
