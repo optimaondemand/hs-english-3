@@ -259,6 +259,17 @@ html:root{--obl-accent:var(--slate);--obl-ink:var(--slate);--obl-soft:var(--tint
 .wcard .wc-top{flex-wrap:wrap;row-gap:4px}
 @media (max-width:520px){.whear{margin-left:0;min-height:40px}}
 
+/* ---------- look closely: a source picture inside a lesson, with a lens ---------- */
+.look{margin:18px 0 20px;padding:0}
+.look-pic{position:relative;display:block;max-width:640px;margin:0 auto;border:1px solid var(--line2);border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in;line-height:0;touch-action:pan-y}
+.look-pic.tall{max-width:420px}
+.look-pic img{display:block;width:100%;height:auto}
+.look-lens{display:none;position:absolute;width:156px;height:156px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 14px rgba(0,0,0,.45);background-repeat:no-repeat;background-color:#fff;pointer-events:none;z-index:3}
+.look figcaption{max-width:640px;margin:10px auto 0;font:15.5px/1.5 var(--serif);color:var(--ink)}
+.look .look-hint{max-width:640px;margin:6px auto 0;font:12.5px/1.4 var(--ui);color:var(--muted)}
+.look .credit{position:static;max-width:640px;margin:4px auto 0;font:11.5px/1.35 var(--ui);color:var(--muted);text-align:left}
+@media print{.look-lens,.look .look-hint{display:none !important}}
+
 /* ---------- the reader (inline + Focus) ---------- */
 .reader{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;--rs:19px;--rlh:1.75}
 .rbar{position:sticky;top:47px;z-index:20;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px 14px;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);border-radius:14px 14px 0 0}
@@ -1060,6 +1071,27 @@ function stickerSvg(k, size){
     var a = img[el.dataset.img]; if (!a) return;
     if (el.tagName === 'IMG') { el.src = a.src; if (!el.alt) el.alt = a.alt || ''; }
     else el.style.backgroundImage = 'url("' + a.src + '")';
+  });
+})();
+
+/* ---------- look closely: a round lens over a picture marked data-zoom ---------- */
+(function lookClosely(){
+  $$('img[data-zoom]').forEach(function(im){
+    var box = im.parentNode, z = parseFloat(im.dataset.zoom) || 2.4, R = 78;
+    if (!box.classList.contains('look-pic')) return;
+    var lens = document.createElement('div'); lens.className = 'look-lens'; lens.setAttribute('aria-hidden', 'true'); box.appendChild(lens);
+    function show(e){
+      var r = im.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      if (x < 0 || y < 0 || x > r.width || y > r.height) { lens.style.display = 'none'; return; }
+      lens.style.display = 'block';
+      lens.style.backgroundImage = 'url("' + (im.currentSrc || im.src) + '")';
+      lens.style.backgroundSize = (r.width * z) + 'px ' + (r.height * z) + 'px';
+      lens.style.backgroundPosition = (R - x * z) + 'px ' + (R - y * z) + 'px';
+      lens.style.left = (x - R) + 'px'; lens.style.top = (y - R) + 'px';
+    }
+    box.addEventListener('pointermove', show);
+    box.addEventListener('pointerdown', show);
+    box.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse') lens.style.display = 'none'; });
   });
 })();
 

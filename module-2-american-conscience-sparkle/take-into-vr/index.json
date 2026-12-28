@@ -1,7 +1,7 @@
 {
  "version": 1,
  "module": "English 3 · The American Conscience",
- "made": "2026-12-23",
+ "made": "2026-12-28",
  "lessons": [
   {
    "page": "w1-lesson1-to-the-people.html",
@@ -11,7 +11,7 @@
    "folder": "Week 1/Lesson 1 - To the People",
    "combined": {
     "path": "Week 1/Lesson 1 - To the People/Lesson 1 - all cards.pdf",
-    "bytes": 76313
+    "bytes": 228948
    },
    "files": [
     {
@@ -20,6 +20,13 @@
      "activity": "Pictures",
      "label": "John Trumbull, Alexander Hamilton, 1806",
      "bytes": 60421
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Pictures/02 - The printed.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Pictures/02 - The printed.jpg",
+     "activity": "Pictures",
+     "label": "The Federalist, volume 1, title page",
+     "bytes": 175527
     },
     {
      "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/01 - Sign - The writer e.pdf",
@@ -115,7 +122,7 @@
    "folder": "Week 1/Lesson 2 - The Violence",
    "combined": {
     "path": "Week 1/Lesson 2 - The Violence/Lesson 2 - all cards.pdf",
-    "bytes": 88092
+    "bytes": 284441
    },
    "files": [
     {
@@ -124,6 +131,13 @@
      "activity": "Pictures",
      "label": "James Madison, 1809",
      "bytes": 67739
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "The Federalist, volume 1, contents",
+     "bytes": 219678
     },
     {
      "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/01 - Sign - 1 The troubl.pdf",
@@ -344,7 +358,7 @@
    "folder": "Week 1/Lesson 4 - The Printing",
    "combined": {
     "path": "Week 1/Lesson 4 - The Printing/Lesson 4 - all cards.pdf",
-    "bytes": 68106
+    "bytes": 279659
    },
    "files": [
     {
@@ -353,6 +367,13 @@
      "activity": "Pictures",
      "label": "“Franklin” common press, about 1720",
      "bytes": 68106
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Printing/Pictures/02 - A watercolor.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Printing/Pictures/02 - A watercolor.jpg",
+     "activity": "Pictures",
+     "label": "Thomas Hartley Cromek, The Acropolis from the West, with the Propylaea and the Temple of Athena Nike, Athens, 1834",
+     "bytes": 232713
     }
    ]
   },
@@ -364,7 +385,7 @@
    "folder": "Week 2/Lesson 1 - If Men Were",
    "combined": {
     "path": "Week 2/Lesson 1 - If Men Were/Lesson 1 - all cards.pdf",
-    "bytes": 191660
+    "bytes": 829256
    },
    "files": [
     {
@@ -373,6 +394,13 @@
      "activity": "Pictures",
      "label": "The Constitution of the United States, first page",
      "bytes": 175629
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Pictures/02 - The first.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Pictures/02 - The first.jpg",
+     "activity": "Pictures",
+     "label": "The Constitution of the United States, first page, 1787",
+     "bytes": 657671
     },
     {
      "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/01 - Sign - The people.pdf",
@@ -468,7 +496,7 @@
    "folder": "Week 2/Lesson 2 - The Least",
    "combined": {
     "path": "Week 2/Lesson 2 - The Least/Lesson 2 - all cards.pdf",
-    "bytes": 104149
+    "bytes": 237904
    },
    "files": [
     {
@@ -477,6 +505,13 @@
      "activity": "Pictures",
      "label": "Jean-Baptiste de Grateloup, Montesquieu",
      "bytes": 90528
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/Pictures/02 - A low.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/Pictures/02 - A low.jpg",
+     "activity": "Pictures",
+     "label": "Old Supreme Court Chamber, U.S. Capitol, view from the south",
+     "bytes": 155366
     },
     {
      "path": "Week 2/Lesson 2 - The Least/His Case Step by S/01 - Sign - 1 The weakes.pdf",
@@ -648,7 +683,7 @@
    "folder": "Week 2/Lesson 4 - Liberty or",
    "combined": {
     "path": "Week 2/Lesson 4 - Liberty or/Lesson 4 - all cards.pdf",
-    "bytes": 138743
+    "bytes": 449840
    },
    "files": [
     {
@@ -657,6 +692,13 @@
      "activity": "Pictures",
      "label": "Patrick Henry, engraving, artist unknown",
      "bytes": 125105
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Pictures/02 - A print of.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Pictures/02 - A print of.jpg",
+     "activity": "Pictures",
+     "label": "Currier & Ives, lithograph of Patrick Henry’s speech of 1775, about 1876",
+     "bytes": 333047
     },
     {
      "path": "Week 2/Lesson 4 - Liberty or/Walk/01 - Sign - The door.pdf",
@@ -724,7 +766,7 @@
    "folder": "Week 3/Lesson 1 - Trust Thyself",
    "combined": {
     "path": "Week 3/Lesson 1 - Trust Thyself/Lesson 1 - all cards.pdf",
-    "bytes": 90892
+    "bytes": 323963
    },
    "files": [
     {
@@ -733,6 +775,13 @@
      "activity": "Pictures",
      "label": "Josiah Johnson Hawes, Ralph Waldo Emerson, c. 1875, after a daguerreotype of c. 1856",
      "bytes": 77367
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Pictures/02 - An engraving.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Pictures/02 - An engraving.jpg",
+     "activity": "Pictures",
+     "label": "The Home of Ralph Waldo Emerson, Concord, Mass",
+     "bytes": 254576
     },
     {
      "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/01 - Sign - Belonging co.pdf",
@@ -1360,7 +1409,7 @@
    "folder": "Week 5/Lesson 1 - Written by",
    "combined": {
     "path": "Week 5/Lesson 1 - Written by/Lesson 1 - all cards.pdf",
-    "bytes": 92774
+    "bytes": 348325
    },
    "files": [
     {
@@ -1369,6 +1418,13 @@
      "activity": "Pictures",
      "label": "Frontispiece of the Narrative, 1845",
      "bytes": 71365
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Leopold Grozelier, William Lloyd Garrison, lithograph, 1854",
+     "bytes": 276522
     },
     {
      "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/01 - Sign - How I know h.pdf",
@@ -1513,7 +1569,7 @@
    "folder": "Week 5/Lesson 2 - The Great",
    "combined": {
     "path": "Week 5/Lesson 2 - The Great/Lesson 2 - all cards.pdf",
-    "bytes": 78859
+    "bytes": 281731
    },
    "files": [
     {
@@ -1522,6 +1578,13 @@
      "activity": "Pictures",
      "label": "Frontispiece of the Narrative, 1845",
      "bytes": 69794
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Pictures/02 - A.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Pictures/02 - A.jpg",
+     "activity": "Pictures",
+     "label": "Jack E. Boucher, Wye House, south front, 1963",
+     "bytes": 223864
     },
     {
      "path": "Week 5/Lesson 2 - The Great/Record or Meaning/01 - Sign - Recorded fac.pdf",
@@ -1672,7 +1735,7 @@
    "folder": "Week 5/Lesson 4 - When the Lions",
    "combined": {
     "path": "Week 5/Lesson 4 - When the Lions/Lesson 4 - all cards.pdf",
-    "bytes": 68617
+    "bytes": 309260
    },
    "files": [
     {
@@ -1681,6 +1744,13 @@
      "activity": "Pictures",
      "label": "Frontispiece of the Narrative, 1845 (detail)",
      "bytes": 68617
+    },
+    {
+     "path": "Week 5/Lesson 4 - When the Lions/Pictures/02 - A.pdf",
+     "thumb": "th/Week 5/Lesson 4 - When the Lions/Pictures/02 - A.jpg",
+     "activity": "Pictures",
+     "label": "Southworth & Hawes, Wendell Phillips, daguerreotype, about 1850",
+     "bytes": 261366
     }
    ]
   },
@@ -1692,7 +1762,7 @@
    "folder": "Week 6/Lesson 1 - The Pathway",
    "combined": {
     "path": "Week 6/Lesson 1 - The Pathway/Lesson 1 - all cards.pdf",
-    "bytes": 250606
+    "bytes": 515741
    },
    "files": [
     {
@@ -1701,6 +1771,20 @@
      "activity": "Pictures",
      "label": "Baltimore, published by N. Hickman, 1837",
      "bytes": 232776
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/Pictures/02 - Four hewn.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/Pictures/02 - Four hewn.jpg",
+     "activity": "Pictures",
+     "label": "AI-generated illustration",
+     "bytes": 205346
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/Pictures/03 - A print of.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/Pictures/03 - A print of.jpg",
+     "activity": "Pictures",
+     "label": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847",
+     "bytes": 102058
     },
     {
      "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/01 - Sign - The street.pdf",
@@ -2156,7 +2240,7 @@
    "folder": "Week 7/Lesson 2 - The Escape and",
    "combined": {
     "path": "Week 7/Lesson 2 - The Escape and/Lesson 2 - all cards.pdf",
-    "bytes": 91662
+    "bytes": 769942
    },
    "files": [
     {
@@ -2165,6 +2249,13 @@
      "activity": "Pictures",
      "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
      "bytes": 83350
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/Pictures/02 - The front.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/Pictures/02 - The front.jpg",
+     "activity": "Pictures",
+     "label": "The Liberator, vol. 1, no. 1, January 1, 1831",
+     "bytes": 698482
     },
     {
      "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/01 - Sign - Protects his.pdf",
@@ -2404,7 +2495,7 @@
    "folder": "Week 8/Lesson 2 - Draft It",
    "combined": {
     "path": "Week 8/Lesson 2 - Draft It/Lesson 2 - all cards.pdf",
-    "bytes": 67739
+    "bytes": 490940
    },
    "files": [
     {
@@ -2413,6 +2504,13 @@
      "activity": "Pictures",
      "label": "James Madison, 1809",
      "bytes": 67739
+    },
+    {
+     "path": "Week 8/Lesson 2 - Draft It/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 8/Lesson 2 - Draft It/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "Broadside headed Fellow-Citizens of Massachusetts! Read and Consider, 1854",
+     "bytes": 443172
     }
    ]
   },
@@ -2444,7 +2542,7 @@
    "folder": "Week 8/Lesson 4 - Publish It",
    "combined": {
     "path": "Week 8/Lesson 4 - Publish It/Lesson 4 - all cards.pdf",
-    "bytes": 78645
+    "bytes": 371327
    },
    "files": [
     {
@@ -2453,6 +2551,13 @@
      "activity": "Pictures",
      "label": "“Franklin” common press, about 1720",
      "bytes": 68526
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "Broadside headed Presentation and Farewell Meeting!!, 1849",
+     "bytes": 314133
     },
     {
      "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/01 - Sign - Headline.pdf",
