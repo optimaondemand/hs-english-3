@@ -1,0 +1,3598 @@
+{
+ "version": 1,
+ "module": "English 3 · Hamlet",
+ "made": "2026-12-23",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-watch-and-the-court.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Watch and the Court",
+   "folder": "Week 1/Lesson 1 - The Watch and the",
+   "combined": {
+    "path": "Week 1/Lesson 1 - The Watch and the/Lesson 1 - all cards.pdf",
+    "bytes": 2034392
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1834",
+     "bytes": 573660
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, The Queen Tries to Console Hamlet, 1834, lithograph",
+     "bytes": 797875
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Pictures/03 - A.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Pictures/03 - A.jpg",
+     "activity": "Pictures",
+     "label": "Georg Braun and Frans Hogenberg, view of Elsinore and the Sound, from Civitates Orbis Terrarum, volume 4, Cologne, 1594",
+     "bytes": 688153
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/01 - Sign - Norway.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/01 - Sign - Norway.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "Norway",
+     "bytes": 19630
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/02 - Sign - France.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/02 - Sign - France.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "France",
+     "bytes": 18690
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/03 - Sign - Elsinore, De.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/03 - Sign - Elsinore, De.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "Elsinore, Denmark",
+     "bytes": 18583
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/04 - Sign - Wittenberg.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/04 - Sign - Wittenberg.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "Wittenberg",
+     "bytes": 18778
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/05 - Card A - Stand ho.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/05 - Card A - Stand ho.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“Stand, ho! Who is there?”",
+     "bytes": 20112
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/06 - Card B - A truant.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/06 - Card B - A truant.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“A truant disposition, good my lord.”",
+     "bytes": 21555
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/07 - Card C - Take thy.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/07 - Card C - Take thy.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“Take thy fair hour, Laertes; time be thine”",
+     "bytes": 21545
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/08 - Card D - Of.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/08 - Card D - Of.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“Of unimproved mettle, hot and full”",
+     "bytes": 21083
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/09 - Card E - It is mos.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/09 - Card E - It is mos.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“It is most retrograde to our desire”",
+     "bytes": 20419
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/10 - Card F - upon the.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/The Map of Hamlets World/10 - Card F - upon the.jpg",
+     "activity": "The Map of Hamlet’s World",
+     "label": "“upon the platform where we watch”",
+     "bytes": 21317
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/01 - Sign - Shown to the.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/01 - Sign - Shown to the.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "Shown to the court",
+     "bytes": 18683
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/02 - Sign - Held inside.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/02 - Sign - Held inside.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "Held inside",
+     "bytes": 17628
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/03 - Card A - Tis not.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/03 - Card A - Tis not.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“’Tis not alone my inky cloak, good mother”",
+     "bytes": 20572
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/04 - Card B - But break.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/04 - Card B - But break.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“But break, my heart, for I must hold my tongue.”",
+     "bytes": 21026
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/05 - Card C - With one.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/05 - Card C - With one.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“With one auspicious and one dropping eye”",
+     "bytes": 20792
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/06 - Card D - But I hav.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/06 - Card D - But I hav.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“But I have that within which passeth show”",
+     "bytes": 20661
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/07 - Card E - Nor windy.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/07 - Card E - Nor windy.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“Nor windy suspiration of forc’d breath”",
+     "bytes": 21704
+    },
+    {
+     "path": "Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/08 - Card F - I doubt s.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The Watch and the/Shown or Held Inside/08 - Card F - I doubt s.jpg",
+     "activity": "Shown or Held Inside?",
+     "label": "“I doubt some foul play: would the night were come!”",
+     "bytes": 22177
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-ghosts-charge.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Ghost's Charge",
+   "folder": "Week 1/Lesson 2 - The Ghost's Charge",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The Ghost's Charge/Lesson 2 - all cards.pdf",
+    "bytes": 1557655
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1835",
+     "bytes": 694649
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet Tries to Follow His Father’s Ghost, 1835, lithograph",
+     "bytes": 876569
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/01 - Sign - Do this.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/01 - Sign - Do this.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "Do this",
+     "bytes": 17645
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/02 - Sign - Do not do th.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/02 - Sign - Do not do th.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "Do not do this",
+     "bytes": 18031
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/03 - Card A - Revenge h.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/03 - Card A - Revenge h.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“Revenge his foul and most unnatural murder.”",
+     "bytes": 20847
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/04 - Card B - Taint not.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/04 - Card B - Taint not.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“Taint not thy mind”",
+     "bytes": 20067
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/05 - Card C - Remember.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/05 - Card C - Remember.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“Remember me.”",
+     "bytes": 20075
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/06 - Card D - nor let t.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/06 - Card D - nor let t.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“nor let thy soul contrive / Against thy mother aught”",
+     "bytes": 20681
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/07 - Card E - but lend.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/07 - Card E - but lend.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“but lend thy serious hearing”",
+     "bytes": 20677
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/08 - Card F - Pity me n.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Ghost's Charge/Do This Do Not Do That/08 - Card F - Pity me n.jpg",
+     "activity": "Do This, Do Not Do That",
+     "label": "“Pity me not”",
+     "bytes": 19821
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 463460
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Pictures/01 - Rembrandt.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Pictures/01 - Rembrandt.jpg",
+     "activity": "Pictures",
+     "label": "Rembrandt, 1648",
+     "bytes": 433533
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - usurp.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - usurp.jpg",
+     "activity": "Word Study",
+     "label": "usurp",
+     "bytes": 26988
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - harbinger.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - harbinger.jpg",
+     "activity": "Word Study",
+     "label": "harbinger",
+     "bytes": 26781
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - auspicious.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - auspicious.jpg",
+     "activity": "Word Study",
+     "label": "auspicious",
+     "bytes": 28879
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - obsequious.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - obsequious.jpg",
+     "activity": "Word Study",
+     "label": "obsequious",
+     "bytes": 30296
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - countenance.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - countenance.jpg",
+     "activity": "Word Study",
+     "label": "countenance",
+     "bytes": 27231
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - husbandry.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - husbandry.jpg",
+     "activity": "Word Study",
+     "label": "husbandry",
+     "bytes": 27332
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - prodigal.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - prodigal.jpg",
+     "activity": "Word Study",
+     "label": "prodigal",
+     "bytes": 29761
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - antic.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - antic.jpg",
+     "activity": "Word Study",
+     "label": "antic",
+     "bytes": 28441
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - perturbed.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - perturbed.jpg",
+     "activity": "Word Study",
+     "label": "perturbed",
+     "bytes": 29011
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - adieu.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - adieu.jpg",
+     "activity": "Word Study",
+     "label": "adieu",
+     "bytes": 28068
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/01 - Sign - Can stand al.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/01 - Sign - Can stand al.jpg",
+     "activity": "Stands or Leans?",
+     "label": "Can stand alone",
+     "bytes": 18290
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/02 - Sign - Leans.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/02 - Sign - Leans.jpg",
+     "activity": "Stands or Leans?",
+     "label": "Leans",
+     "bytes": 17600
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/03 - Card A - when thou.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/03 - Card A - when thou.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“when thou shalt hear”",
+     "bytes": 19980
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/04 - Card B - So art th.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/04 - Card B - So art th.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“So art thou to revenge”",
+     "bytes": 20194
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/05 - Card C - If thou.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/05 - Card C - If thou.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“If thou didst ever thy dear father love”",
+     "bytes": 21406
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/06 - Card D - I shall n.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/06 - Card D - I shall n.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“I shall not look upon his like again.”",
+     "bytes": 19722
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/07 - Card E - while mem.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/07 - Card E - while mem.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“while memory holds a seat”",
+     "bytes": 20442
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/08 - Card F - Let it be.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Stands or Leans/08 - Card F - Let it be.jpg",
+     "activity": "Stands or Leans?",
+     "label": "“Let it be tenable in your silence still”",
+     "bytes": 20718
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-platform-at-elsinore.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Platform at Elsinore",
+   "folder": "Week 1/Lesson 4 - The Platform at",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Platform at/Lesson 4 - all cards.pdf",
+    "bytes": 1567704
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1843",
+     "bytes": 685931
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, The Ghost on the Terrace, 1843, lithograph",
+     "bytes": 890850
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/01 - Sign - The watch po.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/01 - Sign - The watch po.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": "The watch post",
+     "bytes": 19595
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/02 - Sign - Where the Gh.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/02 - Sign - Where the Gh.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": "Where the Ghost enters",
+     "bytes": 19031
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/03 - Sign - Where the Gh.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/03 - Sign - Where the Gh.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": "Where the Ghost beckons",
+     "bytes": 19643
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/04 - Sign - Where the oa.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/04 - Sign - Where the oa.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": "Where the oath is sworn",
+     "bytes": 19181
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/05 - Passage - Watch.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/05 - Passage - Watch.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 21859
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/06 - Passage - Enters.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/06 - Passage - Enters.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 22174
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/07 - Passage - Enters.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/07 - Passage - Enters.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 19731
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/08 - Passage - Beckons.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/08 - Passage - Beckons.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 22727
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/09 - Passage - Beckons.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/09 - Passage - Beckons.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 21554
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Platform at/Walk/10 - Passage - Oath.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Platform at/Walk/10 - Passage - Oath.jpg",
+     "activity": "The Platform at Elsinore",
+     "label": null,
+     "bytes": 23157
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-spies-at-elsinore.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Spies at Elsinore",
+   "folder": "Week 2/Lesson 1 - Spies at Elsinore",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Spies at Elsinore/Lesson 1 - all cards.pdf",
+    "bytes": 1066433
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1834–43",
+     "bytes": 485711
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Polonius and Hamlet, 1834–43, lithograph",
+     "bytes": 571496
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/01 - Sign - Polonius Rey.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/01 - Sign - Polonius Rey.jpg",
+     "activity": "The Web of Watchers",
+     "label": "Polonius → Reynaldo → Laertes",
+     "bytes": 29999
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/02 - Sign - King and Que.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/02 - Sign - King and Que.jpg",
+     "activity": "The Web of Watchers",
+     "label": "King and Queen → Rosencrantz and Guildenstern → Hamlet",
+     "bytes": 30926
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/03 - Sign - Polonius and.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/03 - Sign - Polonius and.jpg",
+     "activity": "The Web of Watchers",
+     "label": "Polonius and King → Ophelia → Hamlet",
+     "bytes": 30076
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/04 - Card A - At such a.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/04 - Card A - At such a.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“At such a time I’ll loose my daughter to him.”",
+     "bytes": 20881
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/05 - Card B - Enquire m.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/05 - Card B - Enquire m.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“Enquire me first what Danskers are in Paris;”",
+     "bytes": 21409
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/06 - Card C - To draw h.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/06 - Card C - To draw h.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“To draw him on to pleasures and to gather,”",
+     "bytes": 20882
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/07 - Card D - Your bait.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/07 - Card D - Your bait.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“Your bait of falsehood takes this carp of truth;”",
+     "bytes": 22044
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/08 - Card E - Be you an.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/08 - Card E - Be you an.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“Be you and I behind an arras then,”",
+     "bytes": 20952
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/09 - Card F - And bring.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/The Web of Watchers/09 - Card F - And bring.jpg",
+     "activity": "The Web of Watchers",
+     "label": "“And bring these gentlemen where Hamlet is.”",
+     "bytes": 20263
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/01 - Sign - Verse.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/01 - Sign - Verse.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "Verse",
+     "bytes": 19386
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/02 - Sign - Prose.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/02 - Sign - Prose.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "Prose",
+     "bytes": 19104
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/03 - Card A - Welcome d.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/03 - Card A - Welcome d.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“Welcome, dear Rosencrantz and Guildenstern.”",
+     "bytes": 21761
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/04 - Card B - I have of.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/04 - Card B - I have of.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“I have of late, but wherefore I know not, lost all my mirth,”",
+     "bytes": 22721
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/05 - Card C - Pale as h.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/05 - Card C - Pale as h.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“Pale as his shirt, his knees knocking each other,”",
+     "bytes": 20697
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/06 - Card D - there is.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/06 - Card D - there is.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“there is a kind of confession in your looks,”",
+     "bytes": 22168
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/07 - Card E - Therefore.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/07 - Card E - Therefore.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“Therefore, since brevity is the soul of wit,”",
+     "bytes": 22603
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/08 - Card F - How pregn.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/08 - Card F - How pregn.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“How pregnant sometimes his replies are!”",
+     "bytes": 21025
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/09 - Card G - Good.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/09 - Card G - Good.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“Good gentlemen, he hath much talk’d of you,”",
+     "bytes": 21715
+    },
+    {
+     "path": "Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/10 - Card H - old men h.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Spies at Elsinore/Two Ways of Speaking/10 - Card H - old men h.jpg",
+     "activity": "Two Ways of Speaking",
+     "label": "“old men have grey beards;”",
+     "bytes": 21639
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-players.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Players",
+   "folder": "Week 2/Lesson 2 - The Players",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Players/Lesson 2 - all cards.pdf",
+    "bytes": 813124
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Players/Pictures/01 - Jacques.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Pictures/01 - Jacques.jpg",
+     "activity": "Pictures",
+     "label": "Jacques Callot, about 1618–20",
+     "bytes": 310427
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Pictures/02 - An etching.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Pictures/02 - An etching.jpg",
+     "activity": "Pictures",
+     "label": "Jacques Callot, Le Pantalon ou Cassandre, from The Three Actors, about 1618–20, etching and engraving",
+     "bytes": 504946
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/01 - Sign - The First Pl.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/01 - Sign - The First Pl.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "The First Player",
+     "bytes": 18693
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/02 - Sign - Hamlet.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/02 - Sign - Hamlet.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "Hamlet",
+     "bytes": 17450
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/03 - Card A - But in a.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/03 - Card A - But in a.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "“But in a fiction, in a dream of passion,”",
+     "bytes": 20867
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/04 - Card B - unpregnan.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/04 - Card B - unpregnan.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "“unpregnant of my cause”",
+     "bytes": 20774
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/05 - Card C - Tears in.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/05 - Card C - Tears in.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "“Tears in his eyes, distraction in’s aspect,”",
+     "bytes": 20606
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/06 - Card D - A dull an.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/06 - Card D - A dull an.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "“A dull and muddy-mettled rascal”",
+     "bytes": 20463
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/Two Men on One Stage/07 - Card E - A broken.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/Two Men on One Stage/07 - Card E - A broken.jpg",
+     "activity": "Two Men on One Stage",
+     "label": "“A broken voice, and his whole function suiting”",
+     "bytes": 21193
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/01 - Sign - Step 1.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/01 - Sign - Step 1.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 1",
+     "bytes": 19318
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/02 - Sign - Step 2.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/02 - Sign - Step 2.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 2",
+     "bytes": 19111
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/03 - Sign - Step 3.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/03 - Sign - Step 3.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 3",
+     "bytes": 19113
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/04 - Sign - Step 4.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/04 - Sign - Step 4.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 4",
+     "bytes": 19347
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/05 - Sign - Step 5.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/05 - Sign - Step 5.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 5",
+     "bytes": 19509
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/06 - Sign - Step 6.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/06 - Sign - Step 6.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "Step 6",
+     "bytes": 19437
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/07 - Card A - About my.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/07 - Card A - About my.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“About, my brain! I have heard”",
+     "bytes": 22138
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/08 - Card B - Is it not.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/08 - Card B - Is it not.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“Is it not monstrous that this player here,”",
+     "bytes": 21780
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/09 - Card C - The play'.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/09 - Card C - The play'.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“The play’s the thing / Wherein I’ll catch the conscience of the King.”",
+     "bytes": 22373
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/10 - Card D - Why what.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/10 - Card D - Why what.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“Why, what an ass am I!”",
+     "bytes": 21314
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/11 - Card E - The spiri.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/11 - Card E - The spiri.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“The spirit that I have seen / May be the devil”",
+     "bytes": 22034
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Players/The Steps of the Argumen/12 - Card F - Am I a.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Players/The Steps of the Argumen/12 - Card F - Am I a.jpg",
+     "activity": "The Steps of the Argument",
+     "label": "“Am I a coward?”",
+     "bytes": 21502
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 409227
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Pictures/01 - Rembrandt.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Pictures/01 - Rembrandt.jpg",
+     "activity": "Pictures",
+     "label": "Rembrandt, 1658",
+     "bytes": 388329
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - perusal.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - perusal.jpg",
+     "activity": "Word Study",
+     "label": "perusal",
+     "bytes": 27824
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - entreaty.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - entreaty.jpg",
+     "activity": "Word Study",
+     "label": "entreaty",
+     "bytes": 26366
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - distemper.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - distemper.jpg",
+     "activity": "Word Study",
+     "label": "distemper",
+     "bytes": 25789
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - firmament.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - firmament.jpg",
+     "activity": "Word Study",
+     "label": "firmament",
+     "bytes": 26962
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - brevity.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - brevity.jpg",
+     "activity": "Word Study",
+     "label": "brevity",
+     "bytes": 27237
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - surmise.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - surmise.jpg",
+     "activity": "Word Study",
+     "label": "surmise",
+     "bytes": 27806
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - sterile.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - sterile.jpg",
+     "activity": "Word Study",
+     "label": "sterile",
+     "bytes": 27978
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - pestilent.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - pestilent.jpg",
+     "activity": "Word Study",
+     "label": "pestilent",
+     "bytes": 28052
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - paragon.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - paragon.jpg",
+     "activity": "Word Study",
+     "label": "paragon",
+     "bytes": 26645
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - quintessence.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - quintessence.jpg",
+     "activity": "Word Study",
+     "label": "quintessence",
+     "bytes": 27152
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-lobby.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Lobby",
+   "folder": "Week 2/Lesson 4 - The Lobby",
+   "combined": {
+    "path": "Week 2/Lesson 4 - The Lobby/Lesson 4 - all cards.pdf",
+    "bytes": 311051
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Pictures/01 - Dirck van.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Pictures/01 - Dirck van.jpg",
+     "activity": "Pictures",
+     "label": "Dirck van Delen, 1630–32",
+     "bytes": 291781
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/01 - Sign - Where the le.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/01 - Sign - Where the le.jpg",
+     "activity": "The Lobby",
+     "label": "Where the letter is read",
+     "bytes": 17285
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/02 - Sign - Where Hamlet.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/02 - Sign - Where Hamlet.jpg",
+     "activity": "The Lobby",
+     "label": "Where Hamlet walks reading",
+     "bytes": 17771
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/03 - Sign - The two old.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/03 - Sign - The two old.jpg",
+     "activity": "The Lobby",
+     "label": "The two old friends",
+     "bytes": 18046
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/04 - Sign - Where the pl.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/04 - Sign - Where the pl.jpg",
+     "activity": "The Lobby",
+     "label": "Where the players are welcomed",
+     "bytes": 18887
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/05 - Passage - Letter.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/05 - Passage - Letter.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 21281
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/06 - Passage - Reading.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/06 - Passage - Reading.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20387
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/07 - Passage - Reading.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/07 - Passage - Reading.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20628
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/08 - Passage - Reading.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/08 - Passage - Reading.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20297
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/09 - Passage - Reading.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/09 - Passage - Reading.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20717
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/10 - Passage - Reading.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/10 - Passage - Reading.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 23586
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/11 - Passage - Friends.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/11 - Passage - Friends.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 22644
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/12 - Passage - Friends.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/12 - Passage - Friends.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20596
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/13 - Passage - Friends.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/13 - Passage - Friends.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 23261
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/14 - Passage - Friends.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/14 - Passage - Friends.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 20530
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Lobby/Walk/15 - Passage - Players.pdf",
+     "thumb": "th/Week 2/Lesson 4 - The Lobby/Walk/15 - Passage - Players.jpg",
+     "activity": "The Lobby",
+     "label": null,
+     "bytes": 25324
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-to-be.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "To Be",
+   "folder": "Week 3/Lesson 1 - To Be",
+   "combined": {
+    "path": "Week 3/Lesson 1 - To Be/Lesson 1 - all cards.pdf",
+    "bytes": 409694
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - To Be/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet and Ophelia",
+     "bytes": 397513
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/01 - Sign - Behind the h.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/01 - Sign - Behind the h.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Behind the hiding place",
+     "bytes": 20333
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/02 - Sign - Ophelia.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/02 - Sign - Ophelia.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Ophelia",
+     "bytes": 19238
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/03 - Sign - Hamlet.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/03 - Sign - Hamlet.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Hamlet",
+     "bytes": 18837
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/04 - Sign - You, the aud.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/04 - Sign - You, the aud.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "You, the audience",
+     "bytes": 20456
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/05 - Card A - Knows peo.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/05 - Card A - Knows peo.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Knows people are hidden, because her father told her to walk here",
+     "bytes": 22254
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/06 - Card B - Set up th.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/06 - Card B - Set up th.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Set up this meeting to test whether love has upset Hamlet",
+     "bytes": 21116
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/07 - Card C - Begins to.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/07 - Card C - Begins to.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Begins to speak with no sign that he knows anyone is watching",
+     "bytes": 20950
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/08 - Card D - Says befo.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/08 - Card D - Says befo.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Says, before Hamlet enters, that a deed of his weighs on him",
+     "bytes": 21297
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/09 - Card E - Hears the.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/09 - Card E - Hears the.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Hears the King admit a guilty deed and sees every hiding place",
+     "bytes": 21697
+    },
+    {
+     "path": "Week 3/Lesson 1 - To Be/The Room and Its Hiding/10 - Card F - Hands bac.pdf",
+     "thumb": "th/Week 3/Lesson 1 - To Be/The Room and Its Hiding/10 - Card F - Hands bac.jpg",
+     "activity": "The Room and Its Hiding Place",
+     "label": "Hands back remembrances, and hears herself turned away",
+     "bytes": 22177
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-mousetrap.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Mousetrap",
+   "folder": "Week 3/Lesson 2 - The Mousetrap",
+   "combined": {
+    "path": "Week 3/Lesson 2 - The Mousetrap/Lesson 2 - all cards.pdf",
+    "bytes": 1076385
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Pictures/01 - Jacques.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Pictures/01 - Jacques.jpg",
+     "activity": "Pictures",
+     "label": "Jacques Callot, about 1622",
+     "bytes": 507257
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Pictures/02 - A print of.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Pictures/02 - A print of.jpg",
+     "activity": "Pictures",
+     "label": "Jacques Callot, frontispiece to Balli di Sfessania, about 1622, etching and engraving (detail)",
+     "bytes": 568281
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/01 - Sign - Warns agains.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/01 - Sign - Warns agains.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "Warns against: too much",
+     "bytes": 19060
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/02 - Sign - Warns agains.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/02 - Sign - Warns agains.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "Warns against: too little",
+     "bytes": 18375
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/03 - Sign - Asks for thi.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/03 - Sign - Asks for thi.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "Asks for this",
+     "bytes": 18509
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/04 - Card A - do not sa.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/04 - Card A - do not sa.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“do not saw the air too much with your hand”",
+     "bytes": 20965
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/05 - Card B - trippingl.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/05 - Card B - trippingl.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“trippingly on the tongue”",
+     "bytes": 20575
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/06 - Card C - Be not to.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/06 - Card C - Be not to.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“Be not too tame neither”",
+     "bytes": 19333
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/07 - Card D - tear a.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/07 - Card D - tear a.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“tear a passion to tatters”",
+     "bytes": 19653
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/08 - Card E - a tempera.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/08 - Card E - a tempera.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“a temperance that may give it smoothness”",
+     "bytes": 20381
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/09 - Card F - It.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/09 - Card F - It.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“It out-Herods Herod.”",
+     "bytes": 20346
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/10 - Card G - let your.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Hamlets Notes to the Act/10 - Card G - let your.jpg",
+     "activity": "Hamlet’s Notes to the Actors",
+     "label": "“let your own discretion be your tutor”",
+     "bytes": 21623
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/01 - Sign - 1.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/01 - Sign - 1.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "1",
+     "bytes": 18012
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/02 - Sign - 2.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/02 - Sign - 2.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "2",
+     "bytes": 17821
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/03 - Sign - 3.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/03 - Sign - 3.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "3",
+     "bytes": 17819
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/04 - Sign - 4.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/04 - Sign - 4.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "4",
+     "bytes": 18065
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/05 - Sign - 5.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/05 - Sign - 5.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "5",
+     "bytes": 18225
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/06 - Sign - 6.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/06 - Sign - 6.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "6",
+     "bytes": 18159
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/07 - Card A - The King.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/07 - Card A - The King.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“The King rises.”",
+     "bytes": 19266
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/08 - Card B - This is o.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/08 - Card B - This is o.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“This is one Lucianus, nephew to the King.”",
+     "bytes": 21188
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/09 - Card C - I'll take.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/09 - Card C - I'll take.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“I’ll take the ghost’s word for a thousand pound.”",
+     "bytes": 21324
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/10 - Card D - Madam how.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/10 - Card D - Madam how.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“Madam, how like you this play?”",
+     "bytes": 21598
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/11 - Card E - Give me s.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/11 - Card E - Give me s.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“Give me some light. Away.”",
+     "bytes": 20258
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/12 - Card F - He poison.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Mousetrap/Put the Trap in Order/12 - Card F - He poison.jpg",
+     "activity": "Put the Trap in Order",
+     "label": "“He poisons him i’ th’garden for’s estate.”",
+     "bytes": 20362
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 814206
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Pictures/01 - Albrecht.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Pictures/01 - Albrecht.jpg",
+     "activity": "Pictures",
+     "label": "Albrecht Dürer, Melencolia I, 1514",
+     "bytes": 784032
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - turbulent.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - turbulent.jpg",
+     "activity": "Word Study",
+     "label": "turbulent",
+     "bytes": 28161
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - resolution.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - resolution.jpg",
+     "activity": "Word Study",
+     "label": "resolution",
+     "bytes": 26633
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - contumely.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - contumely.jpg",
+     "activity": "Word Study",
+     "label": "contumely",
+     "bytes": 26578
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - orisons.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - orisons.jpg",
+     "activity": "Word Study",
+     "label": "orisons",
+     "bytes": 24857
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - calumny.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - calumny.jpg",
+     "activity": "Word Study",
+     "label": "calumny",
+     "bytes": 26188
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - temperance.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - temperance.jpg",
+     "activity": "Word Study",
+     "label": "temperance",
+     "bytes": 27388
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - judicious.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - judicious.jpg",
+     "activity": "Word Study",
+     "label": "judicious",
+     "bytes": 28681
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - censure.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - censure.jpg",
+     "activity": "Word Study",
+     "label": "censure",
+     "bytes": 28017
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - occulted.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - occulted.jpg",
+     "activity": "Word Study",
+     "label": "occulted",
+     "bytes": 28262
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - bourn.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - bourn.jpg",
+     "activity": "Word Study",
+     "label": "bourn",
+     "bytes": 26767
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/01 - Sign - Matching sha.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/01 - Sign - Matching sha.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "Matching shapes, adding up",
+     "bytes": 20605
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/02 - Sign - Antithesis o.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/02 - Sign - Antithesis o.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "Antithesis: opposed ideas",
+     "bytes": 20071
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/03 - Card A - Rich gift.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/03 - Card A - Rich gift.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“Rich gifts wax poor when givers prove unkind.”",
+     "bytes": 23352
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/04 - Card B - The.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/04 - Card B - The.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“The courtier’s, soldier’s, scholar’s, eye, tongue, sword,”",
+     "bytes": 22863
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/05 - Card C - For some.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/05 - Card C - For some.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“For some must watch, while some must sleep”",
+     "bytes": 22296
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/06 - Card D - Grief joy.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/06 - Card D - Grief joy.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“Grief joys, joy grieves, on slender accident.”",
+     "bytes": 22422
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/07 - Card E - torrent.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/07 - Card E - torrent.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“torrent, tempest, and, as I may say, whirlwind of passion”",
+     "bytes": 22497
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/08 - Card F - make the.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Matching Shape or Opposi/08 - Card F - make the.jpg",
+     "activity": "Matching Shape, or Opposite Ideas?",
+     "label": "“make the unskilful laugh, cannot but make the judicious grieve”",
+     "bytes": 22986
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-hall-set-for-a-play.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The Hall Set for a Play",
+   "folder": "Week 3/Lesson 4 - The Hall Set for a",
+   "combined": {
+    "path": "Week 3/Lesson 4 - The Hall Set for a/Lesson 4 - all cards.pdf",
+    "bytes": 664445
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1835",
+     "bytes": 275175
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet Makes the Players Enact the Poisoning of His Father, plate 7 from Hamlet, 1835, lithograph (detail)",
+     "bytes": 389091
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/01 - Sign - The whole co.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/01 - Sign - The whole co.jpg",
+     "activity": "Who Heard What?",
+     "label": "The whole court",
+     "bytes": 18347
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/02 - Sign - Hamlet and H.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/02 - Sign - Hamlet and H.jpg",
+     "activity": "Who Heard What?",
+     "label": "Hamlet and Horatio",
+     "bytes": 17555
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/03 - Sign - Only you, th.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/03 - Sign - Only you, th.jpg",
+     "activity": "Who Heard What?",
+     "label": "Only you, the audience",
+     "bytes": 18586
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/04 - Card A - The King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/04 - Card A - The King.jpg",
+     "activity": "Who Heard What?",
+     "label": "“The King rises.”",
+     "bytes": 18603
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/05 - Card B - How smart.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/05 - Card B - How smart.jpg",
+     "activity": "Who Heard What?",
+     "label": "“How smart a lash that speech doth give my conscience!”",
+     "bytes": 21109
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/06 - Card C - Give me s.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/06 - Card C - Give me s.jpg",
+     "activity": "Who Heard What?",
+     "label": "“Give me some light. Away.”",
+     "bytes": 19896
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/07 - Card D - after we.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/07 - Card D - after we.jpg",
+     "activity": "Who Heard What?",
+     "label": "“after we will both our judgements join”",
+     "bytes": 20427
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Who Heard What/08 - Card E - Didst.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Who Heard What/08 - Card E - Didst.jpg",
+     "activity": "Who Heard What?",
+     "label": "“Didst perceive?”",
+     "bytes": 19630
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/01 - Sign - Where Hamlet.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/01 - Sign - Where Hamlet.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": "Where Hamlet instructs the players",
+     "bytes": 19451
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/02 - Sign - Horatio's po.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/02 - Sign - Horatio's po.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": "Horatio’s post",
+     "bytes": 18542
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/03 - Sign - The dumb sho.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/03 - Sign - The dumb sho.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": "The dumb show",
+     "bytes": 19299
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/04 - Sign - The King's s.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/04 - Sign - The King's s.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": "The King’s seat",
+     "bytes": 18271
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/05 - Passage - Players.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/05 - Passage - Players.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 23902
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/06 - Passage - Horatio.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/06 - Passage - Horatio.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 24290
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/07 - Passage - Show.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/07 - Passage - Show.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 22859
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/08 - Passage - King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/08 - Passage - King.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 19019
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/09 - Passage - King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/09 - Passage - King.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 20583
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/10 - Passage - King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/10 - Passage - King.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 21198
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/11 - Passage - King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/11 - Passage - King.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 20548
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hall Set for a/Walk/12 - Passage - King.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Hall Set for a/Walk/12 - Passage - King.jpg",
+     "activity": "The Hall Set for a Play",
+     "label": null,
+     "bytes": 19468
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-prayer-and-the-closet.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Prayer and the Closet",
+   "folder": "Week 4/Lesson 1 - The Prayer and the",
+   "combined": {
+    "path": "Week 4/Lesson 1 - The Prayer and the/Lesson 1 - all cards.pdf",
+    "bytes": 744197
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1834",
+     "bytes": 309520
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet and the Queen, 1834, plate 10 of Hamlet",
+     "bytes": 441180
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/01 - Sign - Claudius ask.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/01 - Sign - Claudius ask.jpg",
+     "activity": "Two Chances",
+     "label": "Claudius asks for",
+     "bytes": 18498
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/02 - Sign - Claudius kee.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/02 - Sign - Claudius kee.jpg",
+     "activity": "Two Chances",
+     "label": "Claudius keeps",
+     "bytes": 18364
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/03 - Sign - Hamlet waits.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/03 - Sign - Hamlet waits.jpg",
+     "activity": "Two Chances",
+     "label": "Hamlet waits (3.3)",
+     "bytes": 18015
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/04 - Sign - Hamlet acts.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/04 - Sign - Hamlet acts.jpg",
+     "activity": "Two Chances",
+     "label": "Hamlet acts (3.4)",
+     "bytes": 17794
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/05 - Card A - Bow stubb.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/05 - Card A - Bow stubb.jpg",
+     "activity": "Two Chances",
+     "label": "“Bow, stubborn knees; and heart with strings of steel,”",
+     "bytes": 20980
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/06 - Card B - Help ange.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/06 - Card B - Help ange.jpg",
+     "activity": "Two Chances",
+     "label": "“Help, angels! Make assay:”",
+     "bytes": 20054
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/07 - Card C - My crown.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/07 - Card C - My crown.jpg",
+     "activity": "Two Chances",
+     "label": "“My crown, mine own ambition, and my queen.”",
+     "bytes": 21524
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/08 - Card D - since I a.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/08 - Card D - since I a.jpg",
+     "activity": "Two Chances",
+     "label": "“since I am still possess’d / Of those effects for which I did the murder”",
+     "bytes": 21368
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/09 - Card E - And am I.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/09 - Card E - And am I.jpg",
+     "activity": "Two Chances",
+     "label": "“And am I then reveng’d, / To take him in the purging of his soul,”",
+     "bytes": 20721
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/10 - Card F - Dead for.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/10 - Card F - Dead for.jpg",
+     "activity": "Two Chances",
+     "label": "“Dead for a ducat, dead!”",
+     "bytes": 20505
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Prayer and the/Two Chances/11 - Card G - Nay I kno.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Prayer and the/Two Chances/11 - Card G - Nay I kno.jpg",
+     "activity": "Two Chances",
+     "label": "“Nay, I know not. Is it the King?”",
+     "bytes": 20410
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-hide-fox.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Hide Fox",
+   "folder": "Week 4/Lesson 2 - Hide Fox",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Hide Fox/Lesson 2 - all cards.pdf",
+    "bytes": 542273
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Pictures/01 - Frans Huys.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Pictures/01 - Frans Huys.jpg",
+     "activity": "Pictures",
+     "label": "Frans Huys after Pieter Bruegel the Elder, about 1560–62",
+     "bytes": 516481
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/01 - Sign - The castle.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/01 - Sign - The castle.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "The castle",
+     "bytes": 18857
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/02 - Sign - The ship.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/02 - Sign - The ship.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "The ship",
+     "bytes": 18955
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/03 - Sign - England.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/03 - Sign - England.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "England",
+     "bytes": 18670
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/04 - Sign - Across Denma.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/04 - Sign - Across Denma.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "Across Denmark",
+     "bytes": 19467
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/05 - Sign - Poland.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/05 - Sign - Poland.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "Poland",
+     "bytes": 18925
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/06 - Card A - bring the.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/06 - Card A - bring the.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "“bring the body / Into the chapel.”",
+     "bytes": 21878
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/07 - Card B - The bark.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/07 - Card B - The bark.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "“The bark is ready, and the wind at help,”",
+     "bytes": 22291
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/08 - Card C - By letter.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/08 - Card C - By letter.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "“By letters conjuring to that effect,”",
+     "bytes": 21900
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/09 - Card D - Craves th.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/09 - Card D - Craves th.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "“Craves the conveyance of a promis’d march”",
+     "bytes": 22222
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/10 - Card E - We go to.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Where Is Everyone Going/10 - Card E - We go to.jpg",
+     "activity": "Where Is Everyone Going?",
+     "label": "“We go to gain a little patch of ground”",
+     "bytes": 21171
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/01 - Sign - Said to the.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/01 - Sign - Said to the.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "Said to the Queen or to Hamlet",
+     "bytes": 19084
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/02 - Sign - Said when no.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/02 - Sign - Said when no.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "Said when no one can hear",
+     "bytes": 19202
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/03 - Card A - His liber.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/03 - Card A - His liber.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“His liberty is full of threats to all;”",
+     "bytes": 20698
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/04 - Card B - And let t.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/04 - Card B - And let t.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“And let them know both what we mean to do”",
+     "bytes": 20426
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/05 - Card C - Hamlet th.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/05 - Card C - Hamlet th.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“Hamlet, this deed, for thine especial safety,”",
+     "bytes": 20929
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/06 - Card D - Thy lovin.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/06 - Card D - Thy lovin.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“Thy loving father, Hamlet.”",
+     "bytes": 20118
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/07 - Card E - The prese.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/07 - Card E - The prese.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“The present death of Hamlet. Do it, England;”",
+     "bytes": 20363
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/08 - Card F - Howe'er m.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Said Aloud Said Alone/08 - Card F - Howe'er m.jpg",
+     "activity": "Said Aloud, Said Alone",
+     "label": "“Howe’er my haps, my joys were ne’er begun.”",
+     "bytes": 21581
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/01 - Sign - Hamlet.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/01 - Sign - Hamlet.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "Hamlet",
+     "bytes": 17780
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/02 - Sign - Fortinbras.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/02 - Sign - Fortinbras.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "Fortinbras",
+     "bytes": 18661
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/03 - Card A - Makes mou.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/03 - Card A - Makes mou.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“Makes mouths at the invisible event,”",
+     "bytes": 20153
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/04 - Card B - Led by a.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/04 - Card B - Led by a.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“Led by a delicate and tender prince,”",
+     "bytes": 20863
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/05 - Card C - with divi.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/05 - Card C - with divi.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“with divine ambition puff’d,”",
+     "bytes": 21765
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/06 - Card D - That have.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/06 - Card D - That have.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“That have a father kill’d, a mother stain’d,”",
+     "bytes": 20106
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/07 - Card E - And let a.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/07 - Card E - And let a.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“And let all sleep,”",
+     "bytes": 19845
+    },
+    {
+     "path": "Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/08 - Card F - Sith I ha.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Hide Fox/Set Them Side by Side/08 - Card F - Sith I ha.jpg",
+     "activity": "Set Them Side by Side",
+     "label": "“Sith I have cause, and will, and strength, and means”",
+     "bytes": 21182
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 343238
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Pictures/01 - Albrecht.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Pictures/01 - Albrecht.jpg",
+     "activity": "Pictures",
+     "label": "Albrecht Dürer, 1526",
+     "bytes": 323652
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - retain.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - retain.jpg",
+     "activity": "Word Study",
+     "label": "retain",
+     "bytes": 26655
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - bulwark.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - bulwark.jpg",
+     "activity": "Word Study",
+     "label": "bulwark",
+     "bytes": 26650
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - whet.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - whet.jpg",
+     "activity": "Word Study",
+     "label": "whet",
+     "bytes": 27111
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - unction.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - unction.jpg",
+     "activity": "Word Study",
+     "label": "unction",
+     "bytes": 26490
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - trespass.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - trespass.jpg",
+     "activity": "Word Study",
+     "label": "trespass",
+     "bytes": 27284
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - abstinence.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - abstinence.jpg",
+     "activity": "Word Study",
+     "label": "abstinence",
+     "bytes": 26525
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - providence.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - providence.jpg",
+     "activity": "Word Study",
+     "label": "providence",
+     "bytes": 26643
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - rendezvous.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - rendezvous.jpg",
+     "activity": "Word Study",
+     "label": "rendezvous",
+     "bytes": 28041
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - oblivion.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - oblivion.jpg",
+     "activity": "Word Study",
+     "label": "oblivion",
+     "bytes": 26298
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - scruple.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - scruple.jpg",
+     "activity": "Word Study",
+     "label": "scruple",
+     "bytes": 26989
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-queens-closet.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Queen's Closet",
+   "folder": "Week 4/Lesson 4 - The Queen's Closet",
+   "combined": {
+    "path": "Week 4/Lesson 4 - The Queen's Closet/Lesson 4 - all cards.pdf",
+    "bytes": 714556
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Pictures/01 - Flemish.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Pictures/01 - Flemish.jpg",
+     "activity": "Pictures",
+     "label": "Flemish tapestry, about 1550–75",
+     "bytes": 700352
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/01 - Sign - The arras.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/01 - Sign - The arras.jpg",
+     "activity": "The Queen’s Closet",
+     "label": "The arras",
+     "bytes": 17765
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/02 - Sign - The two pict.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/02 - Sign - The two pict.jpg",
+     "activity": "The Queen’s Closet",
+     "label": "The two pictures",
+     "bytes": 19353
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/03 - Sign - Where the Gh.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/03 - Sign - Where the Gh.jpg",
+     "activity": "The Queen’s Closet",
+     "label": "Where the Ghost stands",
+     "bytes": 18519
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/04 - Sign - The door.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/04 - Sign - The door.jpg",
+     "activity": "The Queen’s Closet",
+     "label": "The door",
+     "bytes": 18150
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/05 - Passage - Arras.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/05 - Passage - Arras.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 21501
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/06 - Passage - Arras.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/06 - Passage - Arras.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 19491
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/07 - Passage - Pictures.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/07 - Passage - Pictures.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 20940
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/08 - Passage - Pictures.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/08 - Passage - Pictures.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 21368
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/09 - Passage - Ghost.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/09 - Passage - Ghost.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 19870
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/10 - Passage - Ghost.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/10 - Passage - Ghost.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 19660
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/11 - Passage - Door.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/11 - Passage - Door.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 19757
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Queen's Closet/Walk/12 - Passage - Door.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Queen's Closet/Walk/12 - Passage - Door.jpg",
+     "activity": "The Queen’s Closet",
+     "label": null,
+     "bytes": 20116
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-ophelia.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Ophelia",
+   "folder": "Week 5/Lesson 1 - Ophelia",
+   "combined": {
+    "path": "Week 5/Lesson 1 - Ophelia/Lesson 1 - all cards.pdf",
+    "bytes": 1911232
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/Pictures/01 - John.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/Pictures/01 - John.jpg",
+     "activity": "Pictures",
+     "label": "John Hamilton Mortimer, first published 1775, this impression 1809",
+     "bytes": 824150
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/Pictures/02 - An etching.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/Pictures/02 - An etching.jpg",
+     "activity": "Pictures",
+     "label": "John Hamilton Mortimer, Ophelia, from Twelve Characters from Shakespeare, etching, first published 1775; this impression 1809",
+     "bytes": 1099497
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/01 - Sign - Says what it.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/01 - Sign - Says what it.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "Says what it is for",
+     "bytes": 19593
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/02 - Sign - Says somethi.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/02 - Sign - Says somethi.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "Says something else",
+     "bytes": 18557
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/03 - Sign - Only names i.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/03 - Sign - Only names i.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "Only names it",
+     "bytes": 18547
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/04 - Card A - There's.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/04 - Card A - There's.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“There’s rosemary, that’s for remembrance”",
+     "bytes": 21429
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/05 - Card B - There's.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/05 - Card B - There's.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“There’s fennel for you, and columbines.”",
+     "bytes": 22224
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/06 - Card C - We may ca.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/06 - Card C - We may ca.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“We may call it herb of grace o’ Sundays.”",
+     "bytes": 21664
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/07 - Card D - And there.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/07 - Card D - And there.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“And there is pansies, that’s for thoughts.”",
+     "bytes": 21535
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/08 - Card E - There's a.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/08 - Card E - There's a.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“There’s a daisy.”",
+     "bytes": 20347
+    },
+    {
+     "path": "Week 5/Lesson 1 - Ophelia/How Much Does She Tell/09 - Card F - but they.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Ophelia/How Much Does She Tell/09 - Card F - but they.jpg",
+     "activity": "How Much Does She Tell?",
+     "label": "“but they wither’d all when my father died.”",
+     "bytes": 22176
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-trap.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Trap",
+   "folder": "Week 5/Lesson 2 - The Trap",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Trap/Lesson 2 - all cards.pdf",
+    "bytes": 690064
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Pictures/01 - Frans Huys.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Pictures/01 - Frans Huys.jpg",
+     "activity": "Pictures",
+     "label": "Frans Huys after Pieter Bruegel the Elder, about 1560–62, published 1665",
+     "bytes": 677890
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/01 - Sign - Ground worki.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/01 - Sign - Ground worki.jpg",
+     "activity": "Layer on Layer",
+     "label": "Ground: working on Laertes",
+     "bytes": 19203
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/02 - Sign - First layer.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/02 - Sign - First layer.jpg",
+     "activity": "Layer on Layer",
+     "label": "First layer: the match",
+     "bytes": 18575
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/03 - Sign - Second layer.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/03 - Sign - Second layer.jpg",
+     "activity": "Layer on Layer",
+     "label": "Second layer: the foil",
+     "bytes": 19337
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/04 - Sign - Third layer.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/04 - Sign - Third layer.jpg",
+     "activity": "Layer on Layer",
+     "label": "Third layer: the poison",
+     "bytes": 19045
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/05 - Sign - Last layer t.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/05 - Sign - Last layer t.jpg",
+     "activity": "Layer on Layer",
+     "label": "Last layer: the cup",
+     "bytes": 19010
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/06 - Card A - Laertes w.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/06 - Card A - Laertes w.jpg",
+     "activity": "Layer on Layer",
+     "label": "“Laertes, was your father dear to you?”",
+     "bytes": 21121
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/07 - Card B - We'll mak.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/07 - Card B - We'll mak.jpg",
+     "activity": "Layer on Layer",
+     "label": "“We’ll make a solemn wager on your cunnings”",
+     "bytes": 20830
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/08 - Card C - you may.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/08 - Card C - you may.jpg",
+     "activity": "Layer on Layer",
+     "label": "“you may choose / A sword unbated”",
+     "bytes": 21434
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/09 - Card D - I bought.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/09 - Card D - I bought.jpg",
+     "activity": "Layer on Layer",
+     "label": "“I bought an unction of a mountebank”",
+     "bytes": 20360
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/10 - Card E - A chalice.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/10 - Card E - A chalice.jpg",
+     "activity": "Layer on Layer",
+     "label": "“A chalice for the nonce”",
+     "bytes": 19264
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Trap/Layer on Layer/11 - Card F - We should.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Trap/Layer on Layer/11 - Card F - We should.jpg",
+     "activity": "Layer on Layer",
+     "label": "“We should do when we would”",
+     "bytes": 19996
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 310116
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Pictures/01 - Unknown.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Pictures/01 - Unknown.jpg",
+     "activity": "Pictures",
+     "label": "Unknown Dutch artist, 1600s",
+     "bytes": 279277
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - importunate.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - importunate.jpg",
+     "activity": "Word Study",
+     "label": "importunate",
+     "bytes": 28204
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - conjecture.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - conjecture.jpg",
+     "activity": "Word Study",
+     "label": "conjecture",
+     "bytes": 27509
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - superfluous.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - superfluous.jpg",
+     "activity": "Word Study",
+     "label": "superfluous",
+     "bytes": 29802
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - impetuous.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - impetuous.jpg",
+     "activity": "Word Study",
+     "label": "impetuous",
+     "bytes": 30234
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - collateral.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - collateral.jpg",
+     "activity": "Word Study",
+     "label": "collateral",
+     "bytes": 28848
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - ostentation.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - ostentation.jpg",
+     "activity": "Word Study",
+     "label": "ostentation",
+     "bytes": 28129
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - remiss.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - remiss.jpg",
+     "activity": "Word Study",
+     "label": "remiss",
+     "bytes": 28987
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - contagion.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - contagion.jpg",
+     "activity": "Word Study",
+     "label": "contagion",
+     "bytes": 27821
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - mountebank.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - mountebank.jpg",
+     "activity": "Word Study",
+     "label": "mountebank",
+     "bytes": 27561
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - repair.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - repair.jpg",
+     "activity": "Word Study",
+     "label": "repair",
+     "bytes": 26177
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/01 - Sign - Sets two tho.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/01 - Sign - Sets two tho.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "Sets two thoughts side by side",
+     "bytes": 21283
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/02 - Sign - Points ahead.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/02 - Sign - Points ahead.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "Points ahead to more",
+     "bytes": 20070
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/03 - Card A - Follow he.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/03 - Card A - Follow he.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "“Follow her close; give her good watch, I pray you”",
+     "bytes": 23736
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/04 - Card B - Rosencran.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/04 - Card B - Rosencran.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "“Rosencrantz and Guildenstern hold their course for England: of them I have much to tell thee”",
+     "bytes": 23333
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/05 - Card C - O this is.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/05 - Card C - O this is.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "“O, this is the poison of deep grief; it springs / All from her father’s death”",
+     "bytes": 22488
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/06 - Card D - Hamlet co.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/06 - Card D - Hamlet co.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "“Hamlet comes back: what would you undertake / To show yourself your father’s son in deed”",
+     "bytes": 23754
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/07 - Card E - No place.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/What Is the Mark Doing/07 - Card E - No place.jpg",
+     "activity": "What Is the Mark Doing?",
+     "label": "“No place, indeed, should murder sanctuarize; / Revenge should have no bounds”",
+     "bytes": 23589
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-hall-in-revolt.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "The Hall in Revolt",
+   "folder": "Week 5/Lesson 4 - The Hall in Revolt",
+   "combined": {
+    "path": "Week 5/Lesson 4 - The Hall in Revolt/Lesson 4 - all cards.pdf",
+    "bytes": 578507
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Pictures/01 - Hans.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Pictures/01 - Hans.jpg",
+     "activity": "Pictures",
+     "label": "Hans Burgkmair the Elder, published 1526, printed 1779 or later",
+     "bytes": 555878
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/01 - Sign - Laertes, son.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/01 - Sign - Laertes, son.jpg",
+     "activity": "Three Sons",
+     "label": "Laertes, son of Polonius",
+     "bytes": 18433
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/02 - Sign - Fortinbras,.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/02 - Sign - Fortinbras,.jpg",
+     "activity": "Three Sons",
+     "label": "Fortinbras, son of a Norwegian king",
+     "bytes": 18950
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/03 - Sign - Hamlet, son.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/03 - Sign - Hamlet, son.jpg",
+     "activity": "Three Sons",
+     "label": "Hamlet, son of the dead Danish king",
+     "bytes": 18264
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/04 - Card A - Breaks in.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/04 - Card A - Breaks in.jpg",
+     "activity": "Three Sons",
+     "label": "Breaks in at the head of a crowd (4.5)",
+     "bytes": 19873
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/05 - Card B - Leads an.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/05 - Card B - Leads an.jpg",
+     "activity": "Three Sons",
+     "label": "Leads an army to win a small patch of ground (4.4)",
+     "bytes": 20790
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/06 - Card C - Uses a pl.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/06 - Card C - Uses a pl.jpg",
+     "activity": "Three Sons",
+     "label": "Uses a play to test a story he was told (3.2)",
+     "bytes": 20372
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/07 - Card D - Accepts a.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/07 - Card D - Accepts a.jpg",
+     "activity": "Three Sons",
+     "label": "Accepts a rigged match and adds poison (4.7)",
+     "bytes": 19667
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/08 - Card E - Sends a.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/08 - Card E - Sends a.jpg",
+     "activity": "Three Sons",
+     "label": "Sends a captain to ask leave to cross the country (4.4)",
+     "bytes": 19856
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Three Sons/09 - Card F - Holds bac.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Three Sons/09 - Card F - Holds bac.jpg",
+     "activity": "Three Sons",
+     "label": "Holds back his sword while the king prays (3.3)",
+     "bytes": 20325
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/01 - Sign - The doors.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/01 - Sign - The doors.jpg",
+     "activity": "The Hall in Revolt",
+     "label": "The doors",
+     "bytes": 18192
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/02 - Sign - Where Laerte.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/02 - Sign - Where Laerte.jpg",
+     "activity": "The Hall in Revolt",
+     "label": "Where Laertes stands",
+     "bytes": 18207
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/03 - Sign - Where Opheli.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/03 - Sign - Where Opheli.jpg",
+     "activity": "The Hall in Revolt",
+     "label": "Where Ophelia gives the flowers",
+     "bytes": 19326
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/04 - Sign - The King's c.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/04 - Sign - The King's c.jpg",
+     "activity": "The Hall in Revolt",
+     "label": "The King’s corner",
+     "bytes": 18652
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/05 - Passage - Doors.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/05 - Passage - Doors.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 19684
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/06 - Passage - Doors.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/06 - Passage - Doors.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 20416
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/07 - Passage - Doors.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/07 - Passage - Doors.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 21370
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/08 - Passage - Laertes.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/08 - Passage - Laertes.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 20808
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/09 - Passage - Laertes.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/09 - Passage - Laertes.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 22633
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/10 - Passage - Flowers.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/10 - Passage - Flowers.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 22574
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/11 - Passage - Flowers.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/11 - Passage - Flowers.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 22824
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Hall in Revolt/Walk/12 - Passage - King.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Hall in Revolt/Walk/12 - Passage - King.jpg",
+     "activity": "The Hall in Revolt",
+     "label": null,
+     "bytes": 24941
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-graveyard.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Graveyard",
+   "folder": "Week 6/Lesson 1 - The Graveyard",
+   "combined": {
+    "path": "Week 6/Lesson 1 - The Graveyard/Lesson 1 - all cards.pdf",
+    "bytes": 909681
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1843 (detail)",
+     "bytes": 716406
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Pictures/02 - A still life.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Pictures/02 - A still life.jpg",
+     "activity": "Pictures",
+     "label": "William Michael Harnett, Memento Mori, “To This Favour”, 1879, oil on canvas",
+     "bytes": 194969
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/01 - Sign - Prose.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/01 - Sign - Prose.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "Prose",
+     "bytes": 18363
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/02 - Sign - Unrhymed ver.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/02 - Sign - Unrhymed ver.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "Unrhymed verse",
+     "bytes": 19837
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/03 - Sign - Rhymed or su.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/03 - Sign - Rhymed or su.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "Rhymed or sung",
+     "bytes": 19583
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/04 - Card A - What is h.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/04 - Card A - What is h.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“What is he that builds stronger than either the mason, the shipwright, or the carpenter?”",
+     "bytes": 22302
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/05 - Card B - I hop'd t.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/05 - Card B - I hop'd t.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“I hop’d thou shouldst have been my Hamlet’s wife; / I thought thy bride-bed to have deck’d, sweet maid,”",
+     "bytes": 24033
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/06 - Card C - Imperious.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/06 - Card C - Imperious.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“Imperious Caesar, dead and turn’d to clay, / Might stop a hole to keep the wind away.”",
+     "bytes": 23142
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/07 - Card D - We must.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/07 - Card D - We must.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“We must speak by the card, or equivocation will undo us.”",
+     "bytes": 23290
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/08 - Card E - What is h.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/08 - Card E - What is h.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“What is he whose grief / Bears such an emphasis?”",
+     "bytes": 22084
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/09 - Card F - In youth.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/Prose Verse or Song/09 - Card F - In youth.jpg",
+     "activity": "Prose, Verse or Song?",
+     "label": "“In youth when I did love, did love, / Methought it was very sweet;”",
+     "bytes": 22768
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/01 - Sign - Rung 1.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/01 - Sign - Rung 1.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "Rung 1",
+     "bytes": 19596
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/02 - Sign - Rung 2.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/02 - Sign - Rung 2.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "Rung 2",
+     "bytes": 19849
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/03 - Sign - Rung 3.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/03 - Sign - Rung 3.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "Rung 3",
+     "bytes": 19598
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/04 - Sign - Rung 4.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/04 - Sign - Rung 4.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "Rung 4",
+     "bytes": 19833
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/05 - Sign - Rung 5.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/05 - Sign - Rung 5.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "Rung 5",
+     "bytes": 20005
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/06 - Card A - Alexander.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/06 - Card A - Alexander.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "“Alexander returneth into dust”",
+     "bytes": 21984
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/07 - Card B - might the.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/07 - Card B - might the.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "“might they not stop a beer-barrel”",
+     "bytes": 22423
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/08 - Card C - Alexander.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/08 - Card C - Alexander.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "“Alexander died”",
+     "bytes": 21876
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/09 - Card D - of earth.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/09 - Card D - of earth.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "“of earth we make loam”",
+     "bytes": 21852
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/10 - Card E - Alexander.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Graveyard/From a King to a Stopper/10 - Card E - Alexander.jpg",
+     "activity": "From a King to a Stopper",
+     "label": "“Alexander was buried”",
+     "bytes": 22798
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-rest-is-silence.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "The Rest Is Silence",
+   "folder": "Week 6/Lesson 2 - The Rest Is",
+   "combined": {
+    "path": "Week 6/Lesson 2 - The Rest Is/Lesson 2 - all cards.pdf",
+    "bytes": 143483
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Pictures/01 - Signet ring.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Pictures/01 - Signet ring.jpg",
+     "activity": "Pictures",
+     "label": "Signet ring, about 1550–1600",
+     "bytes": 126968
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/01 - Sign - First.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/01 - Sign - First.jpg",
+     "activity": "The Letter at Sea",
+     "label": "First",
+     "bytes": 17329
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/02 - Sign - Second.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/02 - Sign - Second.jpg",
+     "activity": "The Letter at Sea",
+     "label": "Second",
+     "bytes": 17464
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/03 - Sign - Third.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/03 - Sign - Third.jpg",
+     "activity": "The Letter at Sea",
+     "label": "Third",
+     "bytes": 17417
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/04 - Sign - Fourth.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/04 - Sign - Fourth.jpg",
+     "activity": "The Letter at Sea",
+     "label": "Fourth",
+     "bytes": 17725
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/05 - Card A - Devis'd a.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/05 - Card A - Devis'd a.jpg",
+     "activity": "The Letter at Sea",
+     "label": "“Devis’d a new commission, wrote it fair”",
+     "bytes": 20693
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/06 - Card B - Finger'd.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/06 - Card B - Finger'd.jpg",
+     "activity": "The Letter at Sea",
+     "label": "“Finger’d their packet”",
+     "bytes": 20124
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/07 - Card C - Folded th.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/07 - Card C - Folded th.jpg",
+     "activity": "The Letter at Sea",
+     "label": "“Folded the writ up in the form of the other,”",
+     "bytes": 21015
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/The Letter at Sea/08 - Card D - to unseal.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/The Letter at Sea/08 - Card D - to unseal.jpg",
+     "activity": "The Letter at Sea",
+     "label": "“to unseal / Their grand commission”",
+     "bytes": 19782
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/01 - Sign - That the sto.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/01 - Sign - That the sto.jpg",
+     "activity": "Who Tells It?",
+     "label": "That the story be told",
+     "bytes": 18376
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/02 - Sign - Who rules ne.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/02 - Sign - Who rules ne.jpg",
+     "activity": "Who Tells It?",
+     "label": "Who rules next",
+     "bytes": 18057
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/03 - Sign - How Hamlet i.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/03 - Sign - How Hamlet i.jpg",
+     "activity": "Who Tells It?",
+     "label": "How Hamlet is honored",
+     "bytes": 18079
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/04 - Card A - report me.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/04 - Card A - report me.jpg",
+     "activity": "Who Tells It?",
+     "label": "“report me and my cause aright / To the unsatisfied”",
+     "bytes": 21080
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/05 - Card B - I have so.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/05 - Card B - I have so.jpg",
+     "activity": "Who Tells It?",
+     "label": "“I have some rights of memory in this kingdom,”",
+     "bytes": 20368
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/06 - Card C - Let four.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/06 - Card C - Let four.jpg",
+     "activity": "Who Tells It?",
+     "label": "“Let four captains / Bear Hamlet like a soldier to the stage,”",
+     "bytes": 21240
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/07 - Card D - But I do.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/07 - Card D - But I do.jpg",
+     "activity": "Who Tells It?",
+     "label": "“But I do prophesy th’election lights / On Fortinbras.”",
+     "bytes": 21918
+    },
+    {
+     "path": "Week 6/Lesson 2 - The Rest Is/Who Tells It/08 - Card E - The.pdf",
+     "thumb": "th/Week 6/Lesson 2 - The Rest Is/Who Tells It/08 - Card E - The.jpg",
+     "activity": "Who Tells It?",
+     "label": "“The soldiers’ music and the rites of war / Speak loudly for him.”",
+     "bytes": 21394
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 6/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 6/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 874276
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Pictures/01 - Jan van der.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Pictures/01 - Jan van der.jpg",
+     "activity": "Pictures",
+     "label": "Jan van der Straet, about 1591 (detail)",
+     "bytes": 835911
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/01 - Word - equivocation.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/01 - Word - equivocation.jpg",
+     "activity": "Word Study",
+     "label": "equivocation",
+     "bytes": 25962
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/02 - Word - requiem.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/02 - Word - requiem.jpg",
+     "activity": "Word Study",
+     "label": "requiem",
+     "bytes": 27852
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/03 - Word - churlish.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/03 - Word - churlish.jpg",
+     "activity": "Word Study",
+     "label": "churlish",
+     "bytes": 28642
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/04 - Word - imperious.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/04 - Word - imperious.jpg",
+     "activity": "Word Study",
+     "label": "imperious",
+     "bytes": 28856
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/05 - Word - augury.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/05 - Word - augury.jpg",
+     "activity": "Word Study",
+     "label": "augury",
+     "bytes": 27652
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/06 - Word - insinuation.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/06 - Word - insinuation.jpg",
+     "activity": "Word Study",
+     "label": "insinuation",
+     "bytes": 27543
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/07 - Word - palpable.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/07 - Word - palpable.jpg",
+     "activity": "Word Study",
+     "label": "palpable",
+     "bytes": 28637
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/08 - Word - felicity.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/08 - Word - felicity.jpg",
+     "activity": "Word Study",
+     "label": "felicity",
+     "bytes": 26858
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/09 - Word - havoc.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/09 - Word - havoc.jpg",
+     "activity": "Word Study",
+     "label": "havoc",
+     "bytes": 26502
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/10 - Word - perdition.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/10 - Word - perdition.jpg",
+     "activity": "Word Study",
+     "label": "perdition",
+     "bytes": 26807
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/01 - Sign - Inside your.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/01 - Sign - Inside your.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "Inside your sentence",
+     "bytes": 20940
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/02 - Sign - Set apart an.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/02 - Sign - Set apart an.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "Set apart and indented",
+     "bytes": 20251
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/03 - Card A - Not a whi.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/03 - Card A - Not a whi.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "“Not a whit, we defy augury.”",
+     "bytes": 22853
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/04 - Card B - If thou.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/04 - Card B - If thou.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "“If thou didst ever hold me in thy heart, / Absent thee from felicity awhile, / And in this harsh world draw thy breath in pain, / To tell my story.”",
+     "bytes": 24710
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/05 - Card C - There's a.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/05 - Card C - There's a.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "“There’s a divinity that shapes our ends, / Rough-hew them how we will.”",
+     "bytes": 23591
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/06 - Card D - Horatio a.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/In Your Sentence or Set/06 - Card D - Horatio a.jpg",
+     "activity": "In Your Sentence, or Set Apart?",
+     "label": "Horatio and Hamlet trading four short speeches about Osric",
+     "bytes": 21890
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/01 - Sign - Author.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/01 - Sign - Author.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Author",
+     "bytes": 19402
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/02 - Sign - Title.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/02 - Sign - Title.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Title",
+     "bytes": 18431
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/03 - Sign - Website.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/03 - Sign - Website.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Website",
+     "bytes": 18793
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/04 - Sign - Date.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/04 - Sign - Date.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Date",
+     "bytes": 18429
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/05 - Sign - Address.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/05 - Sign - Address.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Address",
+     "bytes": 19390
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/06 - Card A - Project.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/06 - Card A - Project.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Project Gutenberg,",
+     "bytes": 28527
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/07 - Card B - Shakespea.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/07 - Card B - Shakespea.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Shakespeare, William.",
+     "bytes": 19653
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/08 - Card C - www.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/08 - Card C - www.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "www.gutenberg.org/ebooks/1524.",
+     "bytes": 21203
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/09 - Card D - Hamlet.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/09 - Card D - Hamlet.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "Hamlet.",
+     "bytes": 26289
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/10 - Card E - Sept.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/The Works Cited Entry/10 - Card E - Sept.jpg",
+     "activity": "The Works Cited Entry",
+     "label": "19 Sept. 2025,",
+     "bytes": 20420
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-churchyard.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Churchyard",
+   "folder": "Week 6/Lesson 4 - The Churchyard",
+   "combined": {
+    "path": "Week 6/Lesson 4 - The Churchyard/Lesson 4 - all cards.pdf",
+    "bytes": 588431
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, 1843 (detail)",
+     "bytes": 569087
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/01 - Sign - The grave-ma.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/01 - Sign - The grave-ma.jpg",
+     "activity": "The Churchyard",
+     "label": "The grave-maker’s pit",
+     "bytes": 19041
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/02 - Sign - The skull.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/02 - Sign - The skull.jpg",
+     "activity": "The Churchyard",
+     "label": "The skull",
+     "bytes": 18132
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/03 - Sign - The processi.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/03 - Sign - The processi.jpg",
+     "activity": "The Churchyard",
+     "label": "The procession",
+     "bytes": 18659
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/04 - Sign - The grave's.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/04 - Sign - The grave's.jpg",
+     "activity": "The Churchyard",
+     "label": "The grave’s edge",
+     "bytes": 18911
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/05 - Passage - Pit.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/05 - Passage - Pit.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 23818
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/06 - Passage - Pit.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/06 - Passage - Pit.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 21537
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/07 - Passage - Pit.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/07 - Passage - Pit.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 21839
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/08 - Passage - Pit.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/08 - Passage - Pit.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 23786
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/09 - Passage - Pit.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/09 - Passage - Pit.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 23100
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/10 - Passage - Skull.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/10 - Passage - Skull.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 25505
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/11 - Passage - Procession.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/11 - Passage - Procession.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 21230
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/12 - Passage - Procession.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/12 - Passage - Procession.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 22313
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/13 - Passage - Procession.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/13 - Passage - Procession.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 23454
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/14 - Passage - Edge.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/14 - Passage - Edge.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 24408
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/15 - Passage - Edge.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/15 - Passage - Edge.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 20927
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Churchyard/Walk/16 - Passage - Edge.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Churchyard/Walk/16 - Passage - Edge.jpg",
+     "activity": "The Churchyard",
+     "label": null,
+     "bytes": 22014
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-examined-self.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "The Examined Self",
+   "folder": "Week 7/Lesson 1 - The Examined Self",
+   "combined": {
+    "path": "Week 7/Lesson 1 - The Examined Self/Lesson 1 - all cards.pdf",
+    "bytes": 529964
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet Reproaches His Mother, about 1834",
+     "bytes": 504139
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/01 - Sign - Act 1.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/01 - Sign - Act 1.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "Act 1",
+     "bytes": 19127
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/02 - Sign - Act 2.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/02 - Sign - Act 2.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "Act 2",
+     "bytes": 19377
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/03 - Sign - Act 3.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/03 - Sign - Act 3.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "Act 3",
+     "bytes": 19128
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/04 - Sign - Act 4.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/04 - Sign - Act 4.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "Act 4",
+     "bytes": 19350
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/05 - Sign - Act 5.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/05 - Sign - Act 5.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "Act 5",
+     "bytes": 19520
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/06 - Card A - Now might.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/06 - Card A - Now might.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“Now might I do it pat, now he is praying.”",
+     "bytes": 21677
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/07 - Card B - My though.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/07 - Card B - My though.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“My thoughts be bloody or be nothing worth.”",
+     "bytes": 22963
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/08 - Card C - The time.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/08 - Card C - The time.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“The time is out of joint. O cursed spite,”",
+     "bytes": 22345
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/09 - Card D - The.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/09 - Card D - The.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“The readiness is all.”",
+     "bytes": 20995
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/10 - Card E - O what a.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/10 - Card E - O what a.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“O what a rogue and peasant slave am I!”",
+     "bytes": 22300
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/11 - Card F - Dead for.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Five Acts One Thread/11 - Card F - Dead for.jpg",
+     "activity": "Five Acts, One Thread",
+     "label": "“Dead for a ducat, dead!”",
+     "bytes": 21656
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/01 - Sign - The platform.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/01 - Sign - The platform.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": "The platform",
+     "bytes": 19042
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/02 - Sign - The lobby.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/02 - Sign - The lobby.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": "The lobby",
+     "bytes": 18912
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/03 - Sign - The hall.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/03 - Sign - The hall.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": "The hall",
+     "bytes": 18105
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/04 - Sign - The closet.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/04 - Sign - The closet.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": "The closet",
+     "bytes": 18403
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/05 - Sign - The churchya.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/05 - Sign - The churchya.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": "The churchyard",
+     "bytes": 19822
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/06 - Passage - Platform.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/06 - Passage - Platform.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 22458
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/07 - Passage - Lobby.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/07 - Passage - Lobby.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 23601
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/08 - Passage - Hall.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/08 - Passage - Hall.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 18043
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/09 - Passage - Hall.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/09 - Passage - Hall.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 20856
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/10 - Passage - Closet.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/10 - Passage - Closet.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 19233
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/11 - Passage - Closet.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/11 - Passage - Closet.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 19602
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/12 - Passage - Closet.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/12 - Passage - Closet.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 19468
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Examined Self/Walk/13 - Passage - Churchyard.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Examined Self/Walk/13 - Passage - Churchyard.jpg",
+     "activity": "Five Rooms of Elsinore",
+     "label": null,
+     "bytes": 22630
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-workshop.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Workshop",
+   "folder": "Week 7/Lesson 2 - The Workshop",
+   "combined": {
+    "path": "Week 7/Lesson 2 - The Workshop/Lesson 2 - all cards.pdf",
+    "bytes": 424606
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - The Workshop/Pictures/01 - Rembrandt.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Workshop/Pictures/01 - Rembrandt.jpg",
+     "activity": "Pictures",
+     "label": "Rembrandt, Saint Jerome in a Dark Chamber, 1642",
+     "bytes": 424606
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-draft.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "The Draft",
+   "folder": "Week 8/Lesson 1 - The Draft",
+   "combined": {
+    "path": "Week 8/Lesson 1 - The Draft/Lesson 1 - all cards.pdf",
+    "bytes": 685585
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Pictures/01 - Eugene.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Pictures/01 - Eugene.jpg",
+     "activity": "Pictures",
+     "label": "Eugène Delacroix, Hamlet and Guildenstern, 1834–43",
+     "bytes": 663441
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/01 - Sign - The stage.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/01 - Sign - The stage.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": "The stage",
+     "bytes": 18963
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/02 - Sign - The trap.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/02 - Sign - The trap.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": "The trap",
+     "bytes": 19602
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/03 - Sign - The gallery,.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/03 - Sign - The gallery,.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": "The gallery, under the heavens",
+     "bytes": 20680
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/04 - Sign - The yard.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/04 - Sign - The yard.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": "The yard",
+     "bytes": 19988
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/05 - Passage - Stage.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/05 - Passage - Stage.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": null,
+     "bytes": 20553
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/06 - Passage - Trap.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/06 - Passage - Trap.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": null,
+     "bytes": 29120
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/07 - Passage - Trap.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/07 - Passage - Trap.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": null,
+     "bytes": 20780
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/08 - Passage - Gallery.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/08 - Passage - Gallery.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": null,
+     "bytes": 24150
+    },
+    {
+     "path": "Week 8/Lesson 1 - The Draft/Walk/09 - Passage - Yard.pdf",
+     "thumb": "th/Week 8/Lesson 1 - The Draft/Walk/09 - Passage - Yard.jpg",
+     "activity": "The Playhouse, about 1600",
+     "label": null,
+     "bytes": 22415
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-opening-night.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Opening Night",
+   "folder": "Week 9/Lesson 1 - Opening Night",
+   "combined": {
+    "path": "Week 9/Lesson 1 - Opening Night/Lesson 1 - all cards.pdf",
+    "bytes": 1597765
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Pictures/01 - After.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Pictures/01 - After.jpg",
+     "activity": "Pictures",
+     "label": "After Stradanus, The Invention of Book Printing, from Nova Reperta, about 1600",
+     "bytes": 619405
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Pictures/02 - Engraving of.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Pictures/02 - Engraving of.jpg",
+     "activity": "Pictures",
+     "label": "A printing shop, engraved after Stradanus, about 1600",
+     "bytes": 989912
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/01 - Sign - The type cas.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/01 - Sign - The type cas.jpg",
+     "activity": "The Printing House, 1604",
+     "label": "The type case",
+     "bytes": 20298
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/02 - Sign - The hand pre.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/02 - Sign - The hand pre.jpg",
+     "activity": "The Printing House, 1604",
+     "label": "The hand press",
+     "bytes": 20166
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/03 - Sign - The drying s.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/03 - Sign - The drying s.jpg",
+     "activity": "The Printing House, 1604",
+     "label": "The drying sheets",
+     "bytes": 20232
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/04 - Sign - The bookstal.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/04 - Sign - The bookstal.jpg",
+     "activity": "The Printing House, 1604",
+     "label": "The bookstall",
+     "bytes": 19502
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/05 - Passage - Case.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/05 - Passage - Case.jpg",
+     "activity": "The Printing House, 1604",
+     "label": null,
+     "bytes": 21348
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/06 - Passage - Sheets.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/06 - Passage - Sheets.jpg",
+     "activity": "The Printing House, 1604",
+     "label": null,
+     "bytes": 21790
+    },
+    {
+     "path": "Week 9/Lesson 1 - Opening Night/Walk/07 - Passage - Stall.pdf",
+     "thumb": "th/Week 9/Lesson 1 - Opening Night/Walk/07 - Passage - Stall.jpg",
+     "activity": "The Printing House, 1604",
+     "label": null,
+     "bytes": 20280
+    }
+   ]
+  }
+ ]
+}
