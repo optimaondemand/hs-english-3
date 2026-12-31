@@ -1,0 +1,3556 @@
+{
+ "module": "English 3 · Hamlet",
+ "look": {
+  "accent": "#C08A34",
+  "paper": "#FBFAF7",
+  "ink": "#1B2230",
+  "muted": "#4A5057"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-watch-and-the-court.html",
+   "title": "The Watch and the Court",
+   "ftitle": "The Watch and the",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1834",
+       "credit": "Eugène Delacroix, 1834. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of a lithograph: a young man in black stands between a queen and a king in ermine, with courtiers behind",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "queen",
+       "label": "Eugène Delacroix, The Queen Tries to Console Hamlet, 1834, lithograph",
+       "credit": "Eugène Delacroix, The Queen Tries to Console Hamlet, 1834, lithograph. The Metropolitan Museum of Art, 22.56.5. Public domain.",
+       "alt": "A lithograph of a queen in a crown who leans toward a young man dressed in black while a king stands by",
+       "short": "A lithograph"
+      },
+      {
+       "type": "picture",
+       "img": "elsinore",
+       "label": "Georg Braun and Frans Hogenberg, view of Elsinore and the Sound, from Civitates Orbis Terrarum, volume 4, Cologne, 1594",
+       "credit": "Georg Braun and Frans Hogenberg, view of Elsinore and the Sound, from Civitates Orbis Terrarum, volume 4, Cologne, 1594. Heidelberg University Library. Public domain.",
+       "alt": "A hand-coloured view of Elsinore, its castle and the channel full of ships",
+       "short": "A"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Map of Hamlet’s World",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Norway"
+      },
+      {
+       "type": "sign",
+       "label": "France"
+      },
+      {
+       "type": "sign",
+       "label": "Elsinore, Denmark"
+      },
+      {
+       "type": "sign",
+       "label": "Wittenberg"
+      },
+      {
+       "type": "moment",
+       "text": "“Stand, ho! Who is there?”",
+       "short": "Stand ho Who",
+       "cite": "(Hamlet 1.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“A truant disposition, good my lord.”",
+       "short": "A truant",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Take thy fair hour, Laertes; time be thine”",
+       "short": "Take thy",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Of unimproved mettle, hot and full”",
+       "short": "Of",
+       "cite": "(Hamlet 1.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“It is most retrograde to our desire”",
+       "short": "It is most",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“upon the platform where we watch”",
+       "short": "upon the",
+       "cite": "(Hamlet 1.2)"
+      }
+     ],
+     "folder": "The Map of Hamlets World"
+    },
+    {
+     "name": "Shown or Held Inside?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Shown to the court"
+      },
+      {
+       "type": "sign",
+       "label": "Held inside"
+      },
+      {
+       "type": "moment",
+       "text": "“’Tis not alone my inky cloak, good mother”",
+       "short": "Tis not",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“But break, my heart, for I must hold my tongue.”",
+       "short": "But break my",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“With one auspicious and one dropping eye”",
+       "short": "With one",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“But I have that within which passeth show”",
+       "short": "But I have",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Nor windy suspiration of forc’d breath”",
+       "short": "Nor windy",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“I doubt some foul play: would the night were come!”",
+       "short": "I doubt some",
+       "cite": "(Hamlet 1.2)"
+      }
+     ],
+     "folder": "Shown or Held Inside"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-ghosts-charge.html",
+   "title": "The Ghost's Charge",
+   "ftitle": "The Ghost's Charge",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1835",
+       "credit": "Eugène Delacroix, 1835. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of a lithograph: a young man in black reaches toward a figure in armor while two companions hold him back",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "ghost",
+       "label": "Eugène Delacroix, Hamlet Tries to Follow His Father’s Ghost, 1835, lithograph",
+       "credit": "Eugène Delacroix, Hamlet Tries to Follow His Father’s Ghost, 1835, lithograph. The Metropolitan Museum of Art, 22.56.6. Public domain.",
+       "alt": "A lithograph of a young man in black reaching toward a crowned figure in armor while two men hold him back",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Do This, Do Not Do That",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Do this"
+      },
+      {
+       "type": "sign",
+       "label": "Do not do this"
+      },
+      {
+       "type": "moment",
+       "text": "“Revenge his foul and most unnatural murder.”",
+       "short": "Revenge his",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Taint not thy mind”",
+       "short": "Taint not",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Remember me.”",
+       "short": "Remember me",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“nor let thy soul contrive / Against thy mother aught”",
+       "short": "nor let thy",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“but lend thy serious hearing”",
+       "short": "but lend thy",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Pity me not”",
+       "short": "Pity me not",
+       "cite": "(Hamlet 1.5)"
+      }
+     ],
+     "folder": "Do This Do Not Do That"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Rembrandt, 1648",
+       "credit": "Rembrandt, 1648. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of an etching: a man in a wide-brimmed hat looks out from beside a window",
+       "short": "Rembrandt"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "usurp",
+       "pos": "verb",
+       "text": "To take over or occupy without right.",
+       "short": "usurp"
+      },
+      {
+       "type": "word",
+       "label": "harbinger",
+       "pos": "noun",
+       "text": "One that indicates or foreshadows what is to come; a forerunner.",
+       "short": "harbinger"
+      },
+      {
+       "type": "word",
+       "label": "auspicious",
+       "pos": "adjective",
+       "text": "Presenting favorable circumstances or showing signs of a favorable outcome; propitious.",
+       "short": "auspicious"
+      },
+      {
+       "type": "word",
+       "label": "obsequious",
+       "pos": "adjective",
+       "text": "Full of or exhibiting servile compliance; fawning. The king uses an older sense: dutiful, as at a funeral.",
+       "short": "obsequious"
+      },
+      {
+       "type": "word",
+       "label": "countenance",
+       "pos": "noun",
+       "text": "Appearance, especially the expression of the face.",
+       "short": "countenance"
+      },
+      {
+       "type": "word",
+       "label": "husbandry",
+       "pos": "noun",
+       "text": "Careful management or conservation of resources; economy.",
+       "short": "husbandry"
+      },
+      {
+       "type": "word",
+       "label": "prodigal",
+       "pos": "adjective",
+       "text": "Rashly or wastefully extravagant; giving or given in abundance.",
+       "short": "prodigal"
+      },
+      {
+       "type": "word",
+       "label": "antic",
+       "pos": "adjective",
+       "text": "Ludicrously odd; bizarre (an older sense).",
+       "short": "antic"
+      },
+      {
+       "type": "word",
+       "label": "perturbed",
+       "pos": "adjective",
+       "text": "Disturbed or confused; made uneasy or anxious.",
+       "short": "perturbed"
+      },
+      {
+       "type": "word",
+       "label": "adieu",
+       "pos": "interjection",
+       "text": "Used to express farewell.",
+       "short": "adieu"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Stands or Leans?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Can stand alone"
+      },
+      {
+       "type": "sign",
+       "label": "Leans"
+      },
+      {
+       "type": "moment",
+       "text": "“when thou shalt hear”",
+       "short": "when thou",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“So art thou to revenge”",
+       "short": "So art thou",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“If thou didst ever thy dear father love”",
+       "short": "If thou",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“I shall not look upon his like again.”",
+       "short": "I shall not",
+       "cite": "(Hamlet 1.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“while memory holds a seat”",
+       "short": "while memory",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let it be tenable in your silence still”",
+       "short": "Let it be",
+       "cite": "(Hamlet 1.2)"
+      }
+     ],
+     "folder": "Stands or Leans"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-platform-at-elsinore.html",
+   "title": "The Platform at Elsinore",
+   "ftitle": "The Platform at",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1843",
+       "credit": "Eugène Delacroix, 1843. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of a lithograph: a figure in armor and a young man in black face each other on a castle terrace",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "terrace",
+       "label": "Eugène Delacroix, The Ghost on the Terrace, 1843, lithograph",
+       "credit": "Eugène Delacroix, The Ghost on the Terrace, 1843, lithograph. The Metropolitan Museum of Art, 22.56.7. Public domain.",
+       "alt": "A lithograph of a figure in armor and a young man in black on a castle terrace",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Platform at Elsinore",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The watch post"
+      },
+      {
+       "type": "sign",
+       "label": "Where the Ghost enters"
+      },
+      {
+       "type": "sign",
+       "label": "Where the Ghost beckons"
+      },
+      {
+       "type": "sign",
+       "label": "Where the oath is sworn"
+      },
+      {
+       "type": "passage",
+       "place": "The watch post",
+       "paras": [
+        "Horatio says ’tis but our fantasy,\nAnd will not let belief take hold of him\nTouching this dreaded sight, twice seen of us.\nTherefore I have entreated him along\nWith us to watch the minutes of this night,\nThat if again this apparition come\nHe may approve our eyes and speak to it."
+       ],
+       "cite": "(Hamlet 1.1)",
+       "short": "Watch"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost enters",
+       "paras": [
+        "Last night of all,\nWhen yond same star that’s westward from the pole,\nHad made his course t’illume that part of heaven\nWhere now it burns, Marcellus and myself,\nThe bell then beating one—"
+       ],
+       "cite": "(Hamlet 1.1)",
+       "short": "Enters"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost enters",
+       "paras": [
+        "Peace, break thee off. Look where it comes again."
+       ],
+       "cite": "(Hamlet 1.1)",
+       "short": "Enters"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost beckons",
+       "paras": [
+        "It beckons you to go away with it,\nAs if it some impartment did desire\nTo you alone."
+       ],
+       "cite": "(Hamlet 1.4)",
+       "short": "Beckons"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost beckons",
+       "paras": [
+        "Look with what courteous action\nIt waves you to a more removed ground.\nBut do not go with it."
+       ],
+       "cite": "(Hamlet 1.4)",
+       "short": "Beckons"
+      },
+      {
+       "type": "passage",
+       "place": "Where the oath is sworn",
+       "paras": [
+        "Here, as before, never, so help you mercy,\nHow strange or odd soe’er I bear myself,—\nAs I perchance hereafter shall think meet\nTo put an antic disposition on—\nThat you, at such times seeing me, never shall,\nWith arms encumber’d thus, or this head-shake,\nOr by pronouncing of some doubtful phrase,\nAs ‘Well, we know’, or ‘We could and if we would’,\nOr ‘If we list to speak’; or ‘There be and if they might’,\nOr such ambiguous giving out, to note\nThat you know aught of me:—this not to do."
+       ],
+       "cite": "(Hamlet 1.5)",
+       "short": "Oath"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-spies-at-elsinore.html",
+   "title": "Spies at Elsinore",
+   "ftitle": "Spies at Elsinore",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1834–43",
+       "credit": "Eugène Delacroix, 1834–43. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of a lithograph: an old man in a fur gown points while a young man in black holds up a book",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "polonius",
+       "label": "Eugène Delacroix, Polonius and Hamlet, 1834–43, lithograph",
+       "credit": "Eugène Delacroix, Polonius and Hamlet, 1834–43, lithograph. The Metropolitan Museum of Art, 22.56.8. Public domain.",
+       "alt": "A lithograph of an old man in a fur gown who points while a young man in black holds up a small book",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Web of Watchers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Polonius → Reynaldo → Laertes"
+      },
+      {
+       "type": "sign",
+       "label": "King and Queen → Rosencrantz and Guildenstern → Hamlet"
+      },
+      {
+       "type": "sign",
+       "label": "Polonius and King → Ophelia → Hamlet"
+      },
+      {
+       "type": "moment",
+       "text": "“At such a time I’ll loose my daughter to him.”",
+       "short": "At such a",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Enquire me first what Danskers are in Paris;”",
+       "short": "Enquire me",
+       "cite": "(Hamlet 2.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“To draw him on to pleasures and to gather,”",
+       "short": "To draw him",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Your bait of falsehood takes this carp of truth;”",
+       "short": "Your bait of",
+       "cite": "(Hamlet 2.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Be you and I behind an arras then,”",
+       "short": "Be you and",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“And bring these gentlemen where Hamlet is.”",
+       "short": "And bring",
+       "cite": "(Hamlet 2.2)"
+      }
+     ],
+     "folder": "The Web of Watchers"
+    },
+    {
+     "name": "Two Ways of Speaking",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Verse"
+      },
+      {
+       "type": "sign",
+       "label": "Prose"
+      },
+      {
+       "type": "moment",
+       "text": "“Welcome, dear Rosencrantz and Guildenstern.”",
+       "short": "Welcome dear",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“I have of late, but wherefore I know not, lost all my mirth,”",
+       "short": "I have of",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Pale as his shirt, his knees knocking each other,”",
+       "short": "Pale as his",
+       "cite": "(Hamlet 2.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“there is a kind of confession in your looks,”",
+       "short": "there is a",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Therefore, since brevity is the soul of wit,”",
+       "short": "Therefore",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“How pregnant sometimes his replies are!”",
+       "short": "How pregnant",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Good gentlemen, he hath much talk’d of you,”",
+       "short": "Good",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“old men have grey beards;”",
+       "short": "old men have",
+       "cite": "(Hamlet 2.2)"
+      }
+     ],
+     "folder": "Two Ways of Speaking"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-players.html",
+   "title": "The Players",
+   "ftitle": "The Players",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Jacques Callot, about 1618–20",
+       "credit": "Jacques Callot, about 1618–20. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of an etching: a masked actor in a cap and long cloak leans forward on a stage",
+       "short": "Jacques"
+      },
+      {
+       "type": "picture",
+       "img": "actor",
+       "label": "Jacques Callot, Le Pantalon ou Cassandre, from The Three Actors, about 1618–20, etching and engraving",
+       "credit": "Jacques Callot, Le Pantalon ou Cassandre, from The Three Actors, about 1618–20, etching and engraving. The Metropolitan Museum of Art, 57.650.380. Public domain.",
+       "alt": "An etching of a masked actor in a cap and long cloak, on a stage before a crowd",
+       "short": "An etching"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Two Men on One Stage",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The First Player"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet"
+      },
+      {
+       "type": "moment",
+       "text": "“But in a fiction, in a dream of passion,”",
+       "short": "But in a",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“unpregnant of my cause”",
+       "short": "unpregnant",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Tears in his eyes, distraction in’s aspect,”",
+       "short": "Tears in his",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“A dull and muddy-mettled rascal”",
+       "short": "A dull and",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“A broken voice, and his whole function suiting”",
+       "short": "A broken",
+       "cite": "(Hamlet 2.2)"
+      }
+     ],
+     "folder": "Two Men on One Stage"
+    },
+    {
+     "name": "The Steps of the Argument",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Step 1"
+      },
+      {
+       "type": "sign",
+       "label": "Step 2"
+      },
+      {
+       "type": "sign",
+       "label": "Step 3"
+      },
+      {
+       "type": "sign",
+       "label": "Step 4"
+      },
+      {
+       "type": "sign",
+       "label": "Step 5"
+      },
+      {
+       "type": "sign",
+       "label": "Step 6"
+      },
+      {
+       "type": "moment",
+       "text": "“About, my brain! I have heard”",
+       "short": "About my",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Is it not monstrous that this player here,”",
+       "short": "Is it not",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“The play’s the thing / Wherein I’ll catch the conscience of the King.”",
+       "short": "The play’s",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Why, what an ass am I!”",
+       "short": "Why what an",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“The spirit that I have seen / May be the devil”",
+       "short": "The spirit",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Am I a coward?”",
+       "short": "Am I a",
+       "cite": "(Hamlet 2.2)"
+      }
+     ],
+     "folder": "The Steps of the Argumen"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 2,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Rembrandt, 1658",
+       "credit": "Rembrandt, 1658. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Detail of an etching: a man’s hands hold a sheet of paper and a quill pen",
+       "short": "Rembrandt"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "perusal",
+       "pos": "noun",
+       "text": "A reading or examining, typically with great care.",
+       "short": "perusal"
+      },
+      {
+       "type": "word",
+       "label": "entreaty",
+       "pos": "noun",
+       "text": "An earnest request or petition.",
+       "short": "entreaty"
+      },
+      {
+       "type": "word",
+       "label": "distemper",
+       "pos": "noun",
+       "text": "An illness or disease; an ailment.",
+       "short": "distemper"
+      },
+      {
+       "type": "word",
+       "label": "firmament",
+       "pos": "noun",
+       "text": "The vault or expanse of the heavens; the sky.",
+       "short": "firmament"
+      },
+      {
+       "type": "word",
+       "label": "brevity",
+       "pos": "noun",
+       "text": "Concise expression; terseness.",
+       "short": "brevity"
+      },
+      {
+       "type": "word",
+       "label": "surmise",
+       "pos": "verb",
+       "text": "To make a judgment about something without sufficient evidence; guess.",
+       "short": "surmise"
+      },
+      {
+       "type": "word",
+       "label": "sterile",
+       "pos": "adjective",
+       "text": "Producing little or no vegetation; unfruitful.",
+       "short": "sterile"
+      },
+      {
+       "type": "word",
+       "label": "pestilent",
+       "pos": "adjective",
+       "text": "Causing or likely to cause epidemic disease.",
+       "short": "pestilent"
+      },
+      {
+       "type": "word",
+       "label": "paragon",
+       "pos": "noun",
+       "text": "A model of excellence or perfection of a kind.",
+       "short": "paragon"
+      },
+      {
+       "type": "word",
+       "label": "quintessence",
+       "pos": "noun",
+       "text": "The pure, highly concentrated essence of a thing.",
+       "short": "quintessence"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-lobby.html",
+   "title": "The Lobby",
+   "ftitle": "The Lobby",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Dirck van Delen, 1630–32",
+       "credit": "Dirck van Delen, 1630–32. Rijksmuseum. Public domain.",
+       "alt": "A palace gallery with tall marble columns and a group of people in seventeenth-century dress",
+       "short": "Dirck van"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Lobby",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Where the letter is read"
+      },
+      {
+       "type": "sign",
+       "label": "Where Hamlet walks reading"
+      },
+      {
+       "type": "sign",
+       "label": "The two old friends"
+      },
+      {
+       "type": "sign",
+       "label": "Where the players are welcomed"
+      },
+      {
+       "type": "passage",
+       "place": "Where the letter is read",
+       "paras": [
+        "I have a daughter—have whilst she is mine—\nWho in her duty and obedience, mark,\nHath given me this. Now gather, and surmise."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Letter"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet walks reading",
+       "paras": [
+        "Words, words, words."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Reading"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet walks reading",
+       "paras": [
+        "What is the matter, my lord?"
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Reading"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet walks reading",
+       "paras": [
+        "Between who?"
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Reading"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet walks reading",
+       "paras": [
+        "I mean the matter that you read, my lord."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Reading"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet walks reading",
+       "paras": [
+        "Slanders, sir. For the satirical slave says here that old men have grey beards; that their faces are wrinkled; their eyes purging thick amber and plum-tree gum; and that they have a plentiful lack of wit, together with most weak hams. All which, sir, though I most powerfully and potently believe, yet I hold it not honesty to have it thus set down."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Reading"
+      },
+      {
+       "type": "passage",
+       "place": "The two old friends",
+       "paras": [
+        "Were you not sent for? Is it your own inclining? Is it a free visitation? Come, deal justly with me. Come, come; nay, speak."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Friends"
+      },
+      {
+       "type": "passage",
+       "place": "The two old friends",
+       "paras": [
+        "What should we say, my lord?"
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Friends"
+      },
+      {
+       "type": "passage",
+       "place": "The two old friends",
+       "paras": [
+        "Why, anything. But to the purpose. You were sent for; and there is a kind of confession in your looks, which your modesties have not craft enough to colour. I know the good King and Queen have sent for you."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Friends"
+      },
+      {
+       "type": "passage",
+       "place": "The two old friends",
+       "paras": [
+        "My lord, we were sent for."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Friends"
+      },
+      {
+       "type": "passage",
+       "place": "Where the players are welcomed",
+       "paras": [
+        "You are welcome, masters, welcome all. I am glad to see thee well. Welcome, good friends. O, my old friend! Thy face is valanc’d since I saw thee last. Com’st thou to beard me in Denmark? What, my young lady and mistress! By’r lady, your ladyship is nearer to heaven than when I saw you last, by the altitude of a chopine. Pray God your voice, like a piece of uncurrent gold, be not cracked within the ring. Masters, you are all welcome. We’ll e’en to’t like French falconers, fly at anything we see. We’ll have a speech straight. Come, give us a taste of your quality. Come, a passionate speech."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Players"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-to-be.html",
+   "title": "To Be",
+   "ftitle": "To Be",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, Hamlet and Ophelia",
+       "credit": "Eugène Delacroix, Hamlet and Ophelia. Art Institute of Chicago. CC0.",
+       "alt": "Detail of a lithograph: a young man in black raises his hand toward a young woman who sits with her eyes lowered",
+       "short": "Eugène"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Room and Its Hiding Place",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Behind the hiding place"
+      },
+      {
+       "type": "sign",
+       "label": "Ophelia"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet"
+      },
+      {
+       "type": "sign",
+       "label": "You, the audience"
+      },
+      {
+       "type": "moment",
+       "text": "Knows people are hidden, because her father told her to walk here",
+       "short": "Knows people"
+      },
+      {
+       "type": "moment",
+       "text": "Set up this meeting to test whether love has upset Hamlet",
+       "short": "Set up this"
+      },
+      {
+       "type": "moment",
+       "text": "Begins to speak with no sign that he knows anyone is watching",
+       "short": "Begins to"
+      },
+      {
+       "type": "moment",
+       "text": "Says, before Hamlet enters, that a deed of his weighs on him",
+       "short": "Says before"
+      },
+      {
+       "type": "moment",
+       "text": "Hears the King admit a guilty deed and sees every hiding place",
+       "short": "Hears the"
+      },
+      {
+       "type": "moment",
+       "text": "Hands back remembrances, and hears herself turned away",
+       "short": "Hands back"
+      }
+     ],
+     "folder": "The Room and Its Hiding"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-mousetrap.html",
+   "title": "The Mousetrap",
+   "ftitle": "The Mousetrap",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Jacques Callot, about 1622",
+       "credit": "Jacques Callot, about 1622. Art Institute of Chicago. CC0.",
+       "alt": "Detail of a print: three masked comic performers on a stage, one with a lute and one raising an instrument over his head, while faces peer through the curtain",
+       "short": "Jacques"
+      },
+      {
+       "type": "picture",
+       "img": "players",
+       "label": "Jacques Callot, frontispiece to Balli di Sfessania, about 1622, etching and engraving (detail)",
+       "credit": "Jacques Callot, frontispiece to Balli di Sfessania, about 1622, etching and engraving (detail). Art Institute of Chicago, 1926.1574.1. CC0 Public Domain.",
+       "alt": "A print of three masked comic performers on a stage",
+       "short": "A print of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Hamlet’s Notes to the Actors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Warns against: too much"
+      },
+      {
+       "type": "sign",
+       "label": "Warns against: too little"
+      },
+      {
+       "type": "sign",
+       "label": "Asks for this"
+      },
+      {
+       "type": "moment",
+       "text": "“do not saw the air too much with your hand”",
+       "short": "do not saw",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“trippingly on the tongue”",
+       "short": "trippingly",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Be not too tame neither”",
+       "short": "Be not too",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“tear a passion to tatters”",
+       "short": "tear a",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“a temperance that may give it smoothness”",
+       "short": "a temperance",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“It out-Herods Herod.”",
+       "short": "It",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“let your own discretion be your tutor”",
+       "short": "let your own",
+       "cite": "(Hamlet 3.2)"
+      }
+     ],
+     "folder": "Hamlets Notes to the Act"
+    },
+    {
+     "name": "Put the Trap in Order",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1"
+      },
+      {
+       "type": "sign",
+       "label": "2"
+      },
+      {
+       "type": "sign",
+       "label": "3"
+      },
+      {
+       "type": "sign",
+       "label": "4"
+      },
+      {
+       "type": "sign",
+       "label": "5"
+      },
+      {
+       "type": "sign",
+       "label": "6"
+      },
+      {
+       "type": "moment",
+       "text": "“The King rises.”",
+       "short": "The King",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“This is one Lucianus, nephew to the King.”",
+       "short": "This is one",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“I’ll take the ghost’s word for a thousand pound.”",
+       "short": "I’ll take",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Madam, how like you this play?”",
+       "short": "Madam how",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Give me some light. Away.”",
+       "short": "Give me some",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“He poisons him i’ th’garden for’s estate.”",
+       "short": "He poisons",
+       "cite": "(Hamlet 3.2)"
+      }
+     ],
+     "folder": "Put the Trap in Order"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer’s Desk",
+   "ftitle": "The Writer’s Desk",
+   "week": 3,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Albrecht Dürer, Melencolia I, 1514",
+       "credit": "Albrecht Dürer, Melencolia I, 1514. The Cleveland Museum of Art. CC0.",
+       "alt": "Detail of an engraving: a winged figure rests her head on her hand beneath a hanging balance and an hourglass",
+       "short": "Albrecht"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "turbulent",
+       "pos": "adjective",
+       "text": "Characterized by disorder, commotion, or unrest.",
+       "short": "turbulent"
+      },
+      {
+       "type": "word",
+       "label": "resolution",
+       "pos": "noun",
+       "text": "The state or quality of being resolute; firm determination.",
+       "short": "resolution"
+      },
+      {
+       "type": "word",
+       "label": "contumely",
+       "pos": "noun",
+       "text": "Rudeness or contempt arising from arrogance; insolence.",
+       "short": "contumely"
+      },
+      {
+       "type": "word",
+       "label": "orisons",
+       "pos": "noun",
+       "text": "Prayers.",
+       "short": "orisons"
+      },
+      {
+       "type": "word",
+       "label": "calumny",
+       "pos": "noun",
+       "text": "The utterance of maliciously false statements; slander.",
+       "short": "calumny"
+      },
+      {
+       "type": "word",
+       "label": "temperance",
+       "pos": "noun",
+       "text": "Moderation and self-restraint, as in behavior or expression.",
+       "short": "temperance"
+      },
+      {
+       "type": "word",
+       "label": "judicious",
+       "pos": "adjective",
+       "text": "Having or exhibiting sound judgment; prudent.",
+       "short": "judicious"
+      },
+      {
+       "type": "word",
+       "label": "censure",
+       "pos": "noun",
+       "text": "An expression of strong disapproval or harsh criticism. In the play it means judgment.",
+       "short": "censure"
+      },
+      {
+       "type": "word",
+       "label": "occulted",
+       "pos": "adjective",
+       "text": "Concealed; hidden from view.",
+       "short": "occulted"
+      },
+      {
+       "type": "word",
+       "label": "bourn",
+       "pos": "noun",
+       "text": "A boundary; a limit. An old word.",
+       "short": "bourn"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Matching Shape, or Opposite Ideas?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Matching shapes, adding up"
+      },
+      {
+       "type": "sign",
+       "label": "Antithesis: opposed ideas"
+      },
+      {
+       "type": "moment",
+       "text": "“Rich gifts wax poor when givers prove unkind.”",
+       "short": "Rich gifts",
+       "cite": "(Hamlet 3.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“The courtier’s, soldier’s, scholar’s, eye, tongue, sword,”",
+       "short": "The",
+       "cite": "(Hamlet 3.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“For some must watch, while some must sleep”",
+       "short": "For some",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Grief joys, joy grieves, on slender accident.”",
+       "short": "Grief joys",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“torrent, tempest, and, as I may say, whirlwind of passion”",
+       "short": "torrent",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“make the unskilful laugh, cannot but make the judicious grieve”",
+       "short": "make the",
+       "cite": "(Hamlet 3.2)"
+      }
+     ],
+     "folder": "Matching Shape or Opposi"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-hall-set-for-a-play.html",
+   "title": "The Hall Set for a Play",
+   "ftitle": "The Hall Set for a",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1835",
+       "credit": "Eugène Delacroix, 1835. Art Institute of Chicago. CC0.",
+       "alt": "Detail of a lithograph: a queen and a king in ermine sit side by side, with a young woman and a young man near them and courtiers behind",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "court",
+       "label": "Eugène Delacroix, Hamlet Makes the Players Enact the Poisoning of His Father, plate 7 from Hamlet, 1835, lithograph (detail)",
+       "credit": "Eugène Delacroix, Hamlet Makes the Players Enact the Poisoning of His Father, plate 7 from Hamlet, 1835, lithograph (detail). Art Institute of Chicago, 1949.612g. CC0 Public Domain.",
+       "alt": "A lithograph of a queen and a king seated with courtiers behind them",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Who Heard What?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The whole court"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet and Horatio"
+      },
+      {
+       "type": "sign",
+       "label": "Only you, the audience"
+      },
+      {
+       "type": "moment",
+       "text": "“The King rises.”",
+       "short": "The King",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“How smart a lash that speech doth give my conscience!”",
+       "short": "How smart a",
+       "cite": "(Hamlet 3.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Give me some light. Away.”",
+       "short": "Give me some",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“after we will both our judgements join”",
+       "short": "after we",
+       "cite": "(Hamlet 3.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Didst perceive?”",
+       "short": "Didst",
+       "cite": "(Hamlet 3.2)"
+      }
+     ],
+     "folder": "Who Heard What"
+    },
+    {
+     "name": "The Hall Set for a Play",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Where Hamlet instructs the players"
+      },
+      {
+       "type": "sign",
+       "label": "Horatio’s post"
+      },
+      {
+       "type": "sign",
+       "label": "The dumb show"
+      },
+      {
+       "type": "sign",
+       "label": "The King’s seat"
+      },
+      {
+       "type": "passage",
+       "place": "Where Hamlet instructs the players",
+       "paras": [
+        "Be not too tame neither; but let your own discretion be your tutor. Suit the action to the word, the word to the action, with this special observance, that you o’erstep not the modesty of nature;"
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Players"
+      },
+      {
+       "type": "passage",
+       "place": "Horatio’s post",
+       "paras": [
+        "There is a play tonight before the King.\nOne scene of it comes near the circumstance\nWhich I have told thee, of my father’s death.\nI prithee, when thou see’st that act a-foot,\nEven with the very comment of thy soul\nObserve mine uncle. If his occulted guilt\nDo not itself unkennel in one speech,\nIt is a damned ghost that we have seen;\nAnd my imaginations are as foul\nAs Vulcan’s stithy. Give him heedful note;\nFor I mine eyes will rivet to his face;\nAnd after we will both our judgements join\nIn censure of his seeming."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Horatio"
+      },
+      {
+       "type": "passage",
+       "place": "The dumb show",
+       "paras": [
+        "Enter a King and a Queen very lovingly; the Queen embracing him and he her. She kneels, and makes show of protestation unto him. He takes her up, and declines his head upon her neck. Lays him down upon a bank of flowers. She, seeing him asleep, leaves him."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Show"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s seat",
+       "paras": [
+        "OPHELIA.\nThe King rises."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "King"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s seat",
+       "paras": [
+        "HAMLET.\nWhat, frighted with false fire?"
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "King"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s seat",
+       "paras": [
+        "QUEEN.\nHow fares my lord?"
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "King"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s seat",
+       "paras": [
+        "POLONIUS.\nGive o’er the play."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "King"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s seat",
+       "paras": [
+        "KING.\nGive me some light. Away."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "King"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-prayer-and-the-closet.html",
+   "title": "The Prayer and the Closet",
+   "ftitle": "The Prayer and the",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1834",
+       "credit": "Eugène Delacroix, 1834. Art Institute of Chicago. CC0.",
+       "alt": "Detail of a lithograph: a young man in black leans over a seated queen",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "closet",
+       "label": "Eugène Delacroix, Hamlet and the Queen, 1834, plate 10 of Hamlet",
+       "credit": "Eugène Delacroix, Hamlet and the Queen, 1834, plate 10 of Hamlet. Art Institute of Chicago, 1949.612j. CC0.",
+       "alt": "A lithograph of a young man in black leaning over a seated queen",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Two Chances",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Claudius asks for"
+      },
+      {
+       "type": "sign",
+       "label": "Claudius keeps"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet waits (3.3)"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet acts (3.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“Bow, stubborn knees; and heart with strings of steel,”",
+       "short": "Bow stubborn",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Help, angels! Make assay:”",
+       "short": "Help angels",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“My crown, mine own ambition, and my queen.”",
+       "short": "My crown",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“since I am still possess’d / Of those effects for which I did the murder”",
+       "short": "since I am",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“And am I then reveng’d, / To take him in the purging of his soul,”",
+       "short": "And am I",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Dead for a ducat, dead!”",
+       "short": "Dead for a",
+       "cite": "(Hamlet 3.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“Nay, I know not. Is it the King?”",
+       "short": "Nay I know",
+       "cite": "(Hamlet 3.4)"
+      }
+     ],
+     "folder": "Two Chances"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-hide-fox.html",
+   "title": "Hide Fox",
+   "ftitle": "Hide Fox",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frans Huys after Pieter Bruegel the Elder, about 1560–62",
+       "credit": "Frans Huys after Pieter Bruegel the Elder, about 1560–62. Art Institute of Chicago. CC0.",
+       "alt": "Detail of an engraving: a tall ship with full sails on a rough sea",
+       "short": "Frans Huys"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Where Is Everyone Going?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The castle"
+      },
+      {
+       "type": "sign",
+       "label": "The ship"
+      },
+      {
+       "type": "sign",
+       "label": "England"
+      },
+      {
+       "type": "sign",
+       "label": "Across Denmark"
+      },
+      {
+       "type": "sign",
+       "label": "Poland"
+      },
+      {
+       "type": "moment",
+       "text": "“bring the body / Into the chapel.”",
+       "short": "bring the",
+       "cite": "(Hamlet 4.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“The bark is ready, and the wind at help,”",
+       "short": "The bark is",
+       "cite": "(Hamlet 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“By letters conjuring to that effect,”",
+       "short": "By letters",
+       "cite": "(Hamlet 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Craves the conveyance of a promis’d march”",
+       "short": "Craves the",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“We go to gain a little patch of ground”",
+       "short": "We go to",
+       "cite": "(Hamlet 4.4)"
+      }
+     ],
+     "folder": "Where Is Everyone Going"
+    },
+    {
+     "name": "Said Aloud, Said Alone",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Said to the Queen or to Hamlet"
+      },
+      {
+       "type": "sign",
+       "label": "Said when no one can hear"
+      },
+      {
+       "type": "moment",
+       "text": "“His liberty is full of threats to all;”",
+       "short": "His liberty",
+       "cite": "(Hamlet 4.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“And let them know both what we mean to do”",
+       "short": "And let them",
+       "cite": "(Hamlet 4.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Hamlet, this deed, for thine especial safety,”",
+       "short": "Hamlet this",
+       "cite": "(Hamlet 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Thy loving father, Hamlet.”",
+       "short": "Thy loving",
+       "cite": "(Hamlet 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“The present death of Hamlet. Do it, England;”",
+       "short": "The present",
+       "cite": "(Hamlet 4.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“Howe’er my haps, my joys were ne’er begun.”",
+       "short": "Howe’er my",
+       "cite": "(Hamlet 4.3)"
+      }
+     ],
+     "folder": "Said Aloud Said Alone"
+    },
+    {
+     "name": "Set Them Side by Side",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hamlet"
+      },
+      {
+       "type": "sign",
+       "label": "Fortinbras"
+      },
+      {
+       "type": "moment",
+       "text": "“Makes mouths at the invisible event,”",
+       "short": "Makes mouths",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“Led by a delicate and tender prince,”",
+       "short": "Led by a",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“with divine ambition puff’d,”",
+       "short": "with divine",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“That have a father kill’d, a mother stain’d,”",
+       "short": "That have a",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“And let all sleep,”",
+       "short": "And let all",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“Sith I have cause, and will, and strength, and means”",
+       "short": "Sith I have",
+       "cite": "(Hamlet 4.4)"
+      }
+     ],
+     "folder": "Set Them Side by Side"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 4,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Albrecht Dürer, 1526",
+       "credit": "Albrecht Dürer, 1526. Art Institute of Chicago. Public domain.",
+       "alt": "Detail of an engraving: a scholar writing at a desk",
+       "short": "Albrecht"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "retain",
+       "pos": "verb",
+       "text": "To keep possession of; continue to have.",
+       "short": "retain"
+      },
+      {
+       "type": "word",
+       "label": "bulwark",
+       "pos": "noun",
+       "text": "Something serving as a defense or safeguard.",
+       "short": "bulwark"
+      },
+      {
+       "type": "word",
+       "label": "whet",
+       "pos": "verb",
+       "text": "To sharpen (a knife, for example); to make more keen.",
+       "short": "whet"
+      },
+      {
+       "type": "word",
+       "label": "unction",
+       "pos": "noun",
+       "text": "An ointment or oil; something that serves to soothe, a balm.",
+       "short": "unction"
+      },
+      {
+       "type": "word",
+       "label": "trespass",
+       "pos": "noun",
+       "text": "The transgression of a moral or social law, code, or duty.",
+       "short": "trespass"
+      },
+      {
+       "type": "word",
+       "label": "abstinence",
+       "pos": "noun",
+       "text": "The act or practice of refraining from indulging an appetite or desire.",
+       "short": "abstinence"
+      },
+      {
+       "type": "word",
+       "label": "providence",
+       "pos": "noun",
+       "text": "Care or preparation in advance; foresight.",
+       "short": "providence"
+      },
+      {
+       "type": "word",
+       "label": "rendezvous",
+       "pos": "noun",
+       "text": "A prearranged meeting place, especially an assembly point for troops or ships.",
+       "short": "rendezvous"
+      },
+      {
+       "type": "word",
+       "label": "oblivion",
+       "pos": "noun",
+       "text": "The act or an instance of forgetting; total forgetfulness.",
+       "short": "oblivion"
+      },
+      {
+       "type": "word",
+       "label": "scruple",
+       "pos": "noun",
+       "text": "An uneasy feeling arising from conscience or principle that tends to hinder action.",
+       "short": "scruple"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-queens-closet.html",
+   "title": "The Queen's Closet",
+   "ftitle": "The Queen's Closet",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Flemish tapestry, about 1550–75",
+       "credit": "Flemish tapestry, about 1550–75. Art Institute of Chicago. CC0.",
+       "alt": "Detail of a tapestry: broad green leaves with birds among them",
+       "short": "Flemish"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Queen’s Closet",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The arras"
+      },
+      {
+       "type": "sign",
+       "label": "The two pictures"
+      },
+      {
+       "type": "sign",
+       "label": "Where the Ghost stands"
+      },
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "passage",
+       "place": "The arras",
+       "paras": [
+        "He will come straight. Look you lay home to him,\nTell him his pranks have been too broad to bear with,\nAnd that your Grace hath screen’d and stood between\nMuch heat and him. I’ll silence me e’en here."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Arras"
+      },
+      {
+       "type": "passage",
+       "place": "The arras",
+       "paras": [
+        "HAMLET.\nNay, I know not. Is it the King?"
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Arras"
+      },
+      {
+       "type": "passage",
+       "place": "The two pictures",
+       "paras": [
+        "Look here upon this picture, and on this,\nThe counterfeit presentment of two brothers."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Pictures"
+      },
+      {
+       "type": "passage",
+       "place": "The two pictures",
+       "paras": [
+        "This was your husband. Look you now what follows.\nHere is your husband, like a mildew’d ear\nBlasting his wholesome brother."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Pictures"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost stands",
+       "paras": [
+        "HAMLET.\nDo you see nothing there?"
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Ghost"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Ghost stands",
+       "paras": [
+        "QUEEN.\nNothing at all; yet all that is I see."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Ghost"
+      },
+      {
+       "type": "passage",
+       "place": "The door",
+       "paras": [
+        "HAMLET.\nI must to England, you know that?"
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The door",
+       "paras": [
+        "QUEEN.\nAlack,\nI had forgot. ’Tis so concluded on."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Door"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-ophelia.html",
+   "title": "Ophelia",
+   "ftitle": "Ophelia",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "John Hamilton Mortimer, first published 1775, this impression 1809",
+       "credit": "John Hamilton Mortimer, first published 1775, this impression 1809. Art Institute of Chicago, 2001.127. Public domain.",
+       "alt": "Detail of an etching: a young woman with flowers in her loose hair looks down at a sprig in her hand",
+       "short": "John"
+      },
+      {
+       "type": "picture",
+       "img": "oph",
+       "label": "John Hamilton Mortimer, Ophelia, from Twelve Characters from Shakespeare, etching, first published 1775; this impression 1809",
+       "credit": "John Hamilton Mortimer, Ophelia, from Twelve Characters from Shakespeare, etching, first published 1775; this impression 1809. Art Institute of Chicago, 2001.127. Public domain. The print numbers the scene 7; in this text it is Act 4, Scene 5.",
+       "alt": "An etching of a young woman with flowers in her hair",
+       "short": "An etching"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "How Much Does She Tell?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Says what it is for"
+      },
+      {
+       "type": "sign",
+       "label": "Says something else"
+      },
+      {
+       "type": "sign",
+       "label": "Only names it"
+      },
+      {
+       "type": "moment",
+       "text": "“There’s rosemary, that’s for remembrance”",
+       "short": "There’s",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“There’s fennel for you, and columbines.”",
+       "short": "There’s",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“We may call it herb of grace o’ Sundays.”",
+       "short": "We may call",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“And there is pansies, that’s for thoughts.”",
+       "short": "And there is",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“There’s a daisy.”",
+       "short": "There’s a",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“but they wither’d all when my father died.”",
+       "short": "but they",
+       "cite": "(Hamlet 4.5)"
+      }
+     ],
+     "folder": "How Much Does She Tell"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-trap.html",
+   "title": "The Trap",
+   "ftitle": "The Trap",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frans Huys after Pieter Bruegel the Elder, about 1560–62, published 1665",
+       "credit": "Frans Huys after Pieter Bruegel the Elder, about 1560–62, published 1665. Art Institute of Chicago, 1963.391. Public domain.",
+       "alt": "Detail of an engraving: a sailing ship with full sails on a choppy sea, a town on the far shore",
+       "short": "Frans Huys"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Layer on Layer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ground: working on Laertes"
+      },
+      {
+       "type": "sign",
+       "label": "First layer: the match"
+      },
+      {
+       "type": "sign",
+       "label": "Second layer: the foil"
+      },
+      {
+       "type": "sign",
+       "label": "Third layer: the poison"
+      },
+      {
+       "type": "sign",
+       "label": "Last layer: the cup"
+      },
+      {
+       "type": "moment",
+       "text": "“Laertes, was your father dear to you?”",
+       "short": "Laertes was",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“We’ll make a solemn wager on your cunnings”",
+       "short": "We’ll make a",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“you may choose / A sword unbated”",
+       "short": "you may",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“I bought an unction of a mountebank”",
+       "short": "I bought an",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“A chalice for the nonce”",
+       "short": "A chalice",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“We should do when we would”",
+       "short": "We should do",
+       "cite": "(Hamlet 4.7)"
+      }
+     ],
+     "folder": "Layer on Layer"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 5,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Unknown Dutch artist, 1600s",
+       "credit": "Unknown Dutch artist, 1600s. Art Institute of Chicago, 1922.990. Public domain.",
+       "alt": "A drawing: a young woman looks down, a quill pen in her hand, its tip on a sheet of paper",
+       "short": "Unknown"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "importunate",
+       "pos": "adjective",
+       "text": "Troublesomely urgent or persistent in requesting; pressingly entreating.",
+       "short": "importunate"
+      },
+      {
+       "type": "word",
+       "label": "conjecture",
+       "pos": "noun",
+       "text": "An opinion or conclusion based on guesswork.",
+       "short": "conjecture"
+      },
+      {
+       "type": "word",
+       "label": "superfluous",
+       "pos": "adjective",
+       "text": "Being beyond what is required or sufficient.",
+       "short": "superfluous"
+      },
+      {
+       "type": "word",
+       "label": "impetuous",
+       "pos": "adjective",
+       "text": "Acting or done quickly with little or inadequate thought; having or marked by violent force.",
+       "short": "impetuous"
+      },
+      {
+       "type": "word",
+       "label": "collateral",
+       "pos": "adjective",
+       "text": "Situated or running side by side; of a secondary nature; subordinate. In this line: indirect, through someone else.",
+       "short": "collateral"
+      },
+      {
+       "type": "word",
+       "label": "ostentation",
+       "pos": "noun",
+       "text": "Pretentious display meant to impress others; pretentious showiness. In this line: ceremony and show at a funeral.",
+       "short": "ostentation"
+      },
+      {
+       "type": "word",
+       "label": "remiss",
+       "pos": "adjective",
+       "text": "Lax in attending to duty; negligent. In this line: careless and unsuspecting.",
+       "short": "remiss"
+      },
+      {
+       "type": "word",
+       "label": "contagion",
+       "pos": "noun",
+       "text": "Disease transmission by direct or indirect contact; a harmful, corrupting influence. In this line: the poison.",
+       "short": "contagion"
+      },
+      {
+       "type": "word",
+       "label": "mountebank",
+       "pos": "noun",
+       "text": "A hawker of quack medicines who draws crowds with stories or tricks.",
+       "short": "mountebank"
+      },
+      {
+       "type": "word",
+       "label": "repair",
+       "pos": "verb",
+       "text": "To betake oneself; go.",
+       "short": "repair"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "What Is the Mark Doing?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sets two thoughts side by side"
+      },
+      {
+       "type": "sign",
+       "label": "Points ahead to more"
+      },
+      {
+       "type": "moment",
+       "text": "“Follow her close; give her good watch, I pray you”",
+       "short": "Follow her",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Rosencrantz and Guildenstern hold their course for England: of them I have much to tell thee”",
+       "short": "Rosencrantz",
+       "cite": "(Hamlet 4.6)"
+      },
+      {
+       "type": "moment",
+       "text": "“O, this is the poison of deep grief; it springs / All from her father’s death”",
+       "short": "O this is",
+       "cite": "(Hamlet 4.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Hamlet comes back: what would you undertake / To show yourself your father’s son in deed”",
+       "short": "Hamlet comes",
+       "cite": "(Hamlet 4.7)"
+      },
+      {
+       "type": "moment",
+       "text": "“No place, indeed, should murder sanctuarize; / Revenge should have no bounds”",
+       "short": "No place",
+       "cite": "(Hamlet 4.7)"
+      }
+     ],
+     "folder": "What Is the Mark Doing"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-hall-in-revolt.html",
+   "title": "The Hall in Revolt",
+   "ftitle": "The Hall in Revolt",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Hans Burgkmair the Elder, published 1526, printed 1779 or later",
+       "credit": "Hans Burgkmair the Elder, published 1526, printed 1779 or later. Art Institute of Chicago, 1943.1194. Public domain.",
+       "alt": "Detail of a woodcut: a row of soldiers marching with long halberds",
+       "short": "Hans"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Three Sons",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Laertes, son of Polonius"
+      },
+      {
+       "type": "sign",
+       "label": "Fortinbras, son of a Norwegian king"
+      },
+      {
+       "type": "sign",
+       "label": "Hamlet, son of the dead Danish king"
+      },
+      {
+       "type": "moment",
+       "text": "Breaks in at the head of a crowd (4.5)",
+       "short": "Breaks in at"
+      },
+      {
+       "type": "moment",
+       "text": "Leads an army to win a small patch of ground (4.4)",
+       "short": "Leads an"
+      },
+      {
+       "type": "moment",
+       "text": "Uses a play to test a story he was told (3.2)",
+       "short": "Uses a play"
+      },
+      {
+       "type": "moment",
+       "text": "Accepts a rigged match and adds poison (4.7)",
+       "short": "Accepts a"
+      },
+      {
+       "type": "moment",
+       "text": "Sends a captain to ask leave to cross the country (4.4)",
+       "short": "Sends a"
+      },
+      {
+       "type": "moment",
+       "text": "Holds back his sword while the king prays (3.3)",
+       "short": "Holds back"
+      }
+     ],
+     "folder": "Three Sons"
+    },
+    {
+     "name": "The Hall in Revolt",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The doors"
+      },
+      {
+       "type": "sign",
+       "label": "Where Laertes stands"
+      },
+      {
+       "type": "sign",
+       "label": "Where Ophelia gives the flowers"
+      },
+      {
+       "type": "sign",
+       "label": "The King’s corner"
+      },
+      {
+       "type": "passage",
+       "place": "The doors",
+       "paras": [
+        "KING.\nThe doors are broke."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Doors"
+      },
+      {
+       "type": "passage",
+       "place": "The doors",
+       "paras": [
+        "LAERTES.\nWhere is this king?—Sirs, stand you all without."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Doors"
+      },
+      {
+       "type": "passage",
+       "place": "The doors",
+       "paras": [
+        "LAERTES.\nI thank you. Keep the door. O thou vile king,\nGive me my father."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Doors"
+      },
+      {
+       "type": "passage",
+       "place": "Where Laertes stands",
+       "paras": [
+        "How came he dead? I’ll not be juggled with."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Laertes"
+      },
+      {
+       "type": "passage",
+       "place": "Where Laertes stands",
+       "paras": [
+        "To this point I stand,\nThat both the worlds, I give to negligence,\nLet come what comes; only I’ll be reveng’d\nMost throughly for my father."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Laertes"
+      },
+      {
+       "type": "passage",
+       "place": "Where Ophelia gives the flowers",
+       "paras": [
+        "OPHELIA.\nThere’s rosemary, that’s for remembrance; pray love, remember. And there is pansies, that’s for thoughts."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Flowers"
+      },
+      {
+       "type": "passage",
+       "place": "Where Ophelia gives the flowers",
+       "paras": [
+        "There’s fennel for you, and columbines. There’s rue for you; and here’s some for me. We may call it herb of grace o’ Sundays. O you must wear your rue with a difference. There’s a daisy. I would give you some violets, but they wither’d all when my father died. They say he made a good end."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "Flowers"
+      },
+      {
+       "type": "passage",
+       "place": "The King’s corner",
+       "paras": [
+        "KING.\nLaertes, I must commune with your grief,\nOr you deny me right. Go but apart,\nMake choice of whom your wisest friends you will,\nAnd they shall hear and judge ’twixt you and me.\nIf by direct or by collateral hand\nThey find us touch’d, we will our kingdom give,\nOur crown, our life, and all that we call ours\nTo you in satisfaction; but if not,\nBe you content to lend your patience to us,\nAnd we shall jointly labour with your soul\nTo give it due content."
+       ],
+       "cite": "(Hamlet 4.5)",
+       "short": "King"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-graveyard.html",
+   "title": "The Graveyard",
+   "ftitle": "The Graveyard",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1843 (detail)",
+       "credit": "Eugène Delacroix, 1843 (detail). The Cleveland Museum of Art. Public domain.",
+       "alt": "A lithograph: a prince in a dark cloak and his friend stand by an open grave while a grave-maker holds up a skull",
+       "short": "Eugène"
+      },
+      {
+       "type": "picture",
+       "img": "memento",
+       "label": "William Michael Harnett, Memento Mori, “To This Favour”, 1879, oil on canvas",
+       "credit": "William Michael Harnett, Memento Mori, “To This Favour”, 1879, oil on canvas. The Cleveland Museum of Art, 1965.235. Public domain (CC0).",
+       "alt": "A still life of a skull, books, an unlit candle and a sand timer",
+       "short": "A still life"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Prose, Verse or Song?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Prose"
+      },
+      {
+       "type": "sign",
+       "label": "Unrhymed verse"
+      },
+      {
+       "type": "sign",
+       "label": "Rhymed or sung"
+      },
+      {
+       "type": "moment",
+       "text": "“What is he that builds stronger than either the mason, the shipwright, or the carpenter?”",
+       "short": "What is he",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“I hop’d thou shouldst have been my Hamlet’s wife; / I thought thy bride-bed to have deck’d, sweet maid,”",
+       "short": "I hop’d thou",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Imperious Caesar, dead and turn’d to clay, / Might stop a hole to keep the wind away.”",
+       "short": "Imperious",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“We must speak by the card, or equivocation will undo us.”",
+       "short": "We must",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“What is he whose grief / Bears such an emphasis?”",
+       "short": "What is he",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“In youth when I did love, did love, / Methought it was very sweet;”",
+       "short": "In youth",
+       "cite": "(Hamlet 5.1)"
+      }
+     ],
+     "folder": "Prose Verse or Song"
+    },
+    {
+     "name": "From a King to a Stopper",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rung 1"
+      },
+      {
+       "type": "sign",
+       "label": "Rung 2"
+      },
+      {
+       "type": "sign",
+       "label": "Rung 3"
+      },
+      {
+       "type": "sign",
+       "label": "Rung 4"
+      },
+      {
+       "type": "sign",
+       "label": "Rung 5"
+      },
+      {
+       "type": "moment",
+       "text": "“Alexander returneth into dust”",
+       "short": "Alexander",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“might they not stop a beer-barrel”",
+       "short": "might they",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Alexander died”",
+       "short": "Alexander",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“of earth we make loam”",
+       "short": "of earth we",
+       "cite": "(Hamlet 5.1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Alexander was buried”",
+       "short": "Alexander",
+       "cite": "(Hamlet 5.1)"
+      }
+     ],
+     "folder": "From a King to a Stopper"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-rest-is-silence.html",
+   "title": "The Rest Is Silence",
+   "ftitle": "The Rest Is",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Signet ring, about 1550–1600",
+       "credit": "Signet ring, about 1550–1600. The Cleveland Museum of Art. Public domain.",
+       "alt": "A gold ring made of joined seals, each cut with a small design",
+       "short": "Signet ring"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Letter at Sea",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth"
+      },
+      {
+       "type": "moment",
+       "text": "“Devis’d a new commission, wrote it fair”",
+       "short": "Devis’d a",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Finger’d their packet”",
+       "short": "Finger’d",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Folded the writ up in the form of the other,”",
+       "short": "Folded the",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“to unseal / Their grand commission”",
+       "short": "to unseal",
+       "cite": "(Hamlet 5.2)"
+      }
+     ],
+     "folder": "The Letter at Sea"
+    },
+    {
+     "name": "Who Tells It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "That the story be told"
+      },
+      {
+       "type": "sign",
+       "label": "Who rules next"
+      },
+      {
+       "type": "sign",
+       "label": "How Hamlet is honored"
+      },
+      {
+       "type": "moment",
+       "text": "“report me and my cause aright / To the unsatisfied”",
+       "short": "report me",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“I have some rights of memory in this kingdom,”",
+       "short": "I have some",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let four captains / Bear Hamlet like a soldier to the stage,”",
+       "short": "Let four",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“But I do prophesy th’election lights / On Fortinbras.”",
+       "short": "But I do",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“The soldiers’ music and the rites of war / Speak loudly for him.”",
+       "short": "The",
+       "cite": "(Hamlet 5.2)"
+      }
+     ],
+     "folder": "Who Tells It"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's Desk",
+   "week": 6,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Jan van der Straet, about 1591 (detail)",
+       "credit": "Jan van der Straet, about 1591 (detail). The Cleveland Museum of Art. Public domain.",
+       "alt": "An engraving of a busy print shop: workers ink plates, turn the press and hang up printed sheets",
+       "short": "Jan van der"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "equivocation",
+       "pos": "noun",
+       "text": "The use of equivocal language.",
+       "short": "equivocation"
+      },
+      {
+       "type": "word",
+       "label": "requiem",
+       "pos": "noun",
+       "text": "A hymn, composition, or service for the dead.",
+       "short": "requiem"
+      },
+      {
+       "type": "word",
+       "label": "churlish",
+       "pos": "adjective",
+       "text": "Having a bad disposition; surly.",
+       "short": "churlish"
+      },
+      {
+       "type": "word",
+       "label": "imperious",
+       "pos": "adjective",
+       "text": "Arrogantly domineering or overbearing. An obsolete sense: regal, imperial.",
+       "short": "imperious"
+      },
+      {
+       "type": "word",
+       "label": "augury",
+       "pos": "noun",
+       "text": "The art, ability, or practice of auguring; divination.",
+       "short": "augury"
+      },
+      {
+       "type": "word",
+       "label": "insinuation",
+       "pos": "noun",
+       "text": "The act, process, or practice of insinuating. To insinuate oneself is to get involved or accepted by subtle and artful means.",
+       "short": "insinuation"
+      },
+      {
+       "type": "word",
+       "label": "palpable",
+       "pos": "adjective",
+       "text": "Easily perceived; obvious.",
+       "short": "palpable"
+      },
+      {
+       "type": "word",
+       "label": "felicity",
+       "pos": "noun",
+       "text": "Great happiness; bliss.",
+       "short": "felicity"
+      },
+      {
+       "type": "word",
+       "label": "havoc",
+       "pos": "noun",
+       "text": "Widespread destruction; devastation.",
+       "short": "havoc"
+      },
+      {
+       "type": "word",
+       "label": "perdition",
+       "pos": "noun",
+       "text": "Loss of the soul; eternal damnation. Also, utter ruin. Here: loss.",
+       "short": "perdition"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "In Your Sentence, or Set Apart?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Inside your sentence"
+      },
+      {
+       "type": "sign",
+       "label": "Set apart and indented"
+      },
+      {
+       "type": "moment",
+       "text": "“Not a whit, we defy augury.”",
+       "short": "Not a whit",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“If thou didst ever hold me in thy heart, / Absent thee from felicity awhile, / And in this harsh world draw thy breath in pain, / To tell my story.”",
+       "short": "If thou",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“There’s a divinity that shapes our ends, / Rough-hew them how we will.”",
+       "short": "There’s a",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "Horatio and Hamlet trading four short speeches about Osric",
+       "short": "Horatio and"
+      }
+     ],
+     "folder": "In Your Sentence or Set"
+    },
+    {
+     "name": "The Works Cited Entry",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Author"
+      },
+      {
+       "type": "sign",
+       "label": "Title"
+      },
+      {
+       "type": "sign",
+       "label": "Website"
+      },
+      {
+       "type": "sign",
+       "label": "Date"
+      },
+      {
+       "type": "sign",
+       "label": "Address"
+      },
+      {
+       "type": "moment",
+       "text": "Project Gutenberg,",
+       "short": "Project",
+       "italic": [
+        "Project Gutenberg"
+       ]
+      },
+      {
+       "type": "moment",
+       "text": "Shakespeare, William.",
+       "short": "Shakespeare"
+      },
+      {
+       "type": "moment",
+       "text": "www.gutenberg.org/ebooks/1524.",
+       "short": "www"
+      },
+      {
+       "type": "moment",
+       "text": "Hamlet.",
+       "short": "Hamlet",
+       "italic": [
+        "Hamlet"
+       ]
+      },
+      {
+       "type": "moment",
+       "text": "19 Sept. 2025,",
+       "short": "Sept"
+      }
+     ],
+     "folder": "The Works Cited Entry"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-churchyard.html",
+   "title": "The Churchyard",
+   "ftitle": "The Churchyard",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, 1843 (detail)",
+       "credit": "Eugène Delacroix, 1843 (detail). The Cleveland Museum of Art. Public domain.",
+       "alt": "A lithograph: a priest, an altar boy and mourners with a cross and candles stand over a covered coffin",
+       "short": "Eugène"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Churchyard",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The grave-maker’s pit"
+      },
+      {
+       "type": "sign",
+       "label": "The skull"
+      },
+      {
+       "type": "sign",
+       "label": "The procession"
+      },
+      {
+       "type": "sign",
+       "label": "The grave’s edge"
+      },
+      {
+       "type": "passage",
+       "place": "The grave-maker’s pit",
+       "paras": [
+        "HAMLET.\nThey are sheep and calves which seek out assurance in that. I will speak to this fellow.—Whose grave’s this, sir?"
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Pit"
+      },
+      {
+       "type": "passage",
+       "place": "The grave-maker’s pit",
+       "paras": [
+        "FIRST CLOWN.\nMine, sir."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Pit"
+      },
+      {
+       "type": "passage",
+       "place": "The grave-maker’s pit",
+       "paras": [
+        "HAMLET.\nI think it be thine indeed, for thou liest in’t."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Pit"
+      },
+      {
+       "type": "passage",
+       "place": "The grave-maker’s pit",
+       "paras": [
+        "FIRST CLOWN.\nYou lie out on’t, sir, and therefore ’tis not yours.\nFor my part, I do not lie in’t, yet it is mine."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Pit"
+      },
+      {
+       "type": "passage",
+       "place": "The grave-maker’s pit",
+       "paras": [
+        "HAMLET.\nThou dost lie in’t, to be in’t and say it is thine. ’Tis for the dead, not for the quick; therefore thou liest."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Pit"
+      },
+      {
+       "type": "passage",
+       "place": "The skull",
+       "paras": [
+        "Alas, poor Yorick. I knew him, Horatio, a fellow of infinite jest, of most excellent fancy. He hath borne me on his back a thousand times; and now, how abhorred in my imagination it is! My gorge rises at it. Here hung those lips that I have kiss’d I know not how oft. Where be your gibes now? your gambols? your songs? your flashes of merriment, that were wont to set the table on a roar? Not one now, to mock your own grinning? Quite chop-fallen? Now get you to my lady’s chamber, and tell her, let her paint an inch thick, to this favour she must come. Make her laugh at that."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Skull"
+      },
+      {
+       "type": "passage",
+       "place": "The procession",
+       "paras": [
+        "LAERTES.\nMust there no more be done?"
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Procession"
+      },
+      {
+       "type": "passage",
+       "place": "The procession",
+       "paras": [
+        "PRIEST.\nNo more be done.\nWe should profane the service of the dead\nTo sing sage requiem and such rest to her\nAs to peace-parted souls."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Procession"
+      },
+      {
+       "type": "passage",
+       "place": "The procession",
+       "paras": [
+        "LAERTES.\nLay her i’ th’earth,\nAnd from her fair and unpolluted flesh\nMay violets spring. I tell thee, churlish priest,\nA minist’ring angel shall my sister be\nWhen thou liest howling."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Procession"
+      },
+      {
+       "type": "passage",
+       "place": "The grave’s edge",
+       "paras": [
+        "HAMLET.\nI lov’d Ophelia; forty thousand brothers\nCould not, with all their quantity of love,\nMake up my sum. What wilt thou do for her?"
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Edge"
+      },
+      {
+       "type": "passage",
+       "place": "The grave’s edge",
+       "paras": [
+        "KING.\nO, he is mad, Laertes."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Edge"
+      },
+      {
+       "type": "passage",
+       "place": "The grave’s edge",
+       "paras": [
+        "QUEEN.\nFor love of God forbear him!"
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Edge"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-examined-self.html",
+   "title": "The Examined Self",
+   "ftitle": "The Examined Self",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, Hamlet Reproaches His Mother, about 1834",
+       "credit": "Eugène Delacroix, Hamlet Reproaches His Mother, about 1834. The Metropolitan Museum of Art. Public domain.",
+       "alt": "A pencil drawing detail: a young man half rising from a chair while a seated queen holds his arm",
+       "short": "Eugène"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Five Acts, One Thread",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Act 1"
+      },
+      {
+       "type": "sign",
+       "label": "Act 2"
+      },
+      {
+       "type": "sign",
+       "label": "Act 3"
+      },
+      {
+       "type": "sign",
+       "label": "Act 4"
+      },
+      {
+       "type": "sign",
+       "label": "Act 5"
+      },
+      {
+       "type": "moment",
+       "text": "“Now might I do it pat, now he is praying.”",
+       "short": "Now might I",
+       "cite": "(Hamlet 3.3)"
+      },
+      {
+       "type": "moment",
+       "text": "“My thoughts be bloody or be nothing worth.”",
+       "short": "My thoughts",
+       "cite": "(Hamlet 4.4)"
+      },
+      {
+       "type": "moment",
+       "text": "“The time is out of joint. O cursed spite,”",
+       "short": "The time is",
+       "cite": "(Hamlet 1.5)"
+      },
+      {
+       "type": "moment",
+       "text": "“The readiness is all.”",
+       "short": "The",
+       "cite": "(Hamlet 5.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“O what a rogue and peasant slave am I!”",
+       "short": "O what a",
+       "cite": "(Hamlet 2.2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Dead for a ducat, dead!”",
+       "short": "Dead for a",
+       "cite": "(Hamlet 3.4)"
+      }
+     ],
+     "folder": "Five Acts One Thread"
+    },
+    {
+     "name": "Five Rooms of Elsinore",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The platform"
+      },
+      {
+       "type": "sign",
+       "label": "The lobby"
+      },
+      {
+       "type": "sign",
+       "label": "The hall"
+      },
+      {
+       "type": "sign",
+       "label": "The closet"
+      },
+      {
+       "type": "sign",
+       "label": "The churchyard"
+      },
+      {
+       "type": "passage",
+       "place": "The platform",
+       "paras": [
+        "Let us go in together,\nAnd still your fingers on your lips, I pray.\nThe time is out of joint. O cursed spite,\nThat ever I was born to set it right."
+       ],
+       "cite": "(Hamlet 1.5)",
+       "short": "Platform"
+      },
+      {
+       "type": "passage",
+       "place": "The lobby",
+       "paras": [
+        "I’ll have these players\nPlay something like the murder of my father\nBefore mine uncle. I’ll observe his looks;\nI’ll tent him to the quick. If he but blench,\nI know my course. The spirit that I have seen\nMay be the devil, and the devil hath power\nT’assume a pleasing shape, yea, and perhaps\nOut of my weakness and my melancholy,\nAs he is very potent with such spirits,\nAbuses me to damn me. I’ll have grounds\nMore relative than this. The play’s the thing\nWherein I’ll catch the conscience of the King."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Lobby"
+      },
+      {
+       "type": "passage",
+       "place": "The hall",
+       "paras": [
+        "Give me some light. Away."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The hall",
+       "paras": [
+        "O good Horatio, I’ll take the ghost’s word for a thousand pound. Didst perceive?"
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The closet",
+       "paras": [
+        "O what a rash and bloody deed is this!"
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Closet"
+      },
+      {
+       "type": "passage",
+       "place": "The closet",
+       "paras": [
+        "A bloody deed. Almost as bad, good mother,\nAs kill a king and marry with his brother."
+       ],
+       "cite": "(Hamlet 3.4)",
+       "short": "Closet"
+      },
+      {
+       "type": "passage",
+       "place": "The closet",
+       "paras": [
+        "Mad as the sea and wind, when both contend\nWhich is the mightier."
+       ],
+       "cite": "(Hamlet 4.1)",
+       "short": "Closet"
+      },
+      {
+       "type": "passage",
+       "place": "The churchyard",
+       "paras": [
+        "What is he whose grief\nBears such an emphasis? whose phrase of sorrow\nConjures the wand’ring stars, and makes them stand\nLike wonder-wounded hearers? This is I,\nHamlet the Dane."
+       ],
+       "cite": "(Hamlet 5.1)",
+       "short": "Churchyard"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-workshop.html",
+   "title": "The Workshop",
+   "ftitle": "The Workshop",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Rembrandt, Saint Jerome in a Dark Chamber, 1642",
+       "credit": "Rembrandt, Saint Jerome in a Dark Chamber, 1642. The Metropolitan Museum of Art. Public domain.",
+       "alt": "An etching detail: an old scholar sits reading at a table in a dark room lit by one window",
+       "short": "Rembrandt"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-the-draft.html",
+   "title": "The Draft",
+   "ftitle": "The Draft",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Eugène Delacroix, Hamlet and Guildenstern, 1834–43",
+       "credit": "Eugène Delacroix, Hamlet and Guildenstern, 1834–43. The Metropolitan Museum of Art. Public domain.",
+       "alt": "A lithograph detail: two men in a gallery of arches, one holding out a recorder to the other",
+       "short": "Eugène"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Playhouse, about 1600",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The stage"
+      },
+      {
+       "type": "sign",
+       "label": "The trap"
+      },
+      {
+       "type": "sign",
+       "label": "The gallery, under the heavens"
+      },
+      {
+       "type": "sign",
+       "label": "The yard"
+      },
+      {
+       "type": "passage",
+       "place": "The stage",
+       "paras": [
+        "Nor do not saw the air too much with your hand, thus, but use all gently"
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Stage"
+      },
+      {
+       "type": "passage",
+       "place": "The trap",
+       "paras": [
+        "GHOST.\n[_Cries under the stage._] Swear."
+       ],
+       "cite": "(Hamlet 1.5)",
+       "short": "Trap"
+      },
+      {
+       "type": "passage",
+       "place": "The trap",
+       "paras": [
+        "Art thou there, truepenny?\nCome on, you hear this fellow in the cellarage."
+       ],
+       "cite": "(Hamlet 1.5)",
+       "short": "Trap"
+      },
+      {
+       "type": "passage",
+       "place": "The gallery, under the heavens",
+       "paras": [
+        "this most excellent canopy the air, look you, this brave o’erhanging firmament, this majestical roof fretted with golden fire"
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Gallery"
+      },
+      {
+       "type": "passage",
+       "place": "The yard",
+       "paras": [
+        "O, it offends me to the soul to hear a robustious periwig-pated fellow tear a passion to tatters, to very rags, to split the ears of the groundlings, who, for the most part, are capable of nothing but inexplicable dumb shows and noise."
+       ],
+       "cite": "(Hamlet 3.2)",
+       "short": "Yard"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-opening-night.html",
+   "title": "Opening Night",
+   "ftitle": "Opening Night",
+   "week": 9,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "After Stradanus, The Invention of Book Printing, from Nova Reperta, about 1600",
+       "credit": "After Stradanus, The Invention of Book Printing, from Nova Reperta, about 1600. The Metropolitan Museum of Art. Public domain.",
+       "alt": "An engraving detail: printers at work, setting type and pulling a hand press, with printed sheets hung to dry",
+       "short": "After"
+      },
+      {
+       "type": "picture",
+       "img": "press",
+       "label": "A printing shop, engraved after Stradanus, about 1600",
+       "credit": "A printing shop, engraved after Stradanus, about 1600. The Metropolitan Museum of Art. Public domain.",
+       "alt": "Engraving of a printing shop: compositors at type cases, a hand press being pulled, and sheets hung on lines to dry",
+       "short": "Engraving of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Printing House, 1604",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The type case"
+      },
+      {
+       "type": "sign",
+       "label": "The hand press"
+      },
+      {
+       "type": "sign",
+       "label": "The drying sheets"
+      },
+      {
+       "type": "sign",
+       "label": "The bookstall"
+      },
+      {
+       "type": "passage",
+       "place": "The type case",
+       "paras": [
+        "This above all: to thine own self be true;\nAnd it must follow, as the night the day,\nThou canst not then be false to any man."
+       ],
+       "cite": "(Hamlet 1.3)",
+       "short": "Case"
+      },
+      {
+       "type": "passage",
+       "place": "The drying sheets",
+       "paras": [
+        "He has my dying voice.\nSo tell him, with the occurrents more and less,\nWhich have solicited. The rest is silence."
+       ],
+       "cite": "(Hamlet 5.2)",
+       "short": "Sheets"
+      },
+      {
+       "type": "passage",
+       "place": "The bookstall",
+       "paras": [
+        "The play’s the thing\nWherein I’ll catch the conscience of the King."
+       ],
+       "cite": "(Hamlet 2.2)",
+       "short": "Stall"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  }
+ ]
+}

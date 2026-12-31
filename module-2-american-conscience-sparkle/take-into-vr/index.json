@@ -1,0 +1,2635 @@
+{
+ "version": 1,
+ "module": "English 3 · The American Conscience",
+ "made": "2026-12-28",
+ "lessons": [
+  {
+   "page": "w1-lesson1-to-the-people.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "To the People of the State of New York",
+   "folder": "Week 1/Lesson 1 - To the People",
+   "combined": {
+    "path": "Week 1/Lesson 1 - To the People/Lesson 1 - all cards.pdf",
+    "bytes": 228948
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - To the People/Pictures/01 - John.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Pictures/01 - John.jpg",
+     "activity": "Pictures",
+     "label": "John Trumbull, Alexander Hamilton, 1806",
+     "bytes": 60421
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Pictures/02 - The printed.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Pictures/02 - The printed.jpg",
+     "activity": "Pictures",
+     "label": "The Federalist, volume 1, title page",
+     "bytes": 175527
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/01 - Sign - The writer e.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/01 - Sign - The writer e.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "The writer ethos",
+     "bytes": 19961
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/02 - Sign - The reasonin.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/02 - Sign - The reasonin.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "The reasoning logos",
+     "bytes": 19223
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/03 - Sign - The feeling.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/03 - Sign - The feeling.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "The feeling pathos",
+     "bytes": 20149
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/04 - Sign - The moment k.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/04 - Sign - The moment k.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "The moment kairos",
+     "bytes": 19438
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/05 - Moment 1 - I affect.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/05 - Moment 1 - I affect.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“I affect not reserves which I do not feel.”",
+     "bytes": 20956
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/06 - Moment 2 - you are.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/06 - Moment 2 - you are.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“you are called upon to deliberate on a new Constitution for the United States of America”",
+     "bytes": 22951
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/07 - Moment 3 - the.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/07 - Moment 3 - the.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“the alternative of an adoption of the new Constitution or a dismemberment of the Union”",
+     "bytes": 22179
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/08 - Moment 4 - the safes.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/08 - Moment 4 - the safes.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“the safest course for your liberty, your dignity, and your happiness”",
+     "bytes": 21683
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/09 - Moment 5 - My argume.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/09 - Moment 5 - My argume.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“My arguments will be open to all, and may be judged of by all.”",
+     "bytes": 22585
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/10 - Moment 6 - the crisi.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/10 - Moment 6 - the crisi.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“the crisis at which we are arrived may with propriety be regarded as the era in which that decision is to be made”",
+     "bytes": 21916
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/11 - Moment 7 - a wrong.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/11 - Moment 7 - a wrong.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“a wrong election of the part we shall act may, in this view, deserve to be considered as the general misfortune of mankind”",
+     "bytes": 22500
+    },
+    {
+     "path": "Week 1/Lesson 1 - To the People/Whose Work Is This/12 - Moment 8 - of those.pdf",
+     "thumb": "th/Week 1/Lesson 1 - To the People/Whose Work Is This/12 - Moment 8 - of those.jpg",
+     "activity": "Whose Work Is This Sentence Doing?",
+     "label": "“of those men who have overturned the liberties of republics, the greatest number have begun their career by paying an obsequious court to the people”",
+     "bytes": 22609
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-violence-of-faction.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Violence of Faction",
+   "folder": "Week 1/Lesson 2 - The Violence",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The Violence/Lesson 2 - all cards.pdf",
+    "bytes": 284441
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Pictures/01 - James.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Pictures/01 - James.jpg",
+     "activity": "Pictures",
+     "label": "James Madison, 1809",
+     "bytes": 67739
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "The Federalist, volume 1, contents",
+     "bytes": 219678
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/01 - Sign - 1 The troubl.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/01 - Sign - 1 The troubl.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "1 The trouble",
+     "bytes": 20461
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/02 - Sign - 2 The meanin.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/02 - Sign - 2 The meanin.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "2 The meaning",
+     "bytes": 19467
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/03 - Sign - 3 The two wa.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/03 - Sign - 3 The two wa.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "3 The two ways",
+     "bytes": 20655
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/04 - Sign - 4 The cause.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/04 - Sign - 4 The cause.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "4 The cause",
+     "bytes": 20107
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/05 - Sign - 5 The turn.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/05 - Sign - 5 The turn.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "5 The turn",
+     "bytes": 20514
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/06 - Sign - 6 The cure.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/06 - Sign - 6 The cure.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "6 The cure",
+     "bytes": 20218
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/07 - Moment 1 - The laten.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/07 - Moment 1 - The laten.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“The latent causes of faction are thus sown in the nature of man”",
+     "bytes": 20863
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/08 - Moment 2 - The.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/08 - Moment 2 - The.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“The instability, injustice, and confusion introduced into the public councils”",
+     "bytes": 21760
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/09 - Moment 3 - Extend th.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/09 - Moment 3 - Extend th.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“Extend the sphere, and you take in a greater variety of parties and interests”",
+     "bytes": 21907
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/10 - Moment 4 - There are.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/10 - Moment 4 - There are.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“There are two methods of curing the mischiefs of faction”",
+     "bytes": 21080
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/11 - Moment 5 - relief is.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/11 - Moment 5 - relief is.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“relief is only to be sought in the means of controlling its EFFECTS”",
+     "bytes": 21924
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Six Moves in Order/12 - Moment 6 - By a fact.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Six Moves in Order/12 - Moment 6 - By a fact.jpg",
+     "activity": "Six Moves, in Order",
+     "label": "“By a faction, I understand a number of citizens”",
+     "bytes": 21995
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Two Forms of Popul/01 - Moment 1 - a small.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Two Forms of Popul/01 - Moment 1 - a small.jpg",
+     "activity": "Two Forms of Popular Government",
+     "label": "“a small number of citizens, who assemble and administer the government in person”",
+     "bytes": 22207
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Two Forms of Popul/02 - Moment 2 - a governm.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Two Forms of Popul/02 - Moment 2 - a governm.jpg",
+     "activity": "Two Forms of Popular Government",
+     "label": "“a government in which the scheme of representation takes place”",
+     "bytes": 21257
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Two Forms of Popul/03 - Moment 3 - can admit.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Two Forms of Popul/03 - Moment 3 - can admit.jpg",
+     "activity": "Two Forms of Popular Government",
+     "label": "“can admit of no cure for the mischiefs of faction”",
+     "bytes": 20384
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Two Forms of Popul/04 - Moment 4 - promises.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Two Forms of Popul/04 - Moment 4 - promises.jpg",
+     "activity": "Two Forms of Popular Government",
+     "label": "“promises the cure for which we are seeking”",
+     "bytes": 21512
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Violence/Two Forms of Popul/05 - Moment 5 - spectacle.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The Violence/Two Forms of Popul/05 - Moment 5 - spectacle.jpg",
+     "activity": "Two Forms of Popular Government",
+     "label": "“spectacles of turbulence and contention”",
+     "bytes": 21115
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 219742
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Pictures/01 - James.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Pictures/01 - James.jpg",
+     "activity": "Pictures",
+     "label": "James Madison, 1809 (detail)",
+     "bytes": 198060
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/01 - Word - faction.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/01 - Word - faction.jpg",
+     "activity": "Word Study",
+     "label": "faction",
+     "bytes": 27552
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/02 - Word - actuate.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/02 - Word - actuate.jpg",
+     "activity": "Word Study",
+     "label": "actuate",
+     "bytes": 25733
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/03 - Word - latent.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/03 - Word - latent.jpg",
+     "activity": "Word Study",
+     "label": "latent",
+     "bytes": 28497
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/04 - Word - propensity.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/04 - Word - propensity.jpg",
+     "activity": "Word Study",
+     "label": "propensity",
+     "bytes": 26438
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/05 - Word - aliment.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/05 - Word - aliment.jpg",
+     "activity": "Word Study",
+     "label": "aliment",
+     "bytes": 26700
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/06 - Word - candor.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/06 - Word - candor.jpg",
+     "activity": "Word Study",
+     "label": "candor",
+     "bytes": 28189
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/07 - Word - disingenuous.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/07 - Word - disingenuous.jpg",
+     "activity": "Word Study",
+     "label": "disingenuous",
+     "bytes": 28559
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/08 - Word - demagogue.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/08 - Word - demagogue.jpg",
+     "activity": "Word Study",
+     "label": "demagogue",
+     "bytes": 28069
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/09 - Word - invective.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/09 - Word - invective.jpg",
+     "activity": "Word Study",
+     "label": "invective",
+     "bytes": 26459
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/10 - Word - desideratum.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/10 - Word - desideratum.jpg",
+     "activity": "Word Study",
+     "label": "desideratum",
+     "bytes": 26554
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-printing-office.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Printing Office",
+   "folder": "Week 1/Lesson 4 - The Printing",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Printing/Lesson 4 - all cards.pdf",
+    "bytes": 279659
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Printing/Pictures/01 - Franklin.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Printing/Pictures/01 - Franklin.jpg",
+     "activity": "Pictures",
+     "label": "“Franklin” common press, about 1720",
+     "bytes": 68106
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Printing/Pictures/02 - A watercolor.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Printing/Pictures/02 - A watercolor.jpg",
+     "activity": "Pictures",
+     "label": "Thomas Hartley Cromek, The Acropolis from the West, with the Propylaea and the Temple of Athena Nike, Athens, 1834",
+     "bytes": 232713
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-if-men-were-angels.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "If Men Were Angels",
+   "folder": "Week 2/Lesson 1 - If Men Were",
+   "combined": {
+    "path": "Week 2/Lesson 1 - If Men Were/Lesson 1 - all cards.pdf",
+    "bytes": 829256
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Pictures/01 - The.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Pictures/01 - The.jpg",
+     "activity": "Pictures",
+     "label": "The Constitution of the United States, first page",
+     "bytes": 175629
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Pictures/02 - The first.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Pictures/02 - The first.jpg",
+     "activity": "Pictures",
+     "label": "The Constitution of the United States, first page, 1787",
+     "bytes": 657671
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/01 - Sign - The people.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/01 - Sign - The people.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "The people",
+     "bytes": 19253
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/02 - Sign - Two governme.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/02 - Sign - Two governme.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "Two governments",
+     "bytes": 19905
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/03 - Sign - Legislature.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/03 - Sign - Legislature.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "Legislature",
+     "bytes": 19473
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/04 - Sign - Executive.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/04 - Sign - Executive.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "Executive",
+     "bytes": 20278
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/05 - Sign - Judges.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/05 - Sign - Judges.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "Judges",
+     "bytes": 19907
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/06 - Sign - Many interes.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/06 - Sign - Many interes.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "Many interests",
+     "bytes": 19872
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/07 - Moment 1 - divide th.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/07 - Moment 1 - divide th.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“divide the legislature into different branches”",
+     "bytes": 21148
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/08 - Moment 2 - comprehen.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/08 - Moment 2 - comprehen.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“comprehending in the society so many separate descriptions of citizens”",
+     "bytes": 21261
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/09 - Moment 3 - the weakn.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/09 - Moment 3 - the weakn.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“the weakness of the executive may require, on the other hand, that it should be fortified”",
+     "bytes": 22869
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/10 - Moment 4 - the power.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/10 - Moment 4 - the power.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“the power surrendered by the people is first divided between two distinct governments”",
+     "bytes": 22637
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/11 - Moment 5 - the.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/11 - Moment 5 - the.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“the permanent tenure by which the appointments are held in that department”",
+     "bytes": 21875
+    },
+    {
+     "path": "Week 2/Lesson 1 - If Men Were/Where Each Line Be/12 - Moment 6 - A depende.pdf",
+     "thumb": "th/Week 2/Lesson 1 - If Men Were/Where Each Line Be/12 - Moment 6 - A depende.jpg",
+     "activity": "Where Each Line Belongs",
+     "label": "“A dependence on the people is, no doubt, the primary control on the government”",
+     "bytes": 21667
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-least-dangerous-branch.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Least Dangerous Branch",
+   "folder": "Week 2/Lesson 2 - The Least",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Least/Lesson 2 - all cards.pdf",
+    "bytes": 237904
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Least/Pictures/01 - Jean-Baptiste.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/Pictures/01 - Jean-Baptiste.jpg",
+     "activity": "Pictures",
+     "label": "Jean-Baptiste de Grateloup, Montesquieu",
+     "bytes": 90528
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/Pictures/02 - A low.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/Pictures/02 - A low.jpg",
+     "activity": "Pictures",
+     "label": "Old Supreme Court Chamber, U.S. Capitol, view from the south",
+     "bytes": 155366
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/01 - Sign - 1 The weakes.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/01 - Sign - 1 The weakes.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "1 The weakest",
+     "bytes": 19116
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/02 - Sign - 2 The duty.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/02 - Sign - 2 The duty.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "2 The duty",
+     "bytes": 19598
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/03 - Sign - 3 Who is abo.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/03 - Sign - 3 Who is abo.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "3 Who is above whom",
+     "bytes": 19387
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/04 - Sign - 4 Why the of.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/04 - Sign - 4 Why the of.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "4 Why the office lasts",
+     "bytes": 19397
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/05 - Sign - 5 One more r.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/05 - Sign - 5 One more r.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "5 One more reason",
+     "bytes": 18885
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/06 - Moment 1 - the power.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/06 - Moment 1 - the power.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "“the power of the people is superior to both”",
+     "bytes": 22372
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/07 - Moment 2 - will alwa.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/07 - Moment 2 - will alwa.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "“will always be the least dangerous to the political rights of the Constitution”",
+     "bytes": 22632
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/08 - Moment 3 - a tempora.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/08 - Moment 3 - a tempora.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "“a temporary duration in office, which would naturally discourage such characters”",
+     "bytes": 22336
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/09 - Moment 4 - to declar.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/09 - Moment 4 - to declar.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "“to declare all acts contrary to the manifest tenor of the Constitution void”",
+     "bytes": 21925
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Least/His Case Step by S/10 - Moment 5 - a strong.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Least/His Case Step by S/10 - Moment 5 - a strong.jpg",
+     "activity": "His Case, Step by Step",
+     "label": "“a strong argument for the permanent tenure of judicial offices”",
+     "bytes": 21681
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 115600
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Pictures/01 - Desk and.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Pictures/01 - Desk and.jpg",
+     "activity": "Pictures",
+     "label": "Desk and Bookcase, Boston, 1750–1770 (detail)",
+     "bytes": 93752
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/01 - Word - auxiliary.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/01 - Word - auxiliary.jpg",
+     "activity": "Word Study",
+     "label": "auxiliary",
+     "bytes": 29124
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/02 - Word - tenure.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/02 - Word - tenure.jpg",
+     "activity": "Word Study",
+     "label": "tenure",
+     "bytes": 27405
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/03 - Word - encroachment.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/03 - Word - encroachment.jpg",
+     "activity": "Word Study",
+     "label": "encroachment",
+     "bytes": 28057
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/04 - Word - usurpation.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/04 - Word - usurpation.jpg",
+     "activity": "Word Study",
+     "label": "usurpation",
+     "bytes": 28115
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/05 - Word - sentinel.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/05 - Word - sentinel.jpg",
+     "activity": "Word Study",
+     "label": "sentinel",
+     "bytes": 26874
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/06 - Word - precarious.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/06 - Word - precarious.jpg",
+     "activity": "Word Study",
+     "label": "precarious",
+     "bytes": 28059
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/07 - Word - bulwark.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/07 - Word - bulwark.jpg",
+     "activity": "Word Study",
+     "label": "bulwark",
+     "bytes": 27541
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/08 - Word - fortitude.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/08 - Word - fortitude.jpg",
+     "activity": "Word Study",
+     "label": "fortitude",
+     "bytes": 27793
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/09 - Word - ex post facto.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/09 - Word - ex post facto.jpg",
+     "activity": "Word Study",
+     "label": "ex post facto",
+     "bytes": 30532
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/10 - Word - insidious.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/10 - Word - insidious.jpg",
+     "activity": "Word Study",
+     "label": "insidious",
+     "bytes": 28674
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-liberty-or-death.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Liberty or Death",
+   "folder": "Week 2/Lesson 4 - Liberty or",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Liberty or/Lesson 4 - all cards.pdf",
+    "bytes": 449840
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Pictures/01 - Patrick.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Pictures/01 - Patrick.jpg",
+     "activity": "Pictures",
+     "label": "Patrick Henry, engraving, artist unknown",
+     "bytes": 125105
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Pictures/02 - A print of.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Pictures/02 - A print of.jpg",
+     "activity": "Pictures",
+     "label": "Currier & Ives, lithograph of Patrick Henry’s speech of 1775, about 1876",
+     "bytes": 333047
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/01 - Sign - The door.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/01 - Sign - The door.jpg",
+     "activity": "Richmond, March 1775",
+     "label": "The door",
+     "bytes": 19782
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/02 - Sign - The pews.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/02 - Sign - The pews.jpg",
+     "activity": "Richmond, March 1775",
+     "label": "The pews",
+     "bytes": 20366
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/03 - Sign - The speaker'.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/03 - Sign - The speaker'.jpg",
+     "activity": "Richmond, March 1775",
+     "label": "The speaker’s place on the floor",
+     "bytes": 20573
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/04 - Sign - The window.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/04 - Sign - The window.jpg",
+     "activity": "Richmond, March 1775",
+     "label": "The window",
+     "bytes": 20335
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/05 - Passage - Door.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/05 - Passage - Door.jpg",
+     "activity": "Richmond, March 1775",
+     "label": null,
+     "bytes": 23141
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/06 - Passage - Pews.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/06 - Passage - Pews.jpg",
+     "activity": "Richmond, March 1775",
+     "label": null,
+     "bytes": 23412
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/07 - Passage - Floor.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/07 - Passage - Floor.jpg",
+     "activity": "Richmond, March 1775",
+     "label": null,
+     "bytes": 25236
+    },
+    {
+     "path": "Week 2/Lesson 4 - Liberty or/Walk/08 - Passage - Window.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Liberty or/Walk/08 - Passage - Window.jpg",
+     "activity": "Richmond, March 1775",
+     "label": null,
+     "bytes": 21728
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-trust-thyself.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Trust Thyself",
+   "folder": "Week 3/Lesson 1 - Trust Thyself",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Trust Thyself/Lesson 1 - all cards.pdf",
+    "bytes": 323963
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Pictures/01 - Josiah.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Pictures/01 - Josiah.jpg",
+     "activity": "Pictures",
+     "label": "Josiah Johnson Hawes, Ralph Waldo Emerson, c. 1875, after a daguerreotype of c. 1856",
+     "bytes": 77367
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Pictures/02 - An engraving.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Pictures/02 - An engraving.jpg",
+     "activity": "Pictures",
+     "label": "The Home of Ralph Waldo Emerson, Concord, Mass",
+     "bytes": 254576
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/01 - Sign - Belonging co.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/01 - Sign - Belonging co.jpg",
+     "activity": "Picture to Claim",
+     "label": "Belonging costs a member something",
+     "bytes": 18840
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/02 - Sign - Watch your o.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/02 - Sign - Watch your o.jpg",
+     "activity": "Picture to Claim",
+     "label": "Watch your own thoughts closely",
+     "bytes": 19395
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/03 - Sign - Each person.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/03 - Sign - Each person.jpg",
+     "activity": "Picture to Claim",
+     "label": "Each person can report something no one else can",
+     "bytes": 18501
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/04 - Sign - Self-trust a.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/04 - Sign - Self-trust a.jpg",
+     "activity": "Picture to Claim",
+     "label": "Self-trust answers inside everyone",
+     "bytes": 20880
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/05 - Sign - Worry about.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/05 - Sign - Worry about.jpg",
+     "activity": "Picture to Claim",
+     "label": "Worry about being watched traps a person",
+     "bytes": 20513
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/06 - Sign - Only your ow.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/06 - Sign - Only your ow.jpg",
+     "activity": "Picture to Claim",
+     "label": "Only your own work pays you",
+     "bytes": 19570
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/07 - Moment 1 - every hea.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/07 - Moment 1 - every hea.jpg",
+     "activity": "Picture to Claim",
+     "label": "“every heart vibrates to that iron string”",
+     "bytes": 21201
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/08 - Moment 2 - no kernel.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/08 - Moment 2 - no kernel.jpg",
+     "activity": "Picture to Claim",
+     "label": "“no kernel of nourishing corn can come to him but through his toil bestowed on that plot of ground which is given to him to till”",
+     "bytes": 22736
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/09 - Moment 3 - that glea.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/09 - Moment 3 - that glea.jpg",
+     "activity": "Picture to Claim",
+     "label": "“that gleam of light which flashes across his mind from within”",
+     "bytes": 21053
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/10 - Moment 4 - the man i.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/10 - Moment 4 - the man i.jpg",
+     "activity": "Picture to Claim",
+     "label": "“the man is as it were clapped into jail by his consciousness”",
+     "bytes": 23019
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/11 - Moment 5 - Society i.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/11 - Moment 5 - Society i.jpg",
+     "activity": "Picture to Claim",
+     "label": "“Society is a joint-stock company”",
+     "bytes": 21624
+    },
+    {
+     "path": "Week 3/Lesson 1 - Trust Thyself/Picture to Claim/12 - Moment 6 - The eye w.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Trust Thyself/Picture to Claim/12 - Moment 6 - The eye w.jpg",
+     "activity": "Picture to Claim",
+     "label": "“The eye was placed where one ray should fall, that it might testify of that particular ray.”",
+     "bytes": 22262
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-nonconformist.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Nonconformist",
+   "folder": "Week 3/Lesson 2 - The",
+   "combined": {
+    "path": "Week 3/Lesson 2 - The/Lesson 2 - all cards.pdf",
+    "bytes": 107636
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - The/Pictures/01 - Stephen.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Pictures/01 - Stephen.jpg",
+     "activity": "Pictures",
+     "label": "Stephen Alonso Schoff after Samuel Worcester Rowse, Ralph Waldo Emerson, 1878",
+     "bytes": 89560
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/01 - Sign - Other people.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/01 - Sign - Other people.jpg",
+     "activity": "Which Pressure?",
+     "label": "Other people",
+     "bytes": 19104
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/02 - Sign - Your own pas.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/02 - Sign - Your own pas.jpg",
+     "activity": "Which Pressure?",
+     "label": "Your own past",
+     "bytes": 20125
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/03 - Moment 1 - I am asha.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/03 - Moment 1 - I am asha.jpg",
+     "activity": "Which Pressure?",
+     "label": "“I am ashamed to think how easily we capitulate to badges and names”",
+     "bytes": 23015
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/04 - Moment 2 - Suppose y.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/04 - Moment 2 - Suppose y.jpg",
+     "activity": "Which Pressure?",
+     "label": "“Suppose you should contradict yourself; what then?”",
+     "bytes": 22741
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/05 - Moment 3 - the great.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/05 - Moment 3 - the great.jpg",
+     "activity": "Which Pressure?",
+     "label": "“the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude”",
+     "bytes": 21947
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/06 - Moment 4 - With.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/06 - Moment 4 - With.jpg",
+     "activity": "Which Pressure?",
+     "label": "“With consistency a great soul has simply nothing to do.”",
+     "bytes": 22042
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/07 - Moment 5 - most men.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/07 - Moment 5 - most men.jpg",
+     "activity": "Which Pressure?",
+     "label": "“most men have bound their eyes with one or another handkerchief”",
+     "bytes": 22868
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Which Pressure/08 - Moment 6 - Speak wha.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Which Pressure/08 - Moment 6 - Speak wha.jpg",
+     "activity": "Which Pressure?",
+     "label": "“Speak what you think now in hard words”",
+     "bytes": 22276
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/01 - Sign - Stands alone.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/01 - Sign - Stands alone.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "Stands alone",
+     "bytes": 18488
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/02 - Sign - Needs its ne.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/02 - Sign - Needs its ne.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "Needs its neighbors",
+     "bytes": 18846
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/03 - Moment 1 - To be gre.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/03 - Moment 1 - To be gre.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“To be great is to be misunderstood.”",
+     "bytes": 21503
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/04 - Moment 2 - One tende.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/04 - Moment 2 - One tende.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“One tendency unites them all.”",
+     "bytes": 21377
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/05 - Moment 3 - Nothing i.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/05 - Moment 3 - Nothing i.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“Nothing is at last sacred but the integrity of your own mind.”",
+     "bytes": 22244
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/06 - Moment 4 - He is a.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/06 - Moment 4 - He is a.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“He is a retained attorney, and these airs of the bench are the emptiest affectation.”",
+     "bytes": 22335
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/07 - Moment 5 - Your.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/07 - Moment 5 - Your.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“Your goodness must have some edge to it”",
+     "bytes": 22045
+    },
+    {
+     "path": "Week 3/Lesson 2 - The/Does It Stand Alon/08 - Moment 6 - That is i.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The/Does It Stand Alon/08 - Moment 6 - That is i.jpg",
+     "activity": "Does It Stand Alone?",
+     "label": "“That is it which throws thunder into Chatham’s voice”",
+     "bytes": 21880
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 104310
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Pictures/01 - Allen Rowell.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Pictures/01 - Allen Rowell.jpg",
+     "activity": "Pictures",
+     "label": "Allen & Rowell Studio, Ralph Waldo Emerson, c. 1875",
+     "bytes": 81730
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/01 - Word - Ne te qusiveris extra.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/01 - Word - Ne te qusiveris extra.jpg",
+     "activity": "Word Study",
+     "label": "Ne te quæsiveris extra",
+     "bytes": 29239
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/02 - Word - clat.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/02 - Word - clat.jpg",
+     "activity": "Word Study",
+     "label": "éclat",
+     "bytes": 26850
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/03 - Word - admonition.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/03 - Word - admonition.jpg",
+     "activity": "Word Study",
+     "label": "admonition",
+     "bytes": 27824
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/04 - Word - nonchalance.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/04 - Word - nonchalance.jpg",
+     "activity": "Word Study",
+     "label": "nonchalance",
+     "bytes": 25645
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/05 - Word - nonconformist.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/05 - Word - nonconformist.jpg",
+     "activity": "Word Study",
+     "label": "nonconformist",
+     "bytes": 27739
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/06 - Word - integrity.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/06 - Word - integrity.jpg",
+     "activity": "Word Study",
+     "label": "integrity",
+     "bytes": 28051
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/07 - Word - aversion.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/07 - Word - aversion.jpg",
+     "activity": "Word Study",
+     "label": "aversion",
+     "bytes": 27658
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/08 - Word - capitulate.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/08 - Word - capitulate.jpg",
+     "activity": "Word Study",
+     "label": "capitulate",
+     "bytes": 26826
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/09 - Word - magnanimity.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/09 - Word - magnanimity.jpg",
+     "activity": "Word Study",
+     "label": "magnanimity",
+     "bytes": 27665
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/10 - Word - sycophantic.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/10 - Word - sycophantic.jpg",
+     "activity": "Word Study",
+     "label": "sycophantic",
+     "bytes": 28772
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-virtue-or-danger.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Virtue or Danger?",
+   "folder": "Week 3/Lesson 4 - Virtue or",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Virtue or/Lesson 4 - all cards.pdf",
+    "bytes": 95179
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Pictures/01 - Daniel.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Pictures/01 - Daniel.jpg",
+     "activity": "Pictures",
+     "label": "Daniel Chester French, Ralph Waldo Emerson, 1879, cast 1901",
+     "bytes": 75229
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/01 - Sign - The writing.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/01 - Sign - The writing.jpg",
+     "activity": "Concord, 1841",
+     "label": "The writing table",
+     "bytes": 19137
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/02 - Sign - The bookshel.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/02 - Sign - The bookshel.jpg",
+     "activity": "Concord, 1841",
+     "label": "The bookshelves",
+     "bytes": 18744
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/03 - Sign - The front do.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/03 - Sign - The front do.jpg",
+     "activity": "Concord, 1841",
+     "label": "The front door",
+     "bytes": 18926
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/04 - Sign - The road out.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/04 - Sign - The road out.jpg",
+     "activity": "Concord, 1841",
+     "label": "The road out of the village",
+     "bytes": 19636
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/05 - Passage - Table.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/05 - Passage - Table.jpg",
+     "activity": "Concord, 1841",
+     "label": null,
+     "bytes": 23051
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/06 - Passage - Shelves.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/06 - Passage - Shelves.jpg",
+     "activity": "Concord, 1841",
+     "label": null,
+     "bytes": 30173
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/07 - Passage - Door.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/07 - Passage - Door.jpg",
+     "activity": "Concord, 1841",
+     "label": null,
+     "bytes": 22741
+    },
+    {
+     "path": "Week 3/Lesson 4 - Virtue or/Walk/08 - Passage - Road.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Virtue or/Walk/08 - Passage - Road.jpg",
+     "activity": "Concord, 1841",
+     "label": null,
+     "bytes": 23932
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-aboriginal-self.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Aboriginal Self",
+   "folder": "Week 4/Lesson 1 - The Aboriginal",
+   "combined": {
+    "path": "Week 4/Lesson 1 - The Aboriginal/Lesson 1 - all cards.pdf",
+    "bytes": 89402
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - The Aboriginal/Pictures/01 - L opold.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Aboriginal/Pictures/01 - L opold.jpg",
+     "activity": "Pictures",
+     "label": "Léopold Grozelier, Ralph Waldo Emerson, 1859",
+     "bytes": 81768
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/01 - Moment 1 - he dares.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/01 - Moment 1 - he dares.jpg",
+     "activity": "Source, Obstacle, Change",
+     "label": "“he dares not say ‘I think,’ ‘I am,’ but quotes some saint or sage”",
+     "bytes": 22373
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/02 - Moment 2 - a revolut.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/02 - Moment 2 - a revolut.jpg",
+     "activity": "Source, Obstacle, Change",
+     "label": "“a revolution in all the offices and relations of men”",
+     "bytes": 21354
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/03 - Moment 3 - a simple.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/03 - Moment 3 - a simple.jpg",
+     "activity": "Source, Obstacle, Change",
+     "label": "“a simple purpose may be to him as strong as iron necessity is to others”",
+     "bytes": 21626
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/04 - Moment 4 - we have n.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Aboriginal/Source Obstacle Ch/04 - Moment 4 - we have n.jpg",
+     "activity": "Source, Obstacle, Change",
+     "label": "“we have not chosen, but society has chosen for us”",
+     "bytes": 21968
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-insist-on-yourself.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Insist on Yourself",
+   "folder": "Week 4/Lesson 2 - Insist on",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Insist on/Lesson 2 - all cards.pdf",
+    "bytes": 86623
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Pictures/01 - Portrait of.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Pictures/01 - Portrait of.jpg",
+     "activity": "Pictures",
+     "label": "Portrait of Ralph Waldo Emerson, carte de visite, made between 1830 and 1860",
+     "bytes": 75823
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/01 - Moment 1 - My giant.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/01 - Moment 1 - My giant.jpg",
+     "activity": "Which Case?",
+     "label": "“My giant goes with me wherever I go.”",
+     "bytes": 22164
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/02 - Moment 2 - prayer as.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/02 - Moment 2 - prayer as.jpg",
+     "activity": "Which Case?",
+     "label": "“prayer as a means to effect a private end is meanness and theft”",
+     "bytes": 22066
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/03 - Moment 3 - For every.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/03 - Moment 3 - For every.jpg",
+     "activity": "Which Case?",
+     "label": "“For every thing that is given something is taken.”",
+     "bytes": 21304
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/04 - Moment 4 - Where is.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/04 - Moment 4 - Where is.jpg",
+     "activity": "Which Case?",
+     "label": "“Where is the master who could have taught Shakspeare?”",
+     "bytes": 22781
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/05 - Moment 5 - Disconten.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/05 - Moment 5 - Disconten.jpg",
+     "activity": "Which Case?",
+     "label": "“Discontent is the want of self-reliance: it is infirmity of will.”",
+     "bytes": 22323
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/06 - Moment 6 - The.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/06 - Moment 6 - The.jpg",
+     "activity": "Which Case?",
+     "label": "“The civilized man has built a coach, but has lost the use of his feet.”",
+     "bytes": 22557
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/07 - Moment 7 - what is.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/07 - Moment 7 - what is.jpg",
+     "activity": "Which Case?",
+     "label": "“what is imitation but the travelling of the mind?”",
+     "bytes": 22920
+    },
+    {
+     "path": "Week 4/Lesson 2 - Insist on/Which Case/08 - Moment 8 - the wise.pdf",
+     "thumb": "th/Week 4/Lesson 2 - Insist on/Which Case/08 - Moment 8 - the wise.jpg",
+     "activity": "Which Case?",
+     "label": "“the wise man stays at home”",
+     "bytes": 21446
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 84613
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Pictures/01 - S A Schoff.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Pictures/01 - S A Schoff.jpg",
+     "activity": "Pictures",
+     "label": "S. A. Schoff, Ralph Waldo Emerson, engraving, about 1878",
+     "bytes": 63905
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/01 - Word - aboriginal.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/01 - Word - aboriginal.jpg",
+     "activity": "Word Study",
+     "label": "aboriginal",
+     "bytes": 28649
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/02 - Word - tuition.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/02 - Word - tuition.jpg",
+     "activity": "Word Study",
+     "label": "tuition",
+     "bytes": 25906
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/03 - Word - timorous.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/03 - Word - timorous.jpg",
+     "activity": "Word Study",
+     "label": "timorous",
+     "bytes": 28760
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/04 - Word - insolvent.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/04 - Word - insolvent.jpg",
+     "activity": "Word Study",
+     "label": "insolvent",
+     "bytes": 28535
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/05 - Word - antinomianism.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/05 - Word - antinomianism.jpg",
+     "activity": "Word Study",
+     "label": "antinomianism",
+     "bytes": 29618
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/06 - Word - soliloquy.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/06 - Word - soliloquy.jpg",
+     "activity": "Word Study",
+     "label": "soliloquy",
+     "bytes": 28445
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/07 - Word - amelioration.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/07 - Word - amelioration.jpg",
+     "activity": "Word Study",
+     "label": "amelioration",
+     "bytes": 26018
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/08 - Word - extemporaneous.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/08 - Word - extemporaneous.jpg",
+     "activity": "Word Study",
+     "label": "extemporaneous",
+     "bytes": 28830
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/09 - Word - churlish.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/09 - Word - churlish.jpg",
+     "activity": "Word Study",
+     "label": "churlish",
+     "bytes": 29234
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/10 - Word - bivouac.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/10 - Word - bivouac.jpg",
+     "activity": "Word Study",
+     "label": "bivouac",
+     "bytes": 27734
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-madison-meets-emerson.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Madison Meets Emerson",
+   "folder": "Week 4/Lesson 4 - Madison Meets",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Madison Meets/Lesson 4 - all cards.pdf",
+    "bytes": 86407
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Madison Meets/Pictures/01 - James.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Madison Meets/Pictures/01 - James.jpg",
+     "activity": "Pictures",
+     "label": "James Madison, 1809, National Portrait Gallery, Smithsonian Institution; Léopold Grozelier, Ralph Waldo Emerson, 1859, Library of Congress",
+     "bytes": 86407
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-written-by-himself.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Written by Himself",
+   "folder": "Week 5/Lesson 1 - Written by",
+   "combined": {
+    "path": "Week 5/Lesson 1 - Written by/Lesson 1 - all cards.pdf",
+    "bytes": 348325
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - Written by/Pictures/01 - Frontispiece.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/Pictures/01 - Frontispiece.jpg",
+     "activity": "Pictures",
+     "label": "Frontispiece of the Narrative, 1845",
+     "bytes": 71365
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/Pictures/02 - A lithograph.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/Pictures/02 - A lithograph.jpg",
+     "activity": "Pictures",
+     "label": "Leopold Grozelier, William Lloyd Garrison, lithograph, 1854",
+     "bytes": 276522
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/01 - Sign - How I know h.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/01 - Sign - How I know h.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "How I know him",
+     "bytes": 20306
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/02 - Sign - What kind of.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/02 - Sign - What kind of.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "What kind of man he is",
+     "bytes": 20702
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/03 - Sign - Answering do.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/03 - Sign - Answering do.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "Answering doubt and prejudice",
+     "bytes": 22287
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/04 - Sign - What you, re.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/04 - Sign - What you, re.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "What you, reader, must do",
+     "bytes": 21394
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/05 - Moment 1 - Let the.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/05 - Moment 1 - Let the.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“Let the calumniators of the colored race despise themselves for their baseness and illiberality of spirit”",
+     "bytes": 22233
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/06 - Moment 2 - at which.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/06 - Moment 2 - at which.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“at which it was my happiness to become acquainted with”",
+     "bytes": 22972
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/07 - Moment 3 - PATRICK.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/07 - Moment 3 - PATRICK.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“PATRICK HENRY, of revolutionary fame, never made a speech more eloquent in the cause of liberty”",
+     "bytes": 24133
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/08 - Moment 4 - what are.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/08 - Moment 4 - what are.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“what are you prepared to do and dare in their behalf?”",
+     "bytes": 22920
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/09 - Moment 5 - I shall.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/09 - Moment 5 - I shall.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“I shall never forget his first speech at the convention”",
+     "bytes": 20970
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/10 - Moment 6 - sustained.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/10 - Moment 6 - sustained.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“sustained by a cloud of witnesses, whose veracity is unimpeachable”",
+     "bytes": 22973
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/What Is the Prefac/11 - Moment 7 - in natura.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/What Is the Prefac/11 - Moment 7 - in natura.jpg",
+     "activity": "What Is the Preface Doing?",
+     "label": "“in natural eloquence a prodigy”",
+     "bytes": 21910
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/01 - Sign - Age.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/01 - Sign - Age.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "Age",
+     "bytes": 19244
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/02 - Sign - A mother's c.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/02 - Sign - A mother's c.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "A mother’s care",
+     "bytes": 19681
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/03 - Sign - Father.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/03 - Sign - Father.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "Father",
+     "bytes": 19733
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/04 - Sign - Leave to ask.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/04 - Sign - Leave to ask.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "Leave to ask",
+     "bytes": 19807
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/05 - Moment 1 - I have no.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/05 - Moment 1 - I have no.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "“I have no accurate knowledge of my age, never having seen any authentic record containing it.”",
+     "bytes": 21911
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/06 - Moment 2 - the means.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/06 - Moment 2 - the means.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "“the means of knowing was withheld from me”",
+     "bytes": 21199
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/07 - Moment 3 - My mother.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/07 - Moment 3 - My mother.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "“My mother and I were separated when I was but an infant”",
+     "bytes": 22334
+    },
+    {
+     "path": "Week 5/Lesson 1 - Written by/The Record He Was/08 - Moment 4 - I was not.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Written by/The Record He Was/08 - Moment 4 - I was not.jpg",
+     "activity": "The Record He Was Never Given",
+     "label": "“I was not allowed to make any inquiries of my master concerning it.”",
+     "bytes": 22028
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-great-house-farm.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Great House Farm",
+   "folder": "Week 5/Lesson 2 - The Great",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Great/Lesson 2 - all cards.pdf",
+    "bytes": 281731
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Great/Pictures/01 - Frontispiece.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Pictures/01 - Frontispiece.jpg",
+     "activity": "Pictures",
+     "label": "Frontispiece of the Narrative, 1845",
+     "bytes": 69794
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Pictures/02 - A.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Pictures/02 - A.jpg",
+     "activity": "Pictures",
+     "label": "Jack E. Boucher, Wye House, south front, 1963",
+     "bytes": 223864
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/01 - Sign - Recorded fac.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/01 - Sign - Recorded fac.jpg",
+     "activity": "Record or Meaning?",
+     "label": "Recorded fact",
+     "bytes": 19835
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/02 - Sign - What it mean.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/02 - Sign - What it mean.jpg",
+     "activity": "Record or Meaning?",
+     "label": "What it means",
+     "bytes": 19164
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/03 - Moment 1 - Slaves si.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/03 - Moment 1 - Slaves si.jpg",
+     "activity": "Record or Meaning?",
+     "label": "“Slaves sing most when they are most unhappy.”",
+     "bytes": 21817
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/04 - Moment 2 - eight pou.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/04 - Moment 2 - eight pou.jpg",
+     "activity": "Record or Meaning?",
+     "label": "“eight pounds of pork, or its equivalent in fish, and one bushel of corn meal”",
+     "bytes": 21689
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/05 - Moment 3 - Mr Hopkin.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/05 - Moment 3 - Mr Hopkin.jpg",
+     "activity": "Record or Meaning?",
+     "label": "“Mr. Hopkins was succeeded by Mr. Austin Gore”",
+     "bytes": 22518
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/06 - Moment 4 - the mere.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/06 - Moment 4 - the mere.jpg",
+     "activity": "Record or Meaning?",
+     "label": "“the mere hearing of those songs would do more to impress some minds with the horrible character of slavery”",
+     "bytes": 22442
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Great/Record or Meaning/07 - Moment 5 - He was sa.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Great/Record or Meaning/07 - Moment 5 - He was sa.jpg",
+     "activity": "Record or Meaning?",
+     "label": "“He was said to own a thousand slaves”",
+     "bytes": 21121
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 96222
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Pictures/01 - Frontispiece.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Pictures/01 - Frontispiece.jpg",
+     "activity": "Pictures",
+     "label": "Frontispiece of the Narrative, 1845 (detail)",
+     "bytes": 75774
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/01 - Word - chattel.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/01 - Word - chattel.jpg",
+     "activity": "Word Study",
+     "label": "chattel",
+     "bytes": 27898
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/02 - Word - prodigy.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/02 - Word - prodigy.jpg",
+     "activity": "Word Study",
+     "label": "prodigy",
+     "bytes": 27438
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/03 - Word - calumniator.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/03 - Word - calumniator.jpg",
+     "activity": "Word Study",
+     "label": "calumniator",
+     "bytes": 27253
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/04 - Word - veracity.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/04 - Word - veracity.jpg",
+     "activity": "Word Study",
+     "label": "veracity",
+     "bytes": 27215
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/05 - Word - impertinent.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/05 - Word - impertinent.jpg",
+     "activity": "Word Study",
+     "label": "impertinent",
+     "bytes": 29379
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/06 - Word - reverberate.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/06 - Word - reverberate.jpg",
+     "activity": "Word Study",
+     "label": "reverberate",
+     "bytes": 27233
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/07 - Word - rapturous.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/07 - Word - rapturous.jpg",
+     "activity": "Word Study",
+     "label": "rapturous",
+     "bytes": 30117
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/08 - Word - jargon.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/08 - Word - jargon.jpg",
+     "activity": "Word Study",
+     "label": "jargon",
+     "bytes": 27589
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/09 - Word - maxim.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/09 - Word - maxim.jpg",
+     "activity": "Word Study",
+     "label": "maxim",
+     "bytes": 26795
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/10 - Word - execrate.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/10 - Word - execrate.jpg",
+     "activity": "Word Study",
+     "label": "execrate",
+     "bytes": 27674
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-when-the-lions-write-history.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "When the Lions Write History",
+   "folder": "Week 5/Lesson 4 - When the Lions",
+   "combined": {
+    "path": "Week 5/Lesson 4 - When the Lions/Lesson 4 - all cards.pdf",
+    "bytes": 309260
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - When the Lions/Pictures/01 - Frontispiece.pdf",
+     "thumb": "th/Week 5/Lesson 4 - When the Lions/Pictures/01 - Frontispiece.jpg",
+     "activity": "Pictures",
+     "label": "Frontispiece of the Narrative, 1845 (detail)",
+     "bytes": 68617
+    },
+    {
+     "path": "Week 5/Lesson 4 - When the Lions/Pictures/02 - A.pdf",
+     "thumb": "th/Week 5/Lesson 4 - When the Lions/Pictures/02 - A.jpg",
+     "activity": "Pictures",
+     "label": "Southworth & Hawes, Wendell Phillips, daguerreotype, about 1850",
+     "bytes": 261366
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-pathway.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Pathway from Slavery to Freedom",
+   "folder": "Week 6/Lesson 1 - The Pathway",
+   "combined": {
+    "path": "Week 6/Lesson 1 - The Pathway/Lesson 1 - all cards.pdf",
+    "bytes": 515741
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/Pictures/01 - Baltimore.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/Pictures/01 - Baltimore.jpg",
+     "activity": "Pictures",
+     "label": "Baltimore, published by N. Hickman, 1837",
+     "bytes": 232776
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/Pictures/02 - Four hewn.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/Pictures/02 - Four hewn.jpg",
+     "activity": "Pictures",
+     "label": "AI-generated illustration",
+     "bytes": 205346
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/Pictures/03 - A print of.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/Pictures/03 - A print of.jpg",
+     "activity": "Pictures",
+     "label": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847",
+     "bytes": 102058
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/01 - Sign - The street.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/01 - Sign - The street.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "The street",
+     "bytes": 18440
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/02 - Sign - A book.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/02 - Sign - A book.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "A book",
+     "bytes": 18587
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/03 - Sign - The ship-yar.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/03 - Sign - The ship-yar.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "The ship-yard",
+     "bytes": 19548
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/04 - Sign - The copy-boo.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/04 - Sign - The copy-boo.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "The copy-book",
+     "bytes": 19523
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/05 - Moment 1 - As many o.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/05 - Moment 1 - As many o.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "“As many of these as I could, I converted into teachers.”",
+     "bytes": 21554
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/06 - Moment 2 - They gave.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/06 - Moment 2 - They gave.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "“They gave tongue to interesting thoughts of my own soul”",
+     "bytes": 21704
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/07 - Moment 3 - by going.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/07 - Moment 3 - by going.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "“by going one part of my errand quickly, I found time to get a lesson before my return”",
+     "bytes": 22382
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/How He Learns With/08 - Moment 4 - The dialo.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/How He Learns With/08 - Moment 4 - The dialo.jpg",
+     "activity": "How He Learns With No Teacher",
+     "label": "“The dialogue represented the conversation which took place between them”",
+     "bytes": 21876
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/01 - Sign - What it gave.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/01 - Sign - What it gave.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "What it gave",
+     "bytes": 19904
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/02 - Sign - What it cost.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/02 - Sign - What it cost.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "What it cost",
+     "bytes": 19564
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/03 - Moment 1 - The readi.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/03 - Moment 1 - The readi.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“The reading of these documents enabled me to utter my thoughts”",
+     "bytes": 21168
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/04 - Moment 2 - It had gi.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/04 - Moment 2 - It had gi.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“It had given me a view of my wretched condition, without the remedy.”",
+     "bytes": 22077
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/05 - Moment 3 - a bold.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/05 - Moment 3 - a bold.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“a bold denunciation of slavery, and a powerful vindication of human rights”",
+     "bytes": 22311
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/06 - Moment 4 - It opened.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/06 - Moment 4 - It opened.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“It opened my eyes to the horrible pit, but to no ladder upon which to get out.”",
+     "bytes": 22244
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/07 - Moment 5 - the power.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/07 - Moment 5 - the power.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“the power of truth over the conscience of even a slaveholder”",
+     "bytes": 21966
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Pathway/What Reading Gave/08 - Moment 6 - It was th.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Pathway/What Reading Gave/08 - Moment 6 - It was th.jpg",
+     "activity": "What Reading Gave, What It Cost",
+     "label": "“It was this everlasting thinking of my condition that tormented me.”",
+     "bytes": 21828
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-valuation.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Valuation",
+   "folder": "Week 6/Lesson 2 - Valuation",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Valuation/Lesson 2 - all cards.pdf",
+    "bytes": 79055
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Valuation/Pictures/01 - Unidentified.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/Pictures/01 - Unidentified.jpg",
+     "activity": "Pictures",
+     "label": "Unidentified artist, Frederick Douglass, about 1850",
+     "bytes": 69107
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/01 - Sign - What she gav.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/01 - Sign - What she gav.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "What she gave",
+     "bytes": 19019
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/02 - Sign - What she was.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/02 - Sign - What she was.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "What she was given",
+     "bytes": 19494
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/03 - Moment 1 - She had.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/03 - Moment 1 - She had.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“She had served my old master faithfully from youth to old age.”",
+     "bytes": 21937
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/04 - Moment 2 - She was.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/04 - Moment 2 - She was.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“She was nevertheless left a slave”",
+     "bytes": 21481
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/05 - Moment 3 - She had.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/05 - Moment 3 - She had.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“She had rocked him in infancy, attended him in childhood, served him through life”",
+     "bytes": 21767
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/06 - Moment 4 - built her.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/06 - Moment 4 - built her.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“built her a little hut, put up a little mud-chimney”",
+     "bytes": 21824
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/07 - Moment 5 - at his de.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/07 - Moment 5 - at his de.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“at his death wiped from his icy brow the cold death-sweat, and closed his eyes forever”",
+     "bytes": 23025
+    },
+    {
+     "path": "Week 6/Lesson 2 - Valuation/What She Gave What/08 - Moment 6 - without.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Valuation/What She Gave What/08 - Moment 6 - without.jpg",
+     "activity": "What She Gave, What She Was Given",
+     "label": "“without being gratified with the small privilege of a single word, as to their or her own destiny”",
+     "bytes": 22563
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 6/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 6/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 109646
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Pictures/01 - Frederick.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Pictures/01 - Frederick.jpg",
+     "activity": "Pictures",
+     "label": "Frederick Douglass, engraved portrait, 1845",
+     "bytes": 83512
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/01 - Word - servility.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/01 - Word - servility.jpg",
+     "activity": "Word Study",
+     "label": "servility",
+     "bytes": 27551
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/02 - Word - infernal.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/02 - Word - infernal.jpg",
+     "activity": "Word Study",
+     "label": "infernal",
+     "bytes": 27466
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/03 - Word - stratagem.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/03 - Word - stratagem.jpg",
+     "activity": "Word Study",
+     "label": "stratagem",
+     "bytes": 26849
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/04 - Word - emancipation.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/04 - Word - emancipation.jpg",
+     "activity": "Word Study",
+     "label": "emancipation",
+     "bytes": 26790
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/05 - Word - vindication.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/05 - Word - vindication.jpg",
+     "activity": "Word Study",
+     "label": "vindication",
+     "bytes": 26945
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/06 - Word - unabated.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/06 - Word - unabated.jpg",
+     "activity": "Word Study",
+     "label": "unabated",
+     "bytes": 29832
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/07 - Word - detestation.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/07 - Word - detestation.jpg",
+     "activity": "Word Study",
+     "label": "detestation",
+     "bytes": 25540
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/08 - Word - insensible.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/08 - Word - insensible.jpg",
+     "activity": "Word Study",
+     "label": "insensible",
+     "bytes": 29776
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/09 - Word - subsist.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/09 - Word - subsist.jpg",
+     "activity": "Word Study",
+     "label": "subsist",
+     "bytes": 27026
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Words/10 - Word - de facto.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Words/10 - Word - de facto.jpg",
+     "activity": "Word Study",
+     "label": "de facto",
+     "bytes": 29907
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/01 - Sign - Primary.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/01 - Sign - Primary.jpg",
+     "activity": "Primary and Secondary",
+     "label": "Primary",
+     "bytes": 19441
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/02 - Sign - Secondary.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/02 - Sign - Secondary.jpg",
+     "activity": "Primary and Secondary",
+     "label": "Secondary",
+     "bytes": 19824
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/03 - Moment 1 - Douglass'.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/03 - Moment 1 - Douglass'.jpg",
+     "activity": "Primary and Secondary",
+     "label": "Douglass’s Narrative, 1845",
+     "bytes": 20178
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/04 - Moment 2 - A Park.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/04 - Moment 2 - A Park.jpg",
+     "activity": "Primary and Secondary",
+     "label": "A Park Service web page about him",
+     "bytes": 20720
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/05 - Moment 3 - A photogr.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/05 - Moment 3 - A photogr.jpg",
+     "activity": "Primary and Secondary",
+     "label": "A photograph of him made about 1850",
+     "bytes": 20855
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's/Primary and Second/06 - Moment 4 - A biograp.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's/Primary and Second/06 - Moment 4 - A biograp.jpg",
+     "activity": "Primary and Secondary",
+     "label": "A biography published this year",
+     "bytes": 19737
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-most-dangerous-skill.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Most Dangerous Skill",
+   "folder": "Week 6/Lesson 4 - The Most",
+   "combined": {
+    "path": "Week 6/Lesson 4 - The Most/Lesson 4 - all cards.pdf",
+    "bytes": 208158
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - The Most/Pictures/01 - E Whitefield.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Pictures/01 - E Whitefield.jpg",
+     "activity": "Pictures",
+     "label": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847",
+     "bytes": 194110
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/01 - Sign - The front ro.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/01 - Sign - The front ro.jpg",
+     "activity": "Baltimore",
+     "label": "The front room",
+     "bytes": 18494
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/02 - Sign - The street.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/02 - Sign - The street.jpg",
+     "activity": "Baltimore",
+     "label": "The street",
+     "bytes": 18195
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/03 - Sign - Near the shi.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/03 - Sign - Near the shi.jpg",
+     "activity": "Baltimore",
+     "label": "Near the ship-yard",
+     "bytes": 19799
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/04 - Sign - By the fence.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/04 - Sign - By the fence.jpg",
+     "activity": "Baltimore",
+     "label": "By the fence",
+     "bytes": 18909
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/05 - Passage - Room.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/05 - Passage - Room.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 22112
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/06 - Passage - Room.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/06 - Passage - Room.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 23130
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/07 - Passage - Room.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/07 - Passage - Room.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 22552
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/08 - Passage - Street.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/08 - Passage - Street.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 22122
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/09 - Passage - Yard.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/09 - Passage - Yard.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 23151
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/10 - Passage - Yard.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/10 - Passage - Yard.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 23081
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/11 - Passage - Fence.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/11 - Passage - Fence.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 22098
+    },
+    {
+     "path": "Week 6/Lesson 4 - The Most/Walk/12 - Passage - Fence.pdf",
+     "thumb": "th/Week 6/Lesson 4 - The Most/Walk/12 - Passage - Fence.jpg",
+     "activity": "Baltimore",
+     "label": null,
+     "bytes": 22283
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-how-a-slave-was-made-a-man.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "How a Slave Was Made a Man",
+   "folder": "Week 7/Lesson 1 - How a Slave",
+   "combined": {
+    "path": "Week 7/Lesson 1 - How a Slave/Lesson 1 - all cards.pdf",
+    "bytes": 83351
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - How a Slave/Pictures/01 - Samuel J.pdf",
+     "thumb": "th/Week 7/Lesson 1 - How a Slave/Pictures/01 - Samuel J.jpg",
+     "activity": "Pictures",
+     "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+     "bytes": 83351
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-escape-and-the-orator.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Escape and the Orator",
+   "folder": "Week 7/Lesson 2 - The Escape and",
+   "combined": {
+    "path": "Week 7/Lesson 2 - The Escape and/Lesson 2 - all cards.pdf",
+    "bytes": 769942
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/Pictures/01 - Samuel J.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/Pictures/01 - Samuel J.jpg",
+     "activity": "Pictures",
+     "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+     "bytes": 83350
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/Pictures/02 - The front.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/Pictures/02 - The front.jpg",
+     "activity": "Pictures",
+     "label": "The Liberator, vol. 1, no. 1, January 1, 1831",
+     "bytes": 698482
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/01 - Sign - Protects his.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/01 - Sign - Protects his.jpg",
+     "activity": "What the Silence Does",
+     "label": "Protects his helpers",
+     "bytes": 19041
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/02 - Sign - Protects the.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/02 - Sign - Protects the.jpg",
+     "activity": "What the Silence Does",
+     "label": "Protects the next to flee",
+     "bytes": 19451
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/03 - Sign - What open te.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/03 - Sign - What open te.jpg",
+     "activity": "What the Silence Does",
+     "label": "What open telling does",
+     "bytes": 19164
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/04 - Sign - What it cost.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/04 - Sign - What it cost.jpg",
+     "activity": "What the Silence Does",
+     "label": "What it costs him",
+     "bytes": 18381
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/05 - Moment 1 - others wo.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/05 - Moment 1 - others wo.jpg",
+     "activity": "What the Silence Does",
+     "label": "“others would thereby be involved in the most embarrassing difficulties”",
+     "bytes": 21825
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/06 - Moment 2 - some dear.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/06 - Moment 2 - some dear.jpg",
+     "activity": "What the Silence Does",
+     "label": "“some dear brother bondman might escape his galling chains”",
+     "bytes": 20769
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Escape and/What the Silence D/07 - Moment 3 - I must.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Escape and/What the Silence D/07 - Moment 3 - I must.jpg",
+     "activity": "What the Silence Does",
+     "label": "“I must deprive myself of this pleasure”",
+     "bytes": 21613
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 7/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 7/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 107161
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Pictures/01 - Samuel J.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Pictures/01 - Samuel J.jpg",
+     "activity": "Pictures",
+     "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+     "bytes": 83350
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/01 - Word - apostrophe.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/01 - Word - apostrophe.jpg",
+     "activity": "Word Study",
+     "label": "apostrophe",
+     "bytes": 27121
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/02 - Word - epoch.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/02 - Word - epoch.jpg",
+     "activity": "Word Study",
+     "label": "epoch",
+     "bytes": 27975
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/03 - Word - languish.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/03 - Word - languish.jpg",
+     "activity": "Word Study",
+     "label": "languish",
+     "bytes": 27495
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/04 - Word - insurrection.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/04 - Word - insurrection.jpg",
+     "activity": "Word Study",
+     "label": "insurrection",
+     "bytes": 27297
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/05 - Word - dissipation.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/05 - Word - dissipation.jpg",
+     "activity": "Word Study",
+     "label": "dissipation",
+     "bytes": 26464
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/06 - Word - erroneous.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/06 - Word - erroneous.jpg",
+     "activity": "Word Study",
+     "label": "erroneous",
+     "bytes": 28051
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/07 - Word - vigilance.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/07 - Word - vigilance.jpg",
+     "activity": "Word Study",
+     "label": "vigilance",
+     "bytes": 26560
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/08 - Word - habiliments.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/08 - Word - habiliments.jpg",
+     "activity": "Word Study",
+     "label": "habiliments",
+     "bytes": 27594
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/09 - Word - votary.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/09 - Word - votary.jpg",
+     "activity": "Word Study",
+     "label": "votary",
+     "bytes": 27994
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Words/10 - Word - caricature.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Words/10 - Word - caricature.jpg",
+     "activity": "Word Study",
+     "label": "caricature",
+     "bytes": 29308
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's/Recitation/01 - Passage - What reading showed.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's/Recitation/01 - Passage - What reading showed.jpg",
+     "activity": "A Passage to Speak From Memory",
+     "label": null,
+     "bytes": 23784
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-in-form-and-in-fact.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "In Form and in Fact",
+   "folder": "Week 7/Lesson 4 - In Form and in",
+   "combined": {
+    "path": "Week 7/Lesson 4 - In Form and in/Lesson 4 - all cards.pdf",
+    "bytes": 67926
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4 - In Form and in/Pictures/01 - Samuel J.pdf",
+     "thumb": "th/Week 7/Lesson 4 - In Form and in/Pictures/01 - Samuel J.jpg",
+     "activity": "Pictures",
+     "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+     "bytes": 67926
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-find-your-argument.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Find Your Argument",
+   "folder": "Week 8/Lesson 1 - Find Your",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Find Your/Lesson 1 - all cards.pdf",
+    "bytes": 70009
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Pictures/01 - John.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Pictures/01 - John.jpg",
+     "activity": "Pictures",
+     "label": "John Trumbull, Alexander Hamilton, 1806",
+     "bytes": 60422
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/01 - Sign - Publius.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/01 - Sign - Publius.jpg",
+     "activity": "Whose Voice?",
+     "label": "Publius",
+     "bytes": 19243
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/02 - Sign - Emerson.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/02 - Sign - Emerson.jpg",
+     "activity": "Whose Voice?",
+     "label": "Emerson",
+     "bytes": 18229
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/03 - Sign - Douglass.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/03 - Sign - Douglass.jpg",
+     "activity": "Whose Voice?",
+     "label": "Douglass",
+     "bytes": 18937
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/04 - Moment 1 - Ambition.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/04 - Moment 1 - Ambition.jpg",
+     "activity": "Whose Voice?",
+     "label": "“Ambition must be made to counteract ambition.”",
+     "bytes": 20386
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/05 - Moment 2 - Whoso wou.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/05 - Moment 2 - Whoso wou.jpg",
+     "activity": "Whose Voice?",
+     "label": "“Whoso would be a man, must be a nonconformist.”",
+     "bytes": 22093
+    },
+    {
+     "path": "Week 8/Lesson 1 - Find Your/Whose Voice/06 - Moment 3 - The silve.pdf",
+     "thumb": "th/Week 8/Lesson 1 - Find Your/Whose Voice/06 - Moment 3 - The silve.jpg",
+     "activity": "Whose Voice?",
+     "label": "“The silver trump of freedom had roused my soul to eternal wakefulness.”",
+     "bytes": 22101
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-draft-it.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Draft It",
+   "folder": "Week 8/Lesson 2 - Draft It",
+   "combined": {
+    "path": "Week 8/Lesson 2 - Draft It/Lesson 2 - all cards.pdf",
+    "bytes": 490940
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - Draft It/Pictures/01 - James.pdf",
+     "thumb": "th/Week 8/Lesson 2 - Draft It/Pictures/01 - James.jpg",
+     "activity": "Pictures",
+     "label": "James Madison, 1809",
+     "bytes": 67739
+    },
+    {
+     "path": "Week 8/Lesson 2 - Draft It/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 8/Lesson 2 - Draft It/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "Broadside headed Fellow-Citizens of Massachusetts! Read and Consider, 1854",
+     "bytes": 443172
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson3-finish-it.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Finish It",
+   "folder": "Week 8/Lesson 3 - Finish It",
+   "combined": {
+    "path": "Week 8/Lesson 3 - Finish It/Lesson 3 - all cards.pdf",
+    "bytes": 198061
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 3 - Finish It/Pictures/01 - James.pdf",
+     "thumb": "th/Week 8/Lesson 3 - Finish It/Pictures/01 - James.jpg",
+     "activity": "Pictures",
+     "label": "James Madison, 1809 (detail)",
+     "bytes": 198061
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-publish-it.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Publish It",
+   "folder": "Week 8/Lesson 4 - Publish It",
+   "combined": {
+    "path": "Week 8/Lesson 4 - Publish It/Lesson 4 - all cards.pdf",
+    "bytes": 371327
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 4 - Publish It/Pictures/01 - Franklin.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/Pictures/01 - Franklin.jpg",
+     "activity": "Pictures",
+     "label": "“Franklin” common press, about 1720",
+     "bytes": 68526
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/Pictures/02 - A printed.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/Pictures/02 - A printed.jpg",
+     "activity": "Pictures",
+     "label": "Broadside headed Presentation and Farewell Meeting!!, 1849",
+     "bytes": 314133
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/01 - Sign - Headline.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/01 - Sign - Headline.jpg",
+     "activity": "What Each Part Is For",
+     "label": "Headline",
+     "bytes": 18955
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/02 - Sign - Byline.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/02 - Sign - Byline.jpg",
+     "activity": "What Each Part Is For",
+     "label": "Byline",
+     "bytes": 19406
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/03 - Sign - Picture and.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/03 - Sign - Picture and.jpg",
+     "activity": "What Each Part Is For",
+     "label": "Picture and credit",
+     "bytes": 19566
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/04 - Sign - Pull quote.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/04 - Sign - Pull quote.jpg",
+     "activity": "What Each Part Is For",
+     "label": "Pull quote",
+     "bytes": 19564
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/05 - Sign - Columns.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/05 - Sign - Columns.jpg",
+     "activity": "What Each Part Is For",
+     "label": "Columns",
+     "bytes": 18976
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/06 - Moment 1 - A reader.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/06 - Moment 1 - A reader.jpg",
+     "activity": "What Each Part Is For",
+     "label": "A reader skimming the page wants one striking sentence.",
+     "bytes": 19845
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/07 - Moment 2 - A busy.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/07 - Moment 2 - A busy.jpg",
+     "activity": "What Each Part Is For",
+     "label": "A busy reader decides in a moment whether to stop.",
+     "bytes": 21058
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/08 - Moment 3 - A reader.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/08 - Moment 3 - A reader.jpg",
+     "activity": "What Each Part Is For",
+     "label": "A reader keeps losing their place on long lines.",
+     "bytes": 19123
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/09 - Moment 4 - A reader.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/09 - Moment 4 - A reader.jpg",
+     "activity": "What Each Part Is For",
+     "label": "A reader wants to see the thing the argument is about.",
+     "bytes": 19966
+    },
+    {
+     "path": "Week 8/Lesson 4 - Publish It/What Each Part Is/10 - Moment 5 - A reader.pdf",
+     "thumb": "th/Week 8/Lesson 4 - Publish It/What Each Part Is/10 - Moment 5 - A reader.jpg",
+     "activity": "What Each Part Is For",
+     "label": "A reader asks who is making this argument.",
+     "bytes": 19624
+    }
+   ]
+  }
+ ]
+}

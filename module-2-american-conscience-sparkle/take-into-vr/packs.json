@@ -1,0 +1,2661 @@
+{
+ "module": "English 3 · The American Conscience",
+ "look": {
+  "accent": "#8A5A12",
+  "paper": "#FBF8F1",
+  "ink": "#1C2A44",
+  "muted": "#46526B"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-to-the-people.html",
+   "title": "To the People of the State of New York",
+   "ftitle": "To the People",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "John Trumbull, Alexander Hamilton, 1806",
+       "credit": "John Trumbull, Alexander Hamilton, 1806. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "An oil portrait of Alexander Hamilton in a dark coat and white neckcloth",
+       "short": "John"
+      },
+      {
+       "type": "picture",
+       "img": "fedtitle",
+       "label": "The Federalist, volume 1, title page",
+       "credit": "The Federalist, volume 1, title page. New-York: J. and A. M’Lean, 1788. Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "The printed title page of The Federalist, volume one, New-York, 1788, with a handwritten note in ink at the top",
+       "short": "The printed"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Whose Work Is This Sentence Doing?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The writer ethos"
+      },
+      {
+       "type": "sign",
+       "label": "The reasoning logos"
+      },
+      {
+       "type": "sign",
+       "label": "The feeling pathos"
+      },
+      {
+       "type": "sign",
+       "label": "The moment kairos"
+      },
+      {
+       "type": "moment",
+       "text": "“I affect not reserves which I do not feel.”",
+       "short": "I affect not",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“you are called upon to deliberate on a new Constitution for the United States of America”",
+       "short": "you are",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the alternative of an adoption of the new Constitution or a dismemberment of the Union”",
+       "short": "the",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the safest course for your liberty, your dignity, and your happiness”",
+       "short": "the safest",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“My arguments will be open to all, and may be judged of by all.”",
+       "short": "My arguments",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the crisis at which we are arrived may with propriety be regarded as the era in which that decision is to be made”",
+       "short": "the crisis",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a wrong election of the part we shall act may, in this view, deserve to be considered as the general misfortune of mankind”",
+       "short": "a wrong",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      },
+      {
+       "type": "moment",
+       "text": "“of those men who have overturned the liberties of republics, the greatest number have begun their career by paying an obsequious court to the people”",
+       "short": "of those men",
+       "cite": "(Hamilton, “Federalist No. 1”)"
+      }
+     ],
+     "folder": "Whose Work Is This"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-violence-of-faction.html",
+   "title": "The Violence of Faction",
+   "ftitle": "The Violence",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "James Madison, 1809",
+       "credit": "James Madison, 1809. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "An oil portrait of James Madison standing beside a table with papers, an inkstand and a globe",
+       "short": "James"
+      },
+      {
+       "type": "picture",
+       "img": "fedcontents",
+       "label": "The Federalist, volume 1, contents",
+       "credit": "The Federalist, volume 1, contents. New-York: J. and A. M’Lean, 1788. Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "A printed contents page listing essays I to XVI of The Federalist with page numbers, and faint pencil notes in the margin",
+       "short": "A printed"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Six Moves, in Order",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1 The trouble"
+      },
+      {
+       "type": "sign",
+       "label": "2 The meaning"
+      },
+      {
+       "type": "sign",
+       "label": "3 The two ways"
+      },
+      {
+       "type": "sign",
+       "label": "4 The cause"
+      },
+      {
+       "type": "sign",
+       "label": "5 The turn"
+      },
+      {
+       "type": "sign",
+       "label": "6 The cure"
+      },
+      {
+       "type": "moment",
+       "text": "“The latent causes of faction are thus sown in the nature of man”",
+       "short": "The latent",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“The instability, injustice, and confusion introduced into the public councils”",
+       "short": "The",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“Extend the sphere, and you take in a greater variety of parties and interests”",
+       "short": "Extend the",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“There are two methods of curing the mischiefs of faction”",
+       "short": "There are",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“relief is only to be sought in the means of controlling its EFFECTS”",
+       "short": "relief is",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“By a faction, I understand a number of citizens”",
+       "short": "By a faction",
+       "cite": "(Madison, “Federalist No. 10”)"
+      }
+     ],
+     "folder": "Six Moves in Order"
+    },
+    {
+     "name": "Two Forms of Popular Government",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“a small number of citizens, who assemble and administer the government in person”",
+       "short": "a small",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a government in which the scheme of representation takes place”",
+       "short": "a government",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“can admit of no cure for the mischiefs of faction”",
+       "short": "can admit of",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“promises the cure for which we are seeking”",
+       "short": "promises the",
+       "cite": "(Madison, “Federalist No. 10”)"
+      },
+      {
+       "type": "moment",
+       "text": "“spectacles of turbulence and contention”",
+       "short": "spectacles",
+       "cite": "(Madison, “Federalist No. 10”)"
+      }
+     ],
+     "folder": "Two Forms of Popul"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "James Madison, 1809 (detail)",
+       "credit": "James Madison, 1809 (detail). National Portrait Gallery, Smithsonian Institution.",
+       "alt": "Detail of a painting: a hand resting on papers beside an inkstand and a globe",
+       "short": "James"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "faction",
+       "pos": "noun",
+       "text": "A group of persons forming a cohesive, usually contentious minority within a larger group.",
+       "short": "faction"
+      },
+      {
+       "type": "word",
+       "label": "actuate",
+       "pos": "verb",
+       "text": "To cause to take action.",
+       "short": "actuate"
+      },
+      {
+       "type": "word",
+       "label": "latent",
+       "pos": "adjective",
+       "text": "Present or potential but not evident or active.",
+       "short": "latent"
+      },
+      {
+       "type": "word",
+       "label": "propensity",
+       "pos": "noun",
+       "text": "An innate inclination; a tendency.",
+       "short": "propensity"
+      },
+      {
+       "type": "word",
+       "label": "aliment",
+       "pos": "noun",
+       "text": "Something that nourishes; food. Something that supports or sustains.",
+       "short": "aliment"
+      },
+      {
+       "type": "word",
+       "label": "candor",
+       "pos": "noun",
+       "text": "Frankness or sincerity of expression; openness. Freedom from prejudice; impartiality.",
+       "short": "candor"
+      },
+      {
+       "type": "word",
+       "label": "disingenuous",
+       "pos": "adjective",
+       "text": "Not straightforward or candid; insincere or calculating.",
+       "short": "disingenuous"
+      },
+      {
+       "type": "word",
+       "label": "demagogue",
+       "pos": "noun",
+       "text": "A leader who obtains power by means of impassioned appeals to the emotions and prejudices of the populace.",
+       "short": "demagogue"
+      },
+      {
+       "type": "word",
+       "label": "invective",
+       "pos": "noun",
+       "text": "Denunciatory or abusive language.",
+       "short": "invective"
+      },
+      {
+       "type": "word",
+       "label": "desideratum",
+       "pos": "noun",
+       "text": "Something considered necessary or highly desirable.",
+       "short": "desideratum"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-printing-office.html",
+   "title": "The Printing Office",
+   "ftitle": "The Printing",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "“Franklin” common press, about 1720",
+       "credit": "“Franklin” common press, about 1720. National Museum of American History, Smithsonian Institution.",
+       "alt": "A wooden common printing press",
+       "short": "Franklin"
+      },
+      {
+       "type": "picture",
+       "img": "acropolis",
+       "label": "Thomas Hartley Cromek, The Acropolis from the West, with the Propylaea and the Temple of Athena Nike, Athens, 1834",
+       "credit": "Thomas Hartley Cromek, The Acropolis from the West, with the Propylaea and the Temple of Athena Nike, Athens, 1834. The Metropolitan Museum of Art, Rogers Fund, 1972.",
+       "alt": "A watercolor of the Acropolis of Athens: ruined marble columns and walls on a rocky hill, with a tall square stone tower",
+       "short": "A watercolor"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-if-men-were-angels.html",
+   "title": "If Men Were Angels",
+   "ftitle": "If Men Were",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Constitution of the United States, first page",
+       "credit": "The Constitution of the United States, first page. National Archives.",
+       "alt": "The first page of the Constitution, headed We the People",
+       "short": "The"
+      },
+      {
+       "type": "picture",
+       "img": "constpage",
+       "label": "The Constitution of the United States, first page, 1787",
+       "credit": "The Constitution of the United States, first page, 1787. National Archives.",
+       "alt": "The first handwritten parchment page of the Constitution of the United States, opening with the large words We the People",
+       "short": "The first"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Where Each Line Belongs",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The people"
+      },
+      {
+       "type": "sign",
+       "label": "Two governments"
+      },
+      {
+       "type": "sign",
+       "label": "Legislature"
+      },
+      {
+       "type": "sign",
+       "label": "Executive"
+      },
+      {
+       "type": "sign",
+       "label": "Judges"
+      },
+      {
+       "type": "sign",
+       "label": "Many interests"
+      },
+      {
+       "type": "moment",
+       "text": "“divide the legislature into different branches”",
+       "short": "divide the",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“comprehending in the society so many separate descriptions of citizens”",
+       "short": "comprehending",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the weakness of the executive may require, on the other hand, that it should be fortified”",
+       "short": "the weakness",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the power surrendered by the people is first divided between two distinct governments”",
+       "short": "the power",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the permanent tenure by which the appointments are held in that department”",
+       "short": "the",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“A dependence on the people is, no doubt, the primary control on the government”",
+       "short": "A dependence",
+       "cite": "(Madison, “Federalist No. 51”)"
+      }
+     ],
+     "folder": "Where Each Line Be"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-least-dangerous-branch.html",
+   "title": "The Least Dangerous Branch",
+   "ftitle": "The Least",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Jean-Baptiste de Grateloup, Montesquieu",
+       "credit": "Jean-Baptiste de Grateloup, Montesquieu. Art Institute of Chicago.",
+       "alt": "An engraved profile of Montesquieu in an oval frame",
+       "short": "Jean-Baptiste"
+      },
+      {
+       "type": "picture",
+       "img": "courtroom",
+       "label": "Old Supreme Court Chamber, U.S. Capitol, view from the south",
+       "credit": "Old Supreme Court Chamber, U.S. Capitol, view from the south. Historic American Buildings Survey, Library of Congress.",
+       "alt": "A low vaulted room with a long wooden bench of chairs behind a rail, small desks with lamps, red carpet and one curtained window",
+       "short": "A low"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "His Case, Step by Step",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1 The weakest"
+      },
+      {
+       "type": "sign",
+       "label": "2 The duty"
+      },
+      {
+       "type": "sign",
+       "label": "3 Who is above whom"
+      },
+      {
+       "type": "sign",
+       "label": "4 Why the office lasts"
+      },
+      {
+       "type": "sign",
+       "label": "5 One more reason"
+      },
+      {
+       "type": "moment",
+       "text": "“the power of the people is superior to both”",
+       "short": "the power of",
+       "cite": "(Hamilton, “Federalist No. 78”)"
+      },
+      {
+       "type": "moment",
+       "text": "“will always be the least dangerous to the political rights of the Constitution”",
+       "short": "will always",
+       "cite": "(Hamilton, “Federalist No. 78”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a temporary duration in office, which would naturally discourage such characters”",
+       "short": "a temporary",
+       "cite": "(Hamilton, “Federalist No. 78”)"
+      },
+      {
+       "type": "moment",
+       "text": "“to declare all acts contrary to the manifest tenor of the Constitution void”",
+       "short": "to declare",
+       "cite": "(Hamilton, “Federalist No. 78”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a strong argument for the permanent tenure of judicial offices”",
+       "short": "a strong",
+       "cite": "(Hamilton, “Federalist No. 78”)"
+      }
+     ],
+     "folder": "His Case Step by S"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 2,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Desk and Bookcase, Boston, 1750–1770 (detail)",
+       "credit": "Desk and Bookcase, Boston, 1750–1770 (detail). Art Institute of Chicago.",
+       "alt": "An eighteenth-century writing desk with a slanted lid and brass handles",
+       "short": "Desk and"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "auxiliary",
+       "pos": "adjective",
+       "text": "Giving assistance or support; helping. Supplementary.",
+       "short": "auxiliary"
+      },
+      {
+       "type": "word",
+       "label": "tenure",
+       "pos": "noun",
+       "text": "The holding of something, such as an office; the period during which it is held.",
+       "short": "tenure"
+      },
+      {
+       "type": "word",
+       "label": "encroachment",
+       "pos": "noun",
+       "text": "A taking of another’s rights gradually or stealthily; an advance beyond proper limits.",
+       "short": "encroachment"
+      },
+      {
+       "type": "word",
+       "label": "usurpation",
+       "pos": "noun",
+       "text": "The seizing and holding of power or rights by force or without legal authority.",
+       "short": "usurpation"
+      },
+      {
+       "type": "word",
+       "label": "sentinel",
+       "pos": "noun",
+       "text": "One that keeps guard; a sentry.",
+       "short": "sentinel"
+      },
+      {
+       "type": "word",
+       "label": "precarious",
+       "pos": "adjective",
+       "text": "Dangerously lacking in security or stability.",
+       "short": "precarious"
+      },
+      {
+       "type": "word",
+       "label": "bulwark",
+       "pos": "noun",
+       "text": "A wall raised as a defense; something serving as a safeguard.",
+       "short": "bulwark"
+      },
+      {
+       "type": "word",
+       "label": "fortitude",
+       "pos": "noun",
+       "text": "Strength of mind that allows one to endure pain or adversity with courage.",
+       "short": "fortitude"
+      },
+      {
+       "type": "word",
+       "label": "ex post facto",
+       "pos": "adjective",
+       "text": "Formulated, enacted, or operating retroactively: reaching back to what was done before.",
+       "short": "ex post facto"
+      },
+      {
+       "type": "word",
+       "label": "insidious",
+       "pos": "adjective",
+       "text": "Working harm in a subtle or stealthy manner; intended to entrap.",
+       "short": "insidious"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-liberty-or-death.html",
+   "title": "Liberty or Death",
+   "ftitle": "Liberty or",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Patrick Henry, engraving, artist unknown",
+       "credit": "Patrick Henry, engraving, artist unknown. Art Institute of Chicago.",
+       "alt": "An engraved portrait of Patrick Henry",
+       "short": "Patrick"
+      },
+      {
+       "type": "picture",
+       "img": "henryprint",
+       "label": "Currier & Ives, lithograph of Patrick Henry’s speech of 1775, about 1876",
+       "credit": "Currier & Ives, lithograph of Patrick Henry’s speech of 1775, about 1876. Library of Congress, Prints and Photographs Division.",
+       "alt": "A print of a standing speaker with both arms raised in a crowded hall, men around him raising their hands, with the printed title Give me liberty, or give me death",
+       "short": "A print of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Richmond, March 1775",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "sign",
+       "label": "The pews"
+      },
+      {
+       "type": "sign",
+       "label": "The speaker’s place on the floor"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "passage",
+       "place": "The door",
+       "paras": [
+        "This is no time for ceremony. The question before the House is one of awful moment to this country. For my own part, I consider it as nothing less than a question of freedom or slavery; and in proportion to the magnitude of the subject ought to be the freedom of the debate."
+       ],
+       "cite": "Give Me Liberty Or Give Me Death",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The pews",
+       "paras": [
+        "Mr. President, it is natural to man to indulge in the illusions of hope. We are apt to shut our eyes against a painful truth, and listen to the song of that siren till she transforms us into beasts. Is this the part of wise men, engaged in a great and arduous struggle for liberty? Are we disposed to be of the number of those who, having eyes, see not, and, having ears, hear not, the things which so nearly concern their temporal salvation? For my part, whatever anguish of spirit it may cost, I am willing to know the whole truth; to know the worst, and to provide for it."
+       ],
+       "cite": "Give Me Liberty Or Give Me Death",
+       "short": "Pews"
+      },
+      {
+       "type": "passage",
+       "place": "The speaker’s place on the floor",
+       "paras": [
+        "Gentlemen may cry, Peace, Peace-- but there is no peace. The war is actually begun! The next gale that sweeps from the north will bring to our ears the clash of resounding arms! Our brethren are already in the field! Why stand we here idle? What is it that gentlemen wish? What would they have? Is life so dear, or peace so sweet, as to be purchased at the price of chains and slavery? Forbid it, Almighty God! I know not what course others may take; but as for me, give me liberty or give me death!"
+       ],
+       "cite": "Give Me Liberty Or Give Me Death",
+       "short": "Floor"
+      },
+      {
+       "type": "passage",
+       "place": "The window",
+       "paras": [
+        "Are fleets and armies necessary to a work of love and reconciliation? Have we shown ourselves so unwilling to be reconciled that force must be called in to win back our love?"
+       ],
+       "cite": "Give Me Liberty Or Give Me Death",
+       "short": "Window"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-trust-thyself.html",
+   "title": "Trust Thyself",
+   "ftitle": "Trust Thyself",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Josiah Johnson Hawes, Ralph Waldo Emerson, c. 1875, after a daguerreotype of c. 1856",
+       "credit": "Josiah Johnson Hawes, Ralph Waldo Emerson, c. 1875, after a daguerreotype of c. 1856. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A photograph of Ralph Waldo Emerson in a dark coat and bow tie",
+       "short": "Josiah"
+      },
+      {
+       "type": "picture",
+       "img": "emersonhome",
+       "label": "The Home of Ralph Waldo Emerson, Concord, Mass",
+       "credit": "The Home of Ralph Waldo Emerson, Concord, Mass. Published by O. W. H. Upham, Salem, 1883. Library of Congress, Prints and Photographs Division.",
+       "alt": "An engraving of a square white two-story house with a porch, shaded by tall trees, titled The Home of Ralph Waldo Emerson, Concord, Mass.",
+       "short": "An engraving"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Picture to Claim",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Belonging costs a member something"
+      },
+      {
+       "type": "sign",
+       "label": "Watch your own thoughts closely"
+      },
+      {
+       "type": "sign",
+       "label": "Each person can report something no one else can"
+      },
+      {
+       "type": "sign",
+       "label": "Self-trust answers inside everyone"
+      },
+      {
+       "type": "sign",
+       "label": "Worry about being watched traps a person"
+      },
+      {
+       "type": "sign",
+       "label": "Only your own work pays you"
+      },
+      {
+       "type": "moment",
+       "text": "“every heart vibrates to that iron string”",
+       "short": "every heart",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“no kernel of nourishing corn can come to him but through his toil bestowed on that plot of ground which is given to him to till”",
+       "short": "no kernel of",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“that gleam of light which flashes across his mind from within”",
+       "short": "that gleam",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“the man is as it were clapped into jail by his consciousness”",
+       "short": "the man is",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Society is a joint-stock company”",
+       "short": "Society is a",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“The eye was placed where one ray should fall, that it might testify of that particular ray.”",
+       "short": "The eye was",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      }
+     ],
+     "folder": "Picture to Claim"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-nonconformist.html",
+   "title": "The Nonconformist",
+   "ftitle": "The",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Stephen Alonso Schoff after Samuel Worcester Rowse, Ralph Waldo Emerson, 1878",
+       "credit": "Stephen Alonso Schoff after Samuel Worcester Rowse, Ralph Waldo Emerson, 1878. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "An engraved portrait of Ralph Waldo Emerson in profile",
+       "short": "Stephen"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Which Pressure?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Other people"
+      },
+      {
+       "type": "sign",
+       "label": "Your own past"
+      },
+      {
+       "type": "moment",
+       "text": "“I am ashamed to think how easily we capitulate to badges and names”",
+       "short": "I am ashamed",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Suppose you should contradict yourself; what then?”",
+       "short": "Suppose you",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude”",
+       "short": "the great",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“With consistency a great soul has simply nothing to do.”",
+       "short": "With",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“most men have bound their eyes with one or another handkerchief”",
+       "short": "most men",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Speak what you think now in hard words”",
+       "short": "Speak what",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      }
+     ],
+     "folder": "Which Pressure"
+    },
+    {
+     "name": "Does It Stand Alone?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Stands alone"
+      },
+      {
+       "type": "sign",
+       "label": "Needs its neighbors"
+      },
+      {
+       "type": "moment",
+       "text": "“To be great is to be misunderstood.”",
+       "short": "To be great",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“One tendency unites them all.”",
+       "short": "One tendency",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing is at last sacred but the integrity of your own mind.”",
+       "short": "Nothing is",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“He is a retained attorney, and these airs of the bench are the emptiest affectation.”",
+       "short": "He is a",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Your goodness must have some edge to it”",
+       "short": "Your",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“That is it which throws thunder into Chatham’s voice”",
+       "short": "That is it",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      }
+     ],
+     "folder": "Does It Stand Alon"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 3,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Allen & Rowell Studio, Ralph Waldo Emerson, c. 1875",
+       "credit": "Allen & Rowell Studio, Ralph Waldo Emerson, c. 1875. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A photograph of Ralph Waldo Emerson seated beside a reading stand",
+       "short": "Allen Rowell"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "Ne te quæsiveris extra",
+       "pos": "Latin motto",
+       "text": "Rely only on yourself.",
+       "short": "Ne te quæsiveris extra"
+      },
+      {
+       "type": "word",
+       "label": "éclat",
+       "pos": "noun",
+       "text": "Great brilliance; conspicuous success; great acclamation.",
+       "short": "éclat"
+      },
+      {
+       "type": "word",
+       "label": "admonition",
+       "pos": "noun",
+       "text": "Cautionary advice or warning; mild, earnest reproof.",
+       "short": "admonition"
+      },
+      {
+       "type": "word",
+       "label": "nonchalance",
+       "pos": "noun",
+       "text": "Casual unconcern or indifference.",
+       "short": "nonchalance"
+      },
+      {
+       "type": "word",
+       "label": "nonconformist",
+       "pos": "noun",
+       "text": "One who does not conform to, or refuses to be bound by, accepted beliefs, customs or practices.",
+       "short": "nonconformist"
+      },
+      {
+       "type": "word",
+       "label": "integrity",
+       "pos": "noun",
+       "text": "The quality of being whole or undivided; steadfast adherence to a strict moral code.",
+       "short": "integrity"
+      },
+      {
+       "type": "word",
+       "label": "aversion",
+       "pos": "noun",
+       "text": "A fixed, intense dislike; also the cause or object of such a feeling.",
+       "short": "aversion"
+      },
+      {
+       "type": "word",
+       "label": "capitulate",
+       "pos": "verb",
+       "text": "To give up all resistance; to surrender.",
+       "short": "capitulate"
+      },
+      {
+       "type": "word",
+       "label": "magnanimity",
+       "pos": "noun",
+       "text": "The quality of being magnanimous: highly moral, especially in overlooking insults.",
+       "short": "magnanimity"
+      },
+      {
+       "type": "word",
+       "label": "sycophantic",
+       "pos": "adjective",
+       "text": "Seeking advantage by flattering influential people or behaving in a servile manner.",
+       "short": "sycophantic"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-virtue-or-danger.html",
+   "title": "Virtue or Danger?",
+   "ftitle": "Virtue or",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Daniel Chester French, Ralph Waldo Emerson, 1879, cast 1901",
+       "credit": "Daniel Chester French, Ralph Waldo Emerson, 1879, cast 1901. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A bronze bust of Ralph Waldo Emerson",
+       "short": "Daniel"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Concord, 1841",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The writing table"
+      },
+      {
+       "type": "sign",
+       "label": "The bookshelves"
+      },
+      {
+       "type": "sign",
+       "label": "The front door"
+      },
+      {
+       "type": "sign",
+       "label": "The road out of the village"
+      },
+      {
+       "type": "passage",
+       "place": "The writing table",
+       "paras": [
+        "What I must do is all that concerns me, not what the people think. This rule, equally arduous in actual and in intellectual life, may serve for the whole distinction between greatness and meanness. It is the harder because you will always find those who think they know what is your duty better than you know it. It is easy in the world to live after the world’s opinion; it is easy in solitude to live after our own; but the great man is he who in the midst of the crowd keeps with perfect sweetness the independence of solitude."
+       ],
+       "cite": "Self-Reliance",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The bookshelves",
+       "paras": [
+        "Familiar as the voice of the mind is to each, the highest merit we ascribe to Moses, Plato and Milton is that they set at naught books and traditions, and spoke not what men, but what _they_ thought."
+       ],
+       "cite": "Self-Reliance",
+       "short": "Shelves"
+      },
+      {
+       "type": "passage",
+       "place": "The front door",
+       "paras": [
+        "These are the voices which we hear in solitude, but they grow faint and inaudible as we enter into the world. Society everywhere is in conspiracy against the manhood of every one of its members. Society is a joint-stock company, in which the members agree, for the better securing of his bread to each shareholder, to surrender the liberty and culture of the eater. The virtue in most request is conformity. Self-reliance is its aversion."
+       ],
+       "cite": "Self-Reliance",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The road out of the village",
+       "paras": [
+        "The voyage of the best ship is a zigzag line of a hundred tacks. See the line from a sufficient distance, and it straightens itself to the average tendency. Your genuine action will explain itself and will explain your other genuine actions."
+       ],
+       "cite": "Self-Reliance",
+       "short": "Road"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-aboriginal-self.html",
+   "title": "The Aboriginal Self",
+   "ftitle": "The Aboriginal",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Léopold Grozelier, Ralph Waldo Emerson, 1859",
+       "credit": "Léopold Grozelier, Ralph Waldo Emerson, 1859. Library of Congress.",
+       "alt": "A printed portrait of Ralph Waldo Emerson in a dark coat and black neckcloth",
+       "short": "L opold"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Source, Obstacle, Change",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“he dares not say ‘I think,’ ‘I am,’ but quotes some saint or sage”",
+       "short": "he dares not",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“a revolution in all the offices and relations of men”",
+       "short": "a revolution",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“a simple purpose may be to him as strong as iron necessity is to others”",
+       "short": "a simple",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“we have not chosen, but society has chosen for us”",
+       "short": "we have not",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      }
+     ],
+     "folder": "Source Obstacle Ch"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-insist-on-yourself.html",
+   "title": "Insist on Yourself",
+   "ftitle": "Insist on",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Portrait of Ralph Waldo Emerson, carte de visite, made between 1830 and 1860",
+       "credit": "Portrait of Ralph Waldo Emerson, carte de visite, made between 1830 and 1860. Library of Congress.",
+       "alt": "A portrait sketch of Ralph Waldo Emerson seen from the side",
+       "short": "Portrait of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Which Case?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“My giant goes with me wherever I go.”",
+       "short": "My giant",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“prayer as a means to effect a private end is meanness and theft”",
+       "short": "prayer as a",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“For every thing that is given something is taken.”",
+       "short": "For every",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Where is the master who could have taught Shakspeare?”",
+       "short": "Where is the",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“Discontent is the want of self-reliance: it is infirmity of will.”",
+       "short": "Discontent",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“The civilized man has built a coach, but has lost the use of his feet.”",
+       "short": "The",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“what is imitation but the travelling of the mind?”",
+       "short": "what is",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“the wise man stays at home”",
+       "short": "the wise man",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      }
+     ],
+     "folder": "Which Case"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 4,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "S. A. Schoff, Ralph Waldo Emerson, engraving, about 1878",
+       "credit": "S. A. Schoff, Ralph Waldo Emerson, engraving, about 1878. Library of Congress.",
+       "alt": "An engraved portrait of Ralph Waldo Emerson seen from the side",
+       "short": "S A Schoff"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "aboriginal",
+       "pos": "adjective",
+       "text": "Having existed in a region from the beginning.",
+       "short": "aboriginal"
+      },
+      {
+       "type": "word",
+       "label": "tuition",
+       "pos": "noun",
+       "text": "Instruction; teaching.",
+       "short": "tuition"
+      },
+      {
+       "type": "word",
+       "label": "timorous",
+       "pos": "adjective",
+       "text": "Full of apprehensiveness; timid.",
+       "short": "timorous"
+      },
+      {
+       "type": "word",
+       "label": "insolvent",
+       "pos": "adjective",
+       "text": "Unable to meet debts or discharge liabilities; bankrupt.",
+       "short": "insolvent"
+      },
+      {
+       "type": "word",
+       "label": "antinomianism",
+       "pos": "noun",
+       "text": "The belief that the Gospel frees Christians from required obedience to any law; or that moral laws are relative, not fixed.",
+       "short": "antinomianism"
+      },
+      {
+       "type": "word",
+       "label": "soliloquy",
+       "pos": "noun",
+       "text": "A speech by a character who is alone, revealing thoughts; the act of speaking to oneself.",
+       "short": "soliloquy"
+      },
+      {
+       "type": "word",
+       "label": "amelioration",
+       "pos": "noun",
+       "text": "Improvement.",
+       "short": "amelioration"
+      },
+      {
+       "type": "word",
+       "label": "extemporaneous",
+       "pos": "adjective",
+       "text": "Done with little or no preparation; makeshift.",
+       "short": "extemporaneous"
+      },
+      {
+       "type": "word",
+       "label": "churlish",
+       "pos": "adjective",
+       "text": "Having a bad disposition; surly.",
+       "short": "churlish"
+      },
+      {
+       "type": "word",
+       "label": "bivouac",
+       "pos": "noun",
+       "text": "A temporary encampment, often in an unsheltered area.",
+       "short": "bivouac"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-madison-meets-emerson.html",
+   "title": "Madison Meets Emerson",
+   "ftitle": "Madison Meets",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "James Madison, 1809, National Portrait Gallery, Smithsonian Institution; Léopold Grozelier, Ralph Waldo Emerson, 1859, Library of Congress",
+       "credit": "James Madison, 1809, National Portrait Gallery, Smithsonian Institution; Léopold Grozelier, Ralph Waldo Emerson, 1859, Library of Congress.",
+       "alt": "Two portraits side by side: James Madison and Ralph Waldo Emerson",
+       "short": "James"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-written-by-himself.html",
+   "title": "Written by Himself",
+   "ftitle": "Written by",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frontispiece of the Narrative, 1845",
+       "credit": "Frontispiece of the Narrative, 1845. Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "An engraved portrait of Frederick Douglass, seated, from the front of his book of 1845",
+       "short": "Frontispiece"
+      },
+      {
+       "type": "picture",
+       "img": "garrison",
+       "label": "Leopold Grozelier, William Lloyd Garrison, lithograph, 1854",
+       "credit": "Leopold Grozelier, William Lloyd Garrison, lithograph, 1854. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A lithograph portrait of William Lloyd Garrison, a balding man in small round spectacles and a dark coat, with a printed quotation and his signature beneath",
+       "short": "A lithograph"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "What Is the Preface Doing?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "How I know him"
+      },
+      {
+       "type": "sign",
+       "label": "What kind of man he is"
+      },
+      {
+       "type": "sign",
+       "label": "Answering doubt and prejudice"
+      },
+      {
+       "type": "sign",
+       "label": "What you, reader, must do"
+      },
+      {
+       "type": "moment",
+       "text": "“Let the calumniators of the colored race despise themselves for their baseness and illiberality of spirit”",
+       "short": "Let the",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“at which it was my happiness to become acquainted with”",
+       "short": "at which it",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“PATRICK HENRY, of revolutionary fame, never made a speech more eloquent in the cause of liberty”",
+       "short": "PATRICK",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“what are you prepared to do and dare in their behalf?”",
+       "short": "what are you",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“I shall never forget his first speech at the convention”",
+       "short": "I shall",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“sustained by a cloud of witnesses, whose veracity is unimpeachable”",
+       "short": "sustained by",
+       "cite": "(Garrison, Preface)"
+      },
+      {
+       "type": "moment",
+       "text": "“in natural eloquence a prodigy”",
+       "short": "in natural",
+       "cite": "(Garrison, Preface)"
+      }
+     ],
+     "folder": "What Is the Prefac"
+    },
+    {
+     "name": "The Record He Was Never Given",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Age"
+      },
+      {
+       "type": "sign",
+       "label": "A mother’s care"
+      },
+      {
+       "type": "sign",
+       "label": "Father"
+      },
+      {
+       "type": "sign",
+       "label": "Leave to ask"
+      },
+      {
+       "type": "moment",
+       "text": "“I have no accurate knowledge of my age, never having seen any authentic record containing it.”",
+       "short": "I have no",
+       "cite": "(Douglass, ch. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“the means of knowing was withheld from me”",
+       "short": "the means of",
+       "cite": "(Douglass, ch. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“My mother and I were separated when I was but an infant”",
+       "short": "My mother",
+       "cite": "(Douglass, ch. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“I was not allowed to make any inquiries of my master concerning it.”",
+       "short": "I was not",
+       "cite": "(Douglass, ch. 1)"
+      }
+     ],
+     "folder": "The Record He Was"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-great-house-farm.html",
+   "title": "The Great House Farm",
+   "ftitle": "The Great",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frontispiece of the Narrative, 1845",
+       "credit": "Frontispiece of the Narrative, 1845. Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "An engraved portrait of Frederick Douglass with his signature, from the front of his book of 1845",
+       "short": "Frontispiece"
+      },
+      {
+       "type": "picture",
+       "img": "wyehouse",
+       "label": "Jack E. Boucher, Wye House, south front, 1963",
+       "credit": "Jack E. Boucher, Wye House, south front, 1963. Historic American Buildings Survey, Library of Congress.",
+       "alt": "A black-and-white photograph of a wide white mansion with a columned porch, set behind a long lawn and framed by very large trees",
+       "short": "A"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Record or Meaning?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Recorded fact"
+      },
+      {
+       "type": "sign",
+       "label": "What it means"
+      },
+      {
+       "type": "moment",
+       "text": "“Slaves sing most when they are most unhappy.”",
+       "short": "Slaves sing",
+       "cite": "(Douglass, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“eight pounds of pork, or its equivalent in fish, and one bushel of corn meal”",
+       "short": "eight pounds",
+       "cite": "(Douglass, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Mr. Hopkins was succeeded by Mr. Austin Gore”",
+       "short": "Mr Hopkins",
+       "cite": "(Douglass, ch. 4)"
+      },
+      {
+       "type": "moment",
+       "text": "“the mere hearing of those songs would do more to impress some minds with the horrible character of slavery”",
+       "short": "the mere",
+       "cite": "(Douglass, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“He was said to own a thousand slaves”",
+       "short": "He was said",
+       "cite": "(Douglass, ch. 3)"
+      }
+     ],
+     "folder": "Record or Meaning"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 5,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frontispiece of the Narrative, 1845 (detail)",
+       "credit": "Frontispiece of the Narrative, 1845 (detail). Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "An engraved portrait of Frederick Douglass, a close view of the face, from his book of 1845",
+       "short": "Frontispiece"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "chattel",
+       "pos": "noun",
+       "text": "In law, an article of movable personal property.",
+       "short": "chattel"
+      },
+      {
+       "type": "word",
+       "label": "prodigy",
+       "pos": "noun",
+       "text": "A person with exceptional talents or powers.",
+       "short": "prodigy"
+      },
+      {
+       "type": "word",
+       "label": "calumniator",
+       "pos": "noun",
+       "text": "One who makes maliciously or knowingly false statements about others.",
+       "short": "calumniator"
+      },
+      {
+       "type": "word",
+       "label": "veracity",
+       "pos": "noun",
+       "text": "Adherence to the truth; truthfulness.",
+       "short": "veracity"
+      },
+      {
+       "type": "word",
+       "label": "impertinent",
+       "pos": "adjective",
+       "text": "Exceeding the limits of propriety or good manners; improperly forward.",
+       "short": "impertinent"
+      },
+      {
+       "type": "word",
+       "label": "reverberate",
+       "pos": "verb",
+       "text": "To resound in a succession of echoes.",
+       "short": "reverberate"
+      },
+      {
+       "type": "word",
+       "label": "rapturous",
+       "pos": "adjective",
+       "text": "Filled with or characterized by great joy; ecstatic.",
+       "short": "rapturous"
+      },
+      {
+       "type": "word",
+       "label": "jargon",
+       "pos": "noun",
+       "text": "Nonsensical or incoherent language. Also the specialized language of a trade or group.",
+       "short": "jargon"
+      },
+      {
+       "type": "word",
+       "label": "maxim",
+       "pos": "noun",
+       "text": "A short statement of a general truth or rule of conduct.",
+       "short": "maxim"
+      },
+      {
+       "type": "word",
+       "label": "execrate",
+       "pos": "verb",
+       "text": "To declare to be hateful; to feel loathing for.",
+       "short": "execrate"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-when-the-lions-write-history.html",
+   "title": "When the Lions Write History",
+   "ftitle": "When the Lions",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frontispiece of the Narrative, 1845 (detail)",
+       "credit": "Frontispiece of the Narrative, 1845 (detail). Library of Congress, Rare Book and Special Collections Division.",
+       "alt": "An engraved portrait of Frederick Douglass, seated, from the front of his book of 1845",
+       "short": "Frontispiece"
+      },
+      {
+       "type": "picture",
+       "img": "phillips",
+       "label": "Southworth & Hawes, Wendell Phillips, daguerreotype, about 1850",
+       "credit": "Southworth & Hawes, Wendell Phillips, daguerreotype, about 1850. Boston Public Library.",
+       "alt": "A daguerreotype of Wendell Phillips in an oval gold mat: a man in a dark coat and high white collar, arms folded, looking past the camera",
+       "short": "A"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-pathway.html",
+   "title": "The Pathway from Slavery to Freedom",
+   "ftitle": "The Pathway",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Baltimore, published by N. Hickman, 1837",
+       "credit": "Baltimore, published by N. Hickman, 1837. Library of Congress.",
+       "alt": "A lithograph of Baltimore in 1837: a man at a garden fence looks over the city",
+       "short": "Baltimore"
+      },
+      {
+       "type": "picture",
+       "img": "timbers",
+       "label": "AI-generated illustration",
+       "credit": "AI-generated illustration.",
+       "alt": "Four hewn ship timbers in a ship-yard, chalked with the letters L, S, L F and S A, with an unfinished hull and harbor masts behind",
+       "short": "Four hewn"
+      },
+      {
+       "type": "picture",
+       "img": "baltimore",
+       "label": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847",
+       "credit": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847. Library of Congress, Prints and Photographs Division.",
+       "alt": "A print of Baltimore seen from a hill: a harbor crowded with sailing ships and a few steamboats, with the city&rsquo;s roofs and steeples behind",
+       "short": "A print of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "How He Learns With No Teacher",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The street"
+      },
+      {
+       "type": "sign",
+       "label": "A book"
+      },
+      {
+       "type": "sign",
+       "label": "The ship-yard"
+      },
+      {
+       "type": "sign",
+       "label": "The copy-book"
+      },
+      {
+       "type": "moment",
+       "text": "“As many of these as I could, I converted into teachers.”",
+       "short": "As many of",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“They gave tongue to interesting thoughts of my own soul”",
+       "short": "They gave",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“by going one part of my errand quickly, I found time to get a lesson before my return”",
+       "short": "by going one",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“The dialogue represented the conversation which took place between them”",
+       "short": "The dialogue",
+       "cite": "(Douglass, ch. 7)"
+      }
+     ],
+     "folder": "How He Learns With"
+    },
+    {
+     "name": "What Reading Gave, What It Cost",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What it gave"
+      },
+      {
+       "type": "sign",
+       "label": "What it cost"
+      },
+      {
+       "type": "moment",
+       "text": "“The reading of these documents enabled me to utter my thoughts”",
+       "short": "The reading",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“It had given me a view of my wretched condition, without the remedy.”",
+       "short": "It had given",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“a bold denunciation of slavery, and a powerful vindication of human rights”",
+       "short": "a bold",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“It opened my eyes to the horrible pit, but to no ladder upon which to get out.”",
+       "short": "It opened my",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“the power of truth over the conscience of even a slaveholder”",
+       "short": "the power of",
+       "cite": "(Douglass, ch. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“It was this everlasting thinking of my condition that tormented me.”",
+       "short": "It was this",
+       "cite": "(Douglass, ch. 7)"
+      }
+     ],
+     "folder": "What Reading Gave"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-valuation.html",
+   "title": "Valuation",
+   "ftitle": "Valuation",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Unidentified artist, Frederick Douglass, about 1850",
+       "credit": "Unidentified artist, Frederick Douglass, about 1850. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A daguerreotype of Frederick Douglass in a dark coat and tie",
+       "short": "Unidentified"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "What She Gave, What She Was Given",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What she gave"
+      },
+      {
+       "type": "sign",
+       "label": "What she was given"
+      },
+      {
+       "type": "moment",
+       "text": "“She had served my old master faithfully from youth to old age.”",
+       "short": "She had",
+       "cite": "(Douglass, ch. 8)"
+      },
+      {
+       "type": "moment",
+       "text": "“She was nevertheless left a slave”",
+       "short": "She was",
+       "cite": "(Douglass, ch. 8)"
+      },
+      {
+       "type": "moment",
+       "text": "“She had rocked him in infancy, attended him in childhood, served him through life”",
+       "short": "She had",
+       "cite": "(Douglass, ch. 8)"
+      },
+      {
+       "type": "moment",
+       "text": "“built her a little hut, put up a little mud-chimney”",
+       "short": "built her a",
+       "cite": "(Douglass, ch. 8)"
+      },
+      {
+       "type": "moment",
+       "text": "“at his death wiped from his icy brow the cold death-sweat, and closed his eyes forever”",
+       "short": "at his death",
+       "cite": "(Douglass, ch. 8)"
+      },
+      {
+       "type": "moment",
+       "text": "“without being gratified with the small privilege of a single word, as to their or her own destiny”",
+       "short": "without",
+       "cite": "(Douglass, ch. 8)"
+      }
+     ],
+     "folder": "What She Gave What"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 6,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Frederick Douglass, engraved portrait, 1845",
+       "credit": "Frederick Douglass, engraved portrait, 1845. Library of Congress.",
+       "alt": "An engraved portrait of Frederick Douglass",
+       "short": "Frederick"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "servility",
+       "pos": "noun",
+       "text": "The condition of being abjectly submissive or slavish.",
+       "short": "servility"
+      },
+      {
+       "type": "word",
+       "label": "infernal",
+       "pos": "adjective",
+       "text": "Of or relating to hell; fiendish.",
+       "short": "infernal"
+      },
+      {
+       "type": "word",
+       "label": "stratagem",
+       "pos": "noun",
+       "text": "A scheme or maneuver designed to achieve an objective.",
+       "short": "stratagem"
+      },
+      {
+       "type": "word",
+       "label": "emancipation",
+       "pos": "noun",
+       "text": "The act of setting free; the condition of being set free.",
+       "short": "emancipation"
+      },
+      {
+       "type": "word",
+       "label": "vindication",
+       "pos": "noun",
+       "text": "Something that provides evidence or support for a claim or argument.",
+       "short": "vindication"
+      },
+      {
+       "type": "word",
+       "label": "unabated",
+       "pos": "adjective",
+       "text": "Keeping its original intensity or full force, with no decrease.",
+       "short": "unabated"
+      },
+      {
+       "type": "word",
+       "label": "detestation",
+       "pos": "noun",
+       "text": "Strong dislike or hatred.",
+       "short": "detestation"
+      },
+      {
+       "type": "word",
+       "label": "insensible",
+       "pos": "adjective",
+       "text": "Unaware or unmindful; not emotionally responsive.",
+       "short": "insensible"
+      },
+      {
+       "type": "word",
+       "label": "subsist",
+       "pos": "verb",
+       "text": "To maintain life; to live.",
+       "short": "subsist"
+      },
+      {
+       "type": "word",
+       "label": "de facto",
+       "pos": "adjective",
+       "text": "Existing in actuality, especially when not established by law.",
+       "short": "de facto"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Primary and Secondary",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Primary"
+      },
+      {
+       "type": "sign",
+       "label": "Secondary"
+      },
+      {
+       "type": "moment",
+       "text": "Douglass’s Narrative, 1845",
+       "short": "Douglass’s"
+      },
+      {
+       "type": "moment",
+       "text": "A Park Service web page about him",
+       "short": "A Park"
+      },
+      {
+       "type": "moment",
+       "text": "A photograph of him made about 1850",
+       "short": "A photograph"
+      },
+      {
+       "type": "moment",
+       "text": "A biography published this year",
+       "short": "A biography"
+      }
+     ],
+     "folder": "Primary and Second"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-most-dangerous-skill.html",
+   "title": "The Most Dangerous Skill",
+   "ftitle": "The Most",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847",
+       "credit": "E. Whitefield, View of Baltimore, Md. from Federal Hill, about 1847. Library of Congress.",
+       "alt": "A lithograph of Baltimore and its harbor, full of sailing ships",
+       "short": "E Whitefield"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Baltimore",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The front room"
+      },
+      {
+       "type": "sign",
+       "label": "The street"
+      },
+      {
+       "type": "sign",
+       "label": "Near the ship-yard"
+      },
+      {
+       "type": "sign",
+       "label": "By the fence"
+      },
+      {
+       "type": "passage",
+       "place": "The front room",
+       "paras": [
+        "My new mistress proved to be all she appeared when I first met her at the door,—a woman of the kindest heart and finest feelings."
+       ],
+       "cite": "Chapter VI",
+       "short": "Room"
+      },
+      {
+       "type": "passage",
+       "place": "The front room",
+       "paras": [
+        "She was by trade a weaver; and by constant application to her business, she had been in a good degree preserved from the blighting and dehumanizing effects of slavery."
+       ],
+       "cite": "Chapter VI",
+       "short": "Room"
+      },
+      {
+       "type": "passage",
+       "place": "The front room",
+       "paras": [
+        "But, alas! this kind heart had but a short time to remain such. The fatal poison of irresponsible power was already in her hands, and soon commenced its infernal work."
+       ],
+       "cite": "Chapter VI",
+       "short": "Room"
+      },
+      {
+       "type": "passage",
+       "place": "The street",
+       "paras": [
+        "Mr. and Mrs. Auld were both at home, and met me at the door with their little son Thomas, to take care of whom I had been given. And here I saw what I had never seen before; it was a white face beaming with the most kindly emotions; it was the face of my new mistress, Sophia Auld."
+       ],
+       "cite": "Chapter V",
+       "short": "Street"
+      },
+      {
+       "type": "passage",
+       "place": "Near the ship-yard",
+       "paras": [
+        "I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge."
+       ],
+       "cite": "Chapter VII",
+       "short": "Yard"
+      },
+      {
+       "type": "passage",
+       "place": "Near the ship-yard",
+       "paras": [
+        "It is enough to say of the dear little fellows, that they lived on Philpot Street, very near Durgin and Bailey’s ship-yard."
+       ],
+       "cite": "Chapter VII",
+       "short": "Yard"
+      },
+      {
+       "type": "passage",
+       "place": "By the fence",
+       "paras": [
+        "They gave tongue to interesting thoughts of my own soul, which had frequently flashed through my mind, and died away for want of utterance."
+       ],
+       "cite": "Chapter VII",
+       "short": "Fence"
+      },
+      {
+       "type": "passage",
+       "place": "By the fence",
+       "paras": [
+        "The silver trump of freedom had roused my soul to eternal wakefulness. Freedom now appeared, to disappear no more forever. It was heard in every sound, and seen in every thing. It was ever present to torment me with a sense of my wretched condition. I saw nothing without seeing it, I heard nothing without hearing it, and felt nothing without feeling it. It looked from every star, it smiled in every calm, breathed in every wind, and moved in every storm."
+       ],
+       "cite": "Chapter VII",
+       "short": "Fence"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-how-a-slave-was-made-a-man.html",
+   "title": "How a Slave Was Made a Man",
+   "ftitle": "How a Slave",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+       "credit": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail). Art Institute of Chicago, CC0.",
+       "alt": "A daguerreotype portrait of Frederick Douglass in a dark coat and vest",
+       "short": "Samuel J"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-escape-and-the-orator.html",
+   "title": "The Escape and the Orator",
+   "ftitle": "The Escape and",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+       "credit": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail). Art Institute of Chicago, CC0.",
+       "alt": "A daguerreotype portrait of Frederick Douglass in a dark coat and vest",
+       "short": "Samuel J"
+      },
+      {
+       "type": "picture",
+       "img": "liberator",
+       "label": "The Liberator, vol. 1, no. 1, January 1, 1831",
+       "credit": "The Liberator, vol. 1, no. 1, January 1, 1831. Boston Public Library.",
+       "alt": "The front page of a newspaper headed The Liberator, volume 1, number 1, with four columns of small print",
+       "short": "The front"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "What the Silence Does",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Protects his helpers"
+      },
+      {
+       "type": "sign",
+       "label": "Protects the next to flee"
+      },
+      {
+       "type": "sign",
+       "label": "What open telling does"
+      },
+      {
+       "type": "sign",
+       "label": "What it costs him"
+      },
+      {
+       "type": "moment",
+       "text": "“others would thereby be involved in the most embarrassing difficulties”",
+       "short": "others would",
+       "cite": "(Douglass, ch. 11)"
+      },
+      {
+       "type": "moment",
+       "text": "“some dear brother bondman might escape his galling chains”",
+       "short": "some dear",
+       "cite": "(Douglass, ch. 11)"
+      },
+      {
+       "type": "moment",
+       "text": "“I must deprive myself of this pleasure”",
+       "short": "I must",
+       "cite": "(Douglass, ch. 11)"
+      }
+     ],
+     "folder": "What the Silence D"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "week": 7,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+       "credit": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail). Art Institute of Chicago, CC0.",
+       "alt": "A daguerreotype portrait of Frederick Douglass in a dark coat and vest",
+       "short": "Samuel J"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "apostrophe",
+       "pos": "noun",
+       "text": "The direct address of an absent or imaginary person or of a personified abstraction, especially as a digression.",
+       "short": "apostrophe"
+      },
+      {
+       "type": "word",
+       "label": "epoch",
+       "pos": "noun",
+       "text": "A particular period of history, especially one considered remarkable or noteworthy.",
+       "short": "epoch"
+      },
+      {
+       "type": "word",
+       "label": "languish",
+       "pos": "verb",
+       "text": "To be or become weak or feeble; to lose strength or vigor.",
+       "short": "languish"
+      },
+      {
+       "type": "word",
+       "label": "insurrection",
+       "pos": "noun",
+       "text": "The act or an instance of open revolt against civil authority or a constituted government.",
+       "short": "insurrection"
+      },
+      {
+       "type": "word",
+       "label": "dissipation",
+       "pos": "noun",
+       "text": "Dissolute indulgence in sensual pleasure; intemperance.",
+       "short": "dissipation"
+      },
+      {
+       "type": "word",
+       "label": "erroneous",
+       "pos": "adjective",
+       "text": "Containing or derived from error; mistaken.",
+       "short": "erroneous"
+      },
+      {
+       "type": "word",
+       "label": "vigilance",
+       "pos": "noun",
+       "text": "Alert watchfulness.",
+       "short": "vigilance"
+      },
+      {
+       "type": "word",
+       "label": "habiliments",
+       "pos": "noun",
+       "text": "Clothing, especially the clothing associated with a special occasion or office.",
+       "short": "habiliments"
+      },
+      {
+       "type": "word",
+       "label": "votary",
+       "pos": "noun",
+       "text": "A devout adherent of a religion; a committed worshiper or faithful follower.",
+       "short": "votary"
+      },
+      {
+       "type": "word",
+       "label": "caricature",
+       "pos": "noun",
+       "text": "A representation in which the subject’s features are deliberately exaggerated; a grotesque imitation.",
+       "short": "caricature"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "A Passage to Speak From Memory",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "What reading showed",
+       "paras": [
+        "It had given me a view of my wretched condition, without the remedy. It opened my eyes to the horrible pit, but to no ladder upon which to get out. In moments of agony, I envied my fellow-slaves for their stupidity. I have often wished myself a beast. I preferred the condition of the meanest reptile to my own. Any thing, no matter what, to get rid of thinking! It was this everlasting thinking of my condition that tormented me. There was no getting rid of it. It was pressed upon me by every object within sight or hearing, animate or inanimate. The silver trump of freedom had roused my soul to eternal wakefulness. Freedom now appeared, to disappear no more forever. It was heard in every sound, and seen in every thing. It was ever present to torment me with a sense of my wretched condition. I saw nothing without seeing it, I heard nothing without hearing it, and felt nothing without feeling it. It looked from every star, it smiled in every calm, breathed in every wind, and moved in every storm."
+       ],
+       "cite": "(Douglass, ch. 7)",
+       "short": "What reading showed"
+      }
+     ],
+     "folder": "Recitation"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-in-form-and-in-fact.html",
+   "title": "In Form and in Fact",
+   "ftitle": "In Form and in",
+   "week": 7,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail)",
+       "credit": "Samuel J. Miller, Frederick Douglass, daguerreotype, 1847–52 (detail). Art Institute of Chicago, CC0.",
+       "alt": "A daguerreotype portrait of Frederick Douglass in a dark coat and vest",
+       "short": "Samuel J"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-find-your-argument.html",
+   "title": "Find Your Argument",
+   "ftitle": "Find Your",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "John Trumbull, Alexander Hamilton, 1806",
+       "credit": "John Trumbull, Alexander Hamilton, 1806. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A painted portrait of Alexander Hamilton",
+       "short": "John"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Whose Voice?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Publius"
+      },
+      {
+       "type": "sign",
+       "label": "Emerson"
+      },
+      {
+       "type": "sign",
+       "label": "Douglass"
+      },
+      {
+       "type": "moment",
+       "text": "“Ambition must be made to counteract ambition.”",
+       "short": "Ambition",
+       "cite": "(Madison, “Federalist No. 51”)"
+      },
+      {
+       "type": "moment",
+       "text": "“Whoso would be a man, must be a nonconformist.”",
+       "short": "Whoso would",
+       "cite": "(Emerson, \"Self-Reliance\")"
+      },
+      {
+       "type": "moment",
+       "text": "“The silver trump of freedom had roused my soul to eternal wakefulness.”",
+       "short": "The silver",
+       "cite": "(Douglass, ch. 7)"
+      }
+     ],
+     "folder": "Whose Voice"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-draft-it.html",
+   "title": "Draft It",
+   "ftitle": "Draft It",
+   "week": 8,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "James Madison, 1809",
+       "credit": "James Madison, 1809. National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A painted portrait of James Madison",
+       "short": "James"
+      },
+      {
+       "type": "picture",
+       "img": "readconsider",
+       "label": "Broadside headed Fellow-Citizens of Massachusetts! Read and Consider, 1854",
+       "credit": "Broadside headed Fellow-Citizens of Massachusetts! Read and Consider, 1854. Boston Public Library.",
+       "alt": "A printed sheet of 1854 headed Fellow-Citizens of Massachusetts! Read and Consider in very large type, with a paragraph of argument and a date beneath",
+       "short": "A printed"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson3-finish-it.html",
+   "title": "Finish It",
+   "ftitle": "Finish It",
+   "week": 8,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "James Madison, 1809 (detail)",
+       "credit": "James Madison, 1809 (detail). National Portrait Gallery, Smithsonian Institution.",
+       "alt": "A detail of a painted portrait of James Madison",
+       "short": "James"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-publish-it.html",
+   "title": "Publish It",
+   "ftitle": "Publish It",
+   "week": 8,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "“Franklin” common press, about 1720",
+       "credit": "“Franklin” common press, about 1720. National Museum of American History, Smithsonian Institution.",
+       "alt": "A wooden hand printing press",
+       "short": "Franklin"
+      },
+      {
+       "type": "picture",
+       "img": "handbill",
+       "label": "Broadside headed Presentation and Farewell Meeting!!, 1849",
+       "credit": "Broadside headed Presentation and Farewell Meeting!!, 1849. Boston Public Library.",
+       "alt": "A printed notice of 1849 headed Presentation and Farewell Meeting, set in many sizes of bold type, with a list of committee names at the foot",
+       "short": "A printed"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "What Each Part Is For",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Headline"
+      },
+      {
+       "type": "sign",
+       "label": "Byline"
+      },
+      {
+       "type": "sign",
+       "label": "Picture and credit"
+      },
+      {
+       "type": "sign",
+       "label": "Pull quote"
+      },
+      {
+       "type": "sign",
+       "label": "Columns"
+      },
+      {
+       "type": "moment",
+       "text": "A reader skimming the page wants one striking sentence.",
+       "short": "A reader"
+      },
+      {
+       "type": "moment",
+       "text": "A busy reader decides in a moment whether to stop.",
+       "short": "A busy"
+      },
+      {
+       "type": "moment",
+       "text": "A reader keeps losing their place on long lines.",
+       "short": "A reader"
+      },
+      {
+       "type": "moment",
+       "text": "A reader wants to see the thing the argument is about.",
+       "short": "A reader"
+      },
+      {
+       "type": "moment",
+       "text": "A reader asks who is making this argument.",
+       "short": "A reader"
+      }
+     ],
+     "folder": "What Each Part Is"
+    }
+   ]
+  }
+ ]
+}
